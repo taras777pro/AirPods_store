@@ -1,0 +1,2663 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>AirPods_store</title><meta name="claude:viewport-fit-sides" content="cover"><meta name="claude:search" content="Online store for AirPods and accessories: product catalog, cart, choice of delivery service (Nova Poshta, Ukrposhta, Meest, Justin), payment by card transfer. The owner adds products in a management panel. Liquid-glass interface over cherry blossoms and Mount Fuji, welcome animation, QR code and Telegram link."><style id="css">/* Liquid glass over cherry blossoms */
+:root{
+  --paper:#EFEEE8;--paper-2:#E5E3DB;--paper-3:#D6D3C8;
+  --ink:#1B1E23;--ink-2:#454A52;--ink-3:#5F646C;
+  --ai:#243B5E;--ai-ink:#F3F2EC;
+  --shu:#BF3A2A;--shu-ink:#FFFFFF;
+  --line:rgba(27,30,35,.2);
+  --foot-bg:#1B2D4B;--foot-fg:#E9E7E0;--wave-a:#1B2D4B;--wave-b:#2B4872;
+  --serif:'Noto Serif JP','Hiragino Mincho ProN','Yu Mincho','PT Serif',Georgia,serif;
+  --sans:'Noto Sans JP','Hiragino Sans','Yu Gothic',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --paper:#14161A;--paper-2:#1C1F25;--paper-3:#292D35;
+    --ink:#E8E6DF;--ink-2:#B1B5BC;--ink-3:#8D929A;
+    --ai:#9DB9E6;--ai-ink:#14161A;
+    --shu:#E0604A;--shu-ink:#1A0D0A;
+    --line:rgba(232,230,223,.2);
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#14161A;--paper-2:#1C1F25;--paper-3:#292D35;
+  --ink:#E8E6DF;--ink-2:#B1B5BC;--ink-3:#8D929A;
+  --ai:#9DB9E6;--ai-ink:#14161A;
+  --shu:#E0604A;--shu-ink:#1A0D0A;
+  --line:rgba(232,230,223,.2);
+  color-scheme:dark;
+}
+
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--paper);color:var(--ink);font:400 16px/1.75 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body.lock{overflow:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--paper);z-index:60}
+h1,h2,h3,p{margin:0}
+a{color:var(--ai)}
+:focus-visible{outline:2px solid var(--ai);outline-offset:2px}
+.jp{font-family:var(--sans)}
+
+.wrap{width:100%;max-width:1180px;margin-inline:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+@media (min-width:720px){
+  .wrap{padding-left:max(32px,env(safe-area-inset-left,0px));padding-right:max(32px,env(safe-area-inset-right,0px))}
+}
+
+/* hanko */
+.hanko{display:inline-grid;place-items:center;flex:none;width:2.1rem;aspect-ratio:1;background:var(--shu);color:var(--shu-ink);font:700 1.1rem/1 var(--serif);border-radius:3px;transform:rotate(-4deg)}
+.hanko.big{width:5.5rem;font-size:2.6rem;border-radius:5px}
+.hanko.stamp{animation:stamp .55s cubic-bezier(.2,.8,.2,1) both}
+@keyframes stamp{0%{transform:scale(1.9) rotate(-14deg);opacity:0}60%{transform:scale(.94) rotate(-4deg);opacity:1}100%{transform:scale(1) rotate(-4deg);opacity:1}}
+
+/* buttons */
+.btn{appearance:none;display:inline-block;border:1px solid var(--ink);background:var(--ink);color:var(--paper);padding:.75rem 1.4rem;font:500 .95rem/1.3 var(--sans);letter-spacing:.05em;cursor:pointer;border-radius:0;text-decoration:none;text-align:center}
+.btn:hover{background:var(--ai);border-color:var(--ai);color:var(--ai-ink)}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.ghost:hover{background:var(--paper-2);color:var(--ink);border-color:var(--ink)}
+.btn[disabled]{opacity:.45;cursor:not-allowed}
+.btn.sm{padding:.45rem .9rem;font-size:.85rem}
+.lnk{appearance:none;background:none;border:0;padding:0;color:var(--ai);font:inherit;font-size:.85rem;text-decoration:underline;cursor:pointer}
+.lnk.danger{color:var(--shu)}
+
+/* header */
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--paper);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:64px}
+.brand{display:flex;align-items:center;gap:.8rem;min-width:0;font:700 1.15rem/1.2 var(--serif);letter-spacing:.06em}
+.brand>span:last-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cartbtn{appearance:none;display:flex;align-items:center;gap:.55rem;background:transparent;color:var(--ink);border:1px solid var(--ink);padding:.45rem .85rem;font:500 .9rem/1.2 var(--sans);cursor:pointer;flex:none}
+.cartbtn .jp{font-size:.72rem;letter-spacing:.18em;color:var(--ink-3)}
+.cartbtn:hover{background:var(--paper-2)}
+.count{display:inline-grid;place-items:center;min-width:1.5rem;height:1.5rem;padding:0 .35rem;background:var(--shu);color:var(--shu-ink);font:600 .8rem/1 var(--sans);font-variant-numeric:tabular-nums;border-radius:999px}
+.count[data-zero]{background:var(--paper-3);color:var(--ink-2)}
+
+/* owner strip */
+.ownerbar{background:var(--paper-2);border-bottom:1px solid var(--line);font-size:.9rem}
+.ownerbar .wrap{display:flex;flex-wrap:wrap;gap:.6rem 1rem;align-items:center;justify-content:space-between;padding-block:.6rem}
+
+/* hero */
+.hero{padding-block:clamp(2.5rem,7vw,6rem) clamp(2rem,5vw,4rem)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(1rem,4vw,4rem);align-items:stretch}
+.eyebrow{font:500 .78rem/1.4 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--ink-2)}
+.hero h1{font:700 clamp(2.3rem,7vw,5rem)/1.14 var(--serif);letter-spacing:.04em;margin:.7rem 0 1.3rem;text-wrap:balance;overflow-wrap:anywhere}
+.hero p{max-width:34rem;color:var(--ink-2);font-size:1.05rem}
+.hero p+p{margin-top:1.8rem}
+
+/* sections */
+.sec{padding-block:clamp(2rem,5vw,4rem)}
+.sec-head{display:flex;align-items:baseline;flex-wrap:wrap;gap:.3rem 1rem;border-bottom:1px solid var(--line);padding-bottom:.9rem;margin-bottom:2rem}
+.sec-head .jp{font-size:.8rem;letter-spacing:.3em;color:var(--shu)}
+.sec-head h2{font:700 clamp(1.4rem,3vw,1.9rem)/1.3 var(--serif);letter-spacing:.04em}
+.empty{color:var(--ink-2)}
+
+/* goods */
+.goods{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:2.75rem 1.75rem}
+.card{appearance:none;display:block;width:100%;border:0;background:none;color:inherit;font:inherit;text-align:left;padding:0;cursor:pointer}
+.ph{position:relative;display:grid;place-items:center;aspect-ratio:4/5;background:var(--paper-2);overflow:hidden}
+.ph img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s ease}
+.card:hover .ph img{transform:scale(1.035)}
+.card.out .ph img{filter:grayscale(1);opacity:.55}
+.ph-mark{font:700 clamp(3rem,9vw,5.5rem)/1 var(--serif);color:var(--paper-3)}
+.tag{position:absolute;left:.6rem;top:.6rem;background:var(--ink);color:var(--paper);font:500 .72rem/1.4 var(--sans);letter-spacing:.08em;padding:.15rem .55rem}
+.tag.out{background:var(--shu);color:var(--shu-ink)}
+.tag.ex{left:auto;right:.6rem;background:var(--paper);color:var(--ink-2);border:1px solid var(--line)}
+.cap{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;border-top:1px solid var(--line);margin-top:.9rem;padding-top:.7rem}
+.nm{font:500 1.05rem/1.4 var(--serif);min-width:0;overflow-wrap:anywhere}
+.pr{font:500 .95rem/1.4 var(--sans);font-variant-numeric:tabular-nums;white-space:nowrap}
+
+/* how + delivery */
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:2rem}
+.steps li{border-top:2px solid var(--ink);padding-top:1rem}
+.steps b{display:block;font:700 2rem/1 var(--serif);color:var(--ai);margin-bottom:.6rem}
+.steps span{color:var(--ink-2)}
+.ships{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.ships>div{background:var(--paper);padding:1.2rem 1.3rem}
+.ships b{font:700 1.05rem/1.4 var(--serif);display:block}
+.ships small{display:block;color:var(--ink-2);font-size:.88rem;line-height:1.6}
+
+/* footer */
+.foot{background:var(--foot-bg);color:var(--foot-fg);margin-top:2rem}
+.waves{height:50px;background-color:var(--wave-a);background-image:
+  radial-gradient(circle at 100% 150%,var(--wave-a) 24%,var(--wave-b) 24%,var(--wave-b) 28%,var(--wave-a) 28%,var(--wave-a) 36%,var(--wave-b) 36%,var(--wave-b) 40%,transparent 40%,transparent),
+  radial-gradient(circle at 0 150%,var(--wave-a) 24%,var(--wave-b) 24%,var(--wave-b) 28%,var(--wave-a) 28%,var(--wave-a) 36%,var(--wave-b) 36%,var(--wave-b) 40%,transparent 40%,transparent),
+  radial-gradient(circle at 50% 100%,var(--wave-b) 10%,var(--wave-a) 10%,var(--wave-a) 23%,var(--wave-b) 23%,var(--wave-b) 30%,var(--wave-a) 30%,var(--wave-a) 43%,var(--wave-b) 43%,var(--wave-b) 50%,var(--wave-a) 50%,var(--wave-a) 63%,var(--wave-b) 63%,var(--wave-b) 71%,transparent 71%,transparent),
+  radial-gradient(circle at 100% 50%,var(--wave-b) 5%,var(--wave-a) 5%,var(--wave-a) 15%,var(--wave-b) 15%,var(--wave-b) 20%,var(--wave-a) 20%,var(--wave-a) 29%,var(--wave-b) 29%,var(--wave-b) 34%,var(--wave-a) 34%,var(--wave-a) 44%,var(--wave-b) 44%,var(--wave-b) 49%,transparent 49%,transparent),
+  radial-gradient(circle at 0 50%,var(--wave-b) 5%,var(--wave-a) 5%,var(--wave-a) 15%,var(--wave-b) 15%,var(--wave-b) 20%,var(--wave-a) 20%,var(--wave-a) 29%,var(--wave-b) 29%,var(--wave-b) 34%,var(--wave-a) 34%,var(--wave-a) 44%,var(--wave-b) 44%,var(--wave-b) 49%,transparent 49%,transparent);
+  background-size:100px 50px}
+.foot .wrap{display:flex;flex-wrap:wrap;gap:1.5rem 3rem;justify-content:space-between;padding-block:2.2rem 2.6rem}
+.foot h3{font:700 1.2rem/1.3 var(--serif);letter-spacing:.06em;margin-bottom:.6rem}
+.foot p{max-width:30rem;opacity:.85;font-size:.95rem}
+.foot a{color:var(--foot-fg)}
+.contacts{display:grid;gap:.3rem;font-size:.95rem;align-content:start}
+
+/* layers */
+.scrim{position:fixed;inset:0;background:rgba(10,12,16,.55);z-index:40}
+.layer{position:fixed;z-index:50;background:var(--paper);color:var(--ink);overflow:auto;overscroll-behavior:contain}
+.layer.side{top:0;right:0;bottom:0;width:min(520px,100%);border-left:1px solid var(--line);padding:env(safe-area-inset-top,0px) env(safe-area-inset-right,0px) env(safe-area-inset-bottom,0px) 0}
+.layer.side.wide{width:min(680px,100%)}
+.layer.modal{top:50%;left:50%;transform:translate(-50%,-50%);width:min(940px,calc(100% - 32px));max-height:calc(100% - 32px);border:1px solid var(--line)}
+@media (max-width:640px){
+  .layer.modal{top:0;left:0;transform:none;width:100%;height:100%;max-height:none;border:0;padding:env(safe-area-inset-top,0px) env(safe-area-inset-right,0px) env(safe-area-inset-bottom,0px) env(safe-area-inset-left,0px)}
+}
+.lh{position:sticky;top:0;z-index:2;display:flex;justify-content:space-between;align-items:center;gap:1rem;background:var(--paper);border-bottom:1px solid var(--line);padding:.9rem 1.25rem}
+.lh .jp{font-size:.72rem;letter-spacing:.3em;color:var(--shu)}
+.lh h2{font:700 1.25rem/1.3 var(--serif);letter-spacing:.04em}
+.lb{padding:1.25rem}
+.xbtn{appearance:none;flex:none;width:2.4rem;height:2.4rem;border:1px solid var(--line);background:var(--paper);color:var(--ink);font:400 1.5rem/1 var(--sans);cursor:pointer}
+.xbtn:hover{background:var(--paper-2)}
+
+/* product modal */
+.pm{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr)}
+@media (max-width:640px){.pm{grid-template-columns:minmax(0,1fr)}}
+.pmain{display:grid;place-items:center;aspect-ratio:4/5;background:var(--paper-2);overflow:hidden}
+.pmain img{width:100%;height:100%;object-fit:cover}
+.pthumbs{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.5rem}
+.tb{appearance:none;width:3.4rem;aspect-ratio:4/5;padding:0;border:1px solid var(--line);background:var(--paper-2);cursor:pointer;overflow:hidden}
+.tb img{width:100%;height:100%;object-fit:cover;display:block}
+.tb[aria-current="true"]{border-color:var(--ink);outline:1px solid var(--ink)}
+.pleft{padding:1rem}
+.pinfo{padding:1.5rem;display:flex;flex-direction:column;gap:1.1rem;min-width:0}
+.pinfo .top-row{display:flex;justify-content:space-between;gap:1rem;align-items:flex-start}
+.pinfo h2{font:700 clamp(1.4rem,3vw,1.9rem)/1.3 var(--serif);overflow-wrap:anywhere}
+.pinfo .price{font:500 1.4rem/1.3 var(--sans);font-variant-numeric:tabular-nums}
+.pinfo .desc{color:var(--ink-2);white-space:pre-line;overflow-wrap:anywhere}
+.qty{display:inline-flex;align-items:center;border:1px solid var(--ink)}
+.qty button{appearance:none;width:2.4rem;height:2.4rem;border:0;background:transparent;color:var(--ink);font:500 1.2rem/1 var(--sans);cursor:pointer}
+.qty button:hover{background:var(--paper-2)}
+.qv{min-width:2.4rem;text-align:center;font-variant-numeric:tabular-nums}
+.row{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center}
+
+/* cart lines */
+.line{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:.9rem;padding:1rem 0;border-bottom:1px solid var(--line);align-items:start}
+.line .th{aspect-ratio:4/5;background:var(--paper-2);overflow:hidden;display:grid;place-items:center}
+.line .th img{width:100%;height:100%;object-fit:cover}
+.line .th .ph-mark{font-size:1.6rem}
+.line .nm{font-size:1rem}
+.line .sum{font-variant-numeric:tabular-nums;font-weight:500;white-space:nowrap}
+.totals{display:grid;gap:.4rem;padding:1.1rem 0}
+.totals div{display:flex;justify-content:space-between;gap:1rem;font-variant-numeric:tabular-nums}
+.totals .grand{border-top:1px solid var(--ink);padding-top:.7rem;margin-top:.3rem;font:700 1.2rem/1.4 var(--serif)}
+.note{color:var(--ink-2);font-size:.9rem}
+
+/* forms */
+.blk{padding-bottom:1.4rem;margin-bottom:1.4rem;border-bottom:1px solid var(--line)}
+.blk:last-child{border-bottom:0;margin-bottom:0}
+.blk-head{display:flex;align-items:baseline;gap:.8rem;margin-bottom:1rem}
+.blk-head .jp{font-size:.75rem;letter-spacing:.28em;color:var(--shu)}
+.blk-head h3{font:700 1.1rem/1.4 var(--serif);letter-spacing:.04em}
+.fld{display:grid;gap:.35rem;margin-bottom:1rem}
+.fld>label,.lbl{font:500 .8rem/1.4 var(--sans);letter-spacing:.06em;color:var(--ink-2)}
+.fld small{color:var(--ink-3);font-size:.8rem;line-height:1.5}
+input[type=text],input[type=tel],input[type=number],input[type=url],textarea,select{width:100%;min-width:0;font:inherit;color:var(--ink);background:var(--paper);border:1px solid var(--ink-3);border-radius:2px;padding:.65rem .75rem}
+textarea{min-height:5.5rem;resize:vertical}
+.opts{display:grid;gap:.6rem;margin-bottom:1rem}
+.opt{display:flex;gap:.75rem;align-items:flex-start;border:1px solid var(--line);padding:.75rem .9rem;cursor:pointer}
+.opt:has(input:checked){border-color:var(--ink);background:var(--paper-2)}
+.opt input{accent-color:var(--ai);margin:.4rem 0 0;flex:none}
+.opt b{display:block;font:500 1rem/1.4 var(--sans)}
+.opt small{display:block;color:var(--ink-2);font-size:.85rem;line-height:1.5}
+.seg{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1rem}
+.seg .opt{padding:.5rem .85rem;align-items:center}
+.seg .opt input{margin:0}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 .9rem}
+@media (max-width:480px){.grid2{grid-template-columns:minmax(0,1fr)}}
+.err{color:var(--shu);font-weight:500;margin:.5rem 0}
+.paybox{border:1px solid var(--ink);padding:1.1rem 1.2rem;display:grid;gap:.6rem}
+.cardnum{font:600 clamp(1.15rem,4.4vw,1.55rem)/1.3 var(--sans);letter-spacing:.1em;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.order{white-space:pre-wrap;overflow-wrap:anywhere;font:.9rem/1.6 ui-monospace,Menlo,Consolas,monospace;background:var(--paper-2);padding:1rem;border:1px solid var(--line);margin:1rem 0}
+.done{display:grid;gap:1rem;justify-items:start}
+
+/* admin */
+.fab{position:fixed;z-index:30;left:max(16px,env(safe-area-inset-left,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));display:flex;gap:.6rem;align-items:center;background:var(--ink);color:var(--paper);border:0;padding:.7rem 1.1rem;font:500 .9rem/1.2 var(--sans);letter-spacing:.05em;cursor:pointer;box-shadow:0 4px 18px rgba(0,0,0,.25)}
+.fab .jp{font-size:.75rem;letter-spacing:.2em;opacity:.8}
+.fab:hover{background:var(--ai);color:var(--ai-ink)}
+.tabs{display:flex;border-bottom:1px solid var(--line);overflow-x:auto;padding-inline:1.25rem;gap:1.4rem}
+.tabs button{appearance:none;background:none;border:0;border-bottom:2px solid transparent;padding:.8rem 0;color:var(--ink-2);font:500 .95rem/1.2 var(--sans);cursor:pointer;white-space:nowrap}
+.tabs button[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--ink)}
+.checks{list-style:none;margin:0 0 1.4rem;padding:0;display:grid;gap:.35rem;font-size:.92rem}
+.checks li::before{content:"○";display:inline-block;width:1.5rem;color:var(--ink-3)}
+.checks li.ok::before{content:"●";color:var(--ai)}
+.checks li.ok{color:var(--ink-2)}
+.prow{display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:.8rem;align-items:center;padding:.7rem 0;border-bottom:1px solid var(--line)}
+.prow .th{width:56px;aspect-ratio:4/5;background:var(--paper-2);overflow:hidden;display:grid;place-items:center}
+.prow .th img{width:100%;height:100%;object-fit:cover}
+.prow .th .ph-mark{font-size:1.4rem}
+.prow .nm{font-size:.98rem}
+.prow small{display:block;color:var(--ink-3);font-size:.82rem}
+.photos{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1rem}
+.ph-item{width:104px;display:grid;gap:.3rem}
+.ph-item img{width:104px;aspect-ratio:4/5;object-fit:cover;background:var(--paper-2);display:block}
+.ph-act{display:grid;gap:.15rem;justify-items:start}
+.savebar{position:sticky;bottom:0;z-index:2;background:var(--paper);border-top:1px solid var(--line);padding:.9rem 1.25rem;display:flex;flex-wrap:wrap;gap:.75rem;align-items:center;justify-content:space-between}
+.savebar .st{font-size:.88rem;color:var(--ink-2);min-width:0;flex:1 1 12rem}
+.savebar .st.bad{color:var(--shu);font-weight:500}
+.carrier{border:1px solid var(--line);padding:1rem;margin-bottom:.9rem}
+.carrier h4{margin:0 0 .6rem;font:700 1.05rem/1.4 var(--serif)}
+.check{display:flex;gap:.6rem;align-items:center;margin-bottom:.8rem;font-weight:500}
+.check input{accent-color:var(--ai);width:1.1rem;height:1.1rem}
+
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:70;max-width:calc(100% - 32px);background:var(--ink);color:var(--paper);padding:.7rem 1.1rem;font-size:.92rem;line-height:1.5}
+
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+  .hanko.stamp{opacity:1}
+}
+
+/* ===== Liquid Glass ===== */
+html:root,html:root:not([data-theme="light"]),html:root[data-theme="dark"],html:root[data-theme="light"]{
+ color-scheme:dark;
+ --paper:rgba(255,255,255,.14);--paper-2:rgba(255,255,255,.12);--paper-3:rgba(255,255,255,.22);
+ --ink:#fff;--ink-2:rgba(255,255,255,.86);--ink-3:rgba(255,255,255,.7);
+ --ai:#fff;--ai-ink:#14203a;--shu:#ff7a9c;--shu-ink:#2a0b16;--line:rgba(255,255,255,.3);
+ --glass:rgba(255,255,255,.14);--edge:rgba(255,255,255,.42);--shadow:0 18px 50px rgba(20,30,70,.3);
+ --blur:blur(26px) saturate(1.9) brightness(1.05);
+ --serif:-apple-system,BlinkMacSystemFont,"SF Pro Display","Inter","Segoe UI",system-ui,sans-serif;
+ --sans:-apple-system,BlinkMacSystemFont,"SF Pro Text","Inter","Segoe UI",system-ui,sans-serif;
+}
+body{background:#7fa0c9;color:#fff}
+body::before{display:none}
+.bgimg{position:fixed;inset:0;z-index:-3;background:#7fa0c9 none center/cover no-repeat;transform:scale(1.08);animation:drift 30s ease-in-out infinite alternate}
+.bgimg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,30,70,.2),rgba(20,30,70,.42))}
+@keyframes drift{to{transform:scale(1.16) translate(-1.5%,-1%)}}
+#petals{position:fixed;inset:0;z-index:-2;pointer-events:none}
+.top,.hero-box,.card,.steps li,.ships>div,.foot,.ownerbar{background:var(--glass);border:1px solid var(--edge);box-shadow:inset 0 1px 0 rgba(255,255,255,.65),inset 0 -1px 0 rgba(255,255,255,.1),var(--shadow);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur)}
+.top{top:calc(env(safe-area-inset-top,0px) + 10px);margin:10px max(10px,env(safe-area-inset-left,0px)) 0;border-radius:30px}
+.top .wrap{min-height:60px}
+.brand{letter-spacing:0}
+.hero .wrap{grid-template-columns:minmax(0,1fr)}
+.hero-box{padding:clamp(1.5rem,4vw,3rem);border-radius:36px;max-width:46rem}
+.hero h1{letter-spacing:-.03em}
+.sec-head{border-bottom-color:var(--line)}
+.goods{gap:1.25rem}
+.card{padding:.7rem;border-radius:28px;transition:transform .35s cubic-bezier(.3,1.4,.5,1)}
+.card:hover{transform:translateY(-4px)}
+.ph{border-radius:20px}
+.cap{border-top:0;margin-top:.7rem;padding:0 .3rem .2rem}
+.ph-mark{color:rgba(255,255,255,.55)}
+.steps li{padding:1.3rem;border-radius:24px}
+.ships{background:none;border:0;gap:14px}
+.ships>div{border-radius:24px}
+.waves{display:none}
+.foot{margin:2rem max(10px,env(safe-area-inset-left,0px)) 14px;border-radius:34px;color:#fff}
+.foot .wrap{align-items:flex-start}
+.foot a:not(.btn){color:#fff}
+.contacts{display:grid;gap:.7rem;align-content:start;justify-items:start}
+.qrcol{display:grid;gap:.5rem;justify-items:center}
+.qrcol small{color:var(--ink-2)}
+.qrbox{width:150px;aspect-ratio:1;background:#fff;border-radius:20px;padding:12px}
+.qrbox svg{width:100%;height:100%;display:block}
+.btn{border-radius:999px;background:rgba(255,255,255,.24);color:#fff;border:1px solid var(--edge);box-shadow:inset 0 1px 0 rgba(255,255,255,.6);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);transition:transform .35s cubic-bezier(.3,1.5,.5,1),background .25s}
+.btn:hover{background:rgba(255,255,255,.38);border-color:var(--edge);color:#fff;transform:scale(1.04)}
+.btn:active{transform:scale(.97)}
+.btn.ghost{background:rgba(255,255,255,.08);color:#fff}
+.btn.ghost:hover{background:rgba(255,255,255,.22);color:#fff;border-color:var(--edge)}
+.cartbtn{border-radius:999px;border-color:var(--edge);background:rgba(255,255,255,.18);color:#fff}
+.cartbtn:hover{background:rgba(255,255,255,.3)}
+.tag{background:rgba(10,20,50,.55);color:#fff;border-radius:999px;padding:.15rem .65rem}
+.tag.out{background:var(--shu);color:var(--shu-ink)}
+.tag.ex{background:rgba(255,255,255,.25);color:#fff;border:1px solid var(--edge)}
+.fab{background:rgba(255,255,255,.22);color:#fff;border:1px solid var(--edge);border-radius:999px;-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur)}
+.fab:hover{background:rgba(255,255,255,.34);color:#fff}
+.toast{background:rgba(20,30,60,.72);color:#fff;border-radius:999px;-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur)}
+.scrim{background:rgba(10,20,50,.35);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.layer{background:rgba(28,40,80,.5);color:#fff;-webkit-backdrop-filter:blur(34px) saturate(1.8);backdrop-filter:blur(34px) saturate(1.8)}
+.layer.side{border-radius:32px 0 0 32px;border-left:1px solid var(--edge)}
+.layer.modal{border-radius:32px;border:1px solid var(--edge)}
+@media (max-width:640px){.layer.side,.layer.modal{border-radius:0}}
+.lh,.savebar{background:rgba(255,255,255,.08);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px)}
+.xbtn{border-radius:50%;background:rgba(255,255,255,.18);color:#fff;border-color:var(--edge)}
+.xbtn:hover{background:rgba(255,255,255,.3)}
+input[type=text],input[type=tel],input[type=number],input[type=url],textarea,select{background:rgba(255,255,255,.12);color:#fff;border:1px solid var(--edge);border-radius:14px}
+::placeholder{color:rgba(255,255,255,.55)}
+select option{color:#111;background:#fff}
+.opt{border-radius:18px}
+.opt:has(input:checked){background:rgba(255,255,255,.22);border-color:#fff}
+.paybox,.carrier{border-color:var(--edge);background:rgba(255,255,255,.1);border-radius:20px}
+.order{border-radius:16px;color:#fff}
+.qty{border-radius:999px;overflow:hidden;border-color:var(--edge)}
+.pmain,.tb,.line .th,.prow .th{border-radius:18px}
+.ph-item img{border-radius:14px}
+.hanko{background:rgba(255,255,255,.25);border:1px solid var(--edge);border-radius:50%;color:#fff;transform:none}
+.hanko.big{width:5rem;font-size:2.4rem}
+:focus-visible{outline-color:#fff}
+#root>*{opacity:0;transform:translateY(28px) scale(.97);filter:blur(12px);transition:opacity 1.1s cubic-bezier(.22,.8,.2,1),transform 1.1s cubic-bezier(.22,.8,.2,1),filter 1.1s;transition-delay:calc(var(--n,0)*.14s + .15s)}
+body.ready #root>*{opacity:1;transform:none;filter:none}
+#welcome{position:fixed;inset:0;z-index:100;display:grid;place-items:center;background:rgba(255,255,255,.1);-webkit-backdrop-filter:blur(34px);backdrop-filter:blur(34px);transition:opacity 1s ease,visibility 1s,backdrop-filter 1s}
+#welcome h1{font:700 clamp(3rem,14vw,8rem)/1 var(--sans);letter-spacing:-.04em;color:#fff;text-shadow:0 6px 40px rgba(20,30,70,.4);animation:wel 2.4s cubic-bezier(.22,.8,.2,1) both}
+@keyframes wel{0%{opacity:0;filter:blur(18px);transform:scale(.88)}35%,72%{opacity:1;filter:blur(0);transform:scale(1)}100%{opacity:0;filter:blur(14px);transform:scale(1.06)}}
+body.ready #welcome{opacity:0;visibility:hidden;-webkit-backdrop-filter:blur(0);backdrop-filter:blur(0)}
+/* minimal */
+.bgimg{animation:none;transform:none}
+.bgimg::after{background:rgba(15,25,55,.4)}
+.hero-box{background:none;border:0;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none;padding:clamp(2rem,8vw,5rem) 0 1rem;max-width:40rem}
+.hero h1{font-weight:600;font-size:clamp(2.4rem,8vw,4.5rem)}
+.top{margin:10px;border-radius:999px;box-shadow:none}
+.top .wrap{min-height:52px}
+.card{background:none;border:0;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none;padding:0}
+.card:hover{transform:none}
+.ph{border-radius:24px;box-shadow:0 10px 30px rgba(0,0,0,.2)}
+.cap{margin-top:.8rem;padding:0}
+.steps li,.ships>div{background:none;border:0;border-top:1px solid var(--line);box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none;border-radius:0;padding:1rem 0 0}
+.steps b{font-size:1.4rem}
+.sec-head{border-bottom:0;margin-bottom:1.2rem}
+.sec{padding-block:clamp(1.5rem,4vw,3rem)}
+.foot{box-shadow:none}
+.qrbox{width:120px;border-radius:16px;padding:10px}
+/* white + soft motion */
+html:root,html:root:not([data-theme="light"]),html:root[data-theme="dark"],html:root[data-theme="light"]{
+ color-scheme:light;
+ --paper:#fff;--paper-2:#f5f6fa;--paper-3:#eceef5;
+ --ink:#12141c;--ink-2:rgba(18,20,28,.72);--ink-3:rgba(18,20,28,.5);
+ --ai:#12141c;--ai-ink:#fff;--shu:#ff5c85;--shu-ink:#fff;--line:rgba(18,20,28,.1);
+ --glass:rgba(255,255,255,.72);--edge:rgba(18,20,28,.08);--shadow:0 12px 40px rgba(40,50,100,.1);
+ --blur:blur(24px) saturate(1.8);
+}
+html{scroll-behavior:smooth}
+body{background:#fff;color:var(--ink)}
+.bgimg{background:#fff;transform:none;animation:none}
+.bgimg::before,.bgimg::after{content:"";position:absolute;inset:auto;width:46vmax;height:46vmax;border-radius:50%;filter:blur(80px);opacity:.45;animation:float 22s ease-in-out infinite alternate}
+.bgimg::before{left:-14vmax;bottom:-16vmax;background:#cfe0ff}
+.bgimg::after{right:-12vmax;top:-14vmax;background:#ffd6e6;animation-delay:-8s}
+@keyframes float{to{transform:translate(4vmax,-3vmax) scale(1.12)}}
+.top,.foot,.ownerbar{border-color:var(--edge);box-shadow:var(--shadow)}
+.brand{display:inline-flex;align-items:center;gap:.65rem;font-weight:700;letter-spacing:-.01em}
+.brand::before{content:"";width:38px;height:38px;border-radius:12px;background:url("data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBAUEBAYFBQUGBgYHCQ4JCQgICRINDQoOFRIWFhUSFBQXGiEcFxgfGRQUHScdHyIjJSUlFhwpLCgkKyEkJST/2wBDAQYGBgkICREJCREkGBQYJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCT/wAARCACMAIwDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD3jyfY0eQferQ4GBS4FKwFUQkd6PKPrVvaDQFFICoIj70vlmrgQYo8v5qQin5Zo2H0q75YpDGMUDKeyjbVry/ajyx6UAVdtIVq1s9qaYhQBWwaKseUPWm+V70AQc0HmpjGaaY+DQBEeBTD1qYxmm7DQK5dIo207BpKq4wHFFFLtJ7GlcBQ2BTg3FNEbn+E/lTvJf8Au0gDcKUHNKLZ/b86QqVOKAFpCKKWgBpBxTCMVLTSuaAI6DxTiuKTFADD1pKfSEcUANwKTYKdjiiqSAtxIpBGBxUgjXHQVTub6PTgryK7BztG31qs3iKL+C3kP1IFSBqlSANuB9RUHm3JOBDj6kCsxvEcn8Nsv4tUT+IbtvuxRL+BP9aLgbI+1OT8qIB6tnP5VNErBBvOWPXHTNc02t6g3SRV+iiom1K+fg3Un4HFIDrelRTFBglgD061x8lxcN96eQ/VjSafltSt8kn94OpouB1u2jbS0UxDcGjBp1FADaKcRTcYoGIVBphU+1SUUAR7TSbTUtJVJgVNdTdZqcfdcVjbeK3tUG6wk9sH9axBwBmpAZso2e1P69KUL60AV5HSLO4gcZ57VUsLme4dxP8AZGUgNFJbuSGHfIPT6gnPtXM6j4U1aDxDrl6051HQ9Vt1EljI/wDqXAw2Mn7rL1ArV8IQxNYLcRwrBGg8qGFBhYkHGAB9KANuRMCl0wZ1O3/380sgylSaSudSg47k/oaQHTmkqnqMpSe1RTjcxLfQKf64qaJyaYE9FYknhqOSR5P7T1dWdi2FuiFGTnAHYUw+GT/DresL/wBtwf6UAbtFYkXh+6hnilXX9TdY3DGORlKuAeQeO9axTJzvcH2Y0ASHFJUULkyzRMxbYRgn0I/xzUxGKAEooooAjuxus5h/sGsFeRXQuN0br6qRXOocCgB4rifFt5rOrGDT9F1IaXcw38Mkjkkb4VY70OB34rtgwAzWB4p8i3FpeMkaETqHkxgkdsmgDRguJNRgncIY423Im8YyeRn6VHpFg2m2Yt2ZG2njbn+tXVkBiXntSb19aAEc/LT9KDDUInwxUZyce1RxlZZkQ9CeabrL3RXbbs0aL/c4JpXGkb8kZuL6NmB2pGx/HI/+vVgq8ajy0D+oLYrltF1S+DG3uGkz1Rz39jV698VLpnE2JG/uqOaLhY2fMuP+fX/yIOaPMl3bfsz4/vbl/wAaoaT4mtdWXgGMg4IPatjbTEVvOcHBtpvqNv8AjT0bzBnY6+zDFS0lAFQER6mw/wCekAP/AHyxz/6EKt8GqN/lLu1kHcSR/mu7/wBkqe2ct1oAmIpKdRgUAQM52ketc4ZdrMPQ4rqCi45rHuPDsMkrSefcgMc7Q4AH5DNAGa0/vUT3kcfDSov1atQeH7JeWh8w/wDTR2b+ZqeHT7aH/V20Kf7qAUAYJu1kOI98h/2FLfyFG26fhLO4PuV2/wAyK6YJxjtUbLg0WAwIrDVHcOlukYU5LPIOPyzVt21m88UCwj0+2t9FtY1ae+uCWku3YH5IVU/KF4yzd+AO9aF4sF1p8ljc+Ysb8iSM4ZG7EfSqk2mjVtNuLC7vAEuImhkkhkaJ8EYJUjlT9DxSsAur3OkaEYmvLyG3EpIjMgxkj/8AXWY2k22qp5lrcW9znnMcob+RrUg8EWE0VrDfP/aVta2y20S3X71+OrlzyWIxk1Tm+Guj2WoRajYzXVnNEwZUVw8ZI9mBP5EUmirkWnaK2nzFwCoIINdBb65amMKzEMoxn1qhqltqC2TS/alkiQgONu08/iayo4ztFCJZ1Q1ezb/lp+lOGp2ZP+tUfWuaVacV4qgN+7uLacQ7JoiUlVjlu3IP6E0+24Irnoxl1HqRXQRnawxQgLZpKKKaACM00inUU2gGFMim+UDUtFSBGYagaH5qt01kyKAMe/whx7VTDAjg1c1mNioKpI56YRSx/IVVttCvh++ZCB/dJGfyoAVJZIzlHZT7GrMeqXOQHZH/AN5c1T3KJHiLDzEOGXuv1p0eNwoAn8QX8/8AZBOzeWdRtQYrn0vZsAG1lz7DP8q6WQo8aRnnnNSx20ZGKLAc1HduWwbecH3Q1N9qboYZgfdDXUR2aDmpfsy+9KwHL2Upku4l8uT7wPKGukVScHBqQQKDkVIFwMUwFA4oooqkAUUUUwCiiiiwCj3pTjFNrL8RapfaTYPPYWS3k4HyxOxRWPuwBx37GlYC7dXS2cZfq54UVDpmpCS1aa5mQKm4u5OFAHUknoKoCzutYHmTK0MbDgHqKo6n4VkuNPk0wlZrKbiVSSCwzkjjqDUgZmrXjeJ9Qt9V8NX6fZ2i2Fmh+SbDHDc4JHoe4q1Z22vZC3C2QH95Q2fyJrb0rRktERfLCKgACjjAHatZYFoAyra0f+PJbuavQ2+081a8tR2pdooAaBiilIxSUAFFFFABRRRTQBRSkYoqgEoopR1oASnDpQBS0AFFFFKwBjFFFFFgCiiilYApCMClpHpANooooAKKKKaQH//Z") center/cover;flex:none}
+.hero h1{font-weight:700;letter-spacing:-.04em}
+.hero p{color:var(--ink-2);max-width:34rem}
+.ph{overflow:hidden;box-shadow:0 10px 30px rgba(40,50,100,.12);transition:box-shadow .5s cubic-bezier(.16,1,.3,1)}
+.ph img{transition:transform .8s cubic-bezier(.16,1,.3,1)}
+.card{transition:transform .5s cubic-bezier(.16,1,.3,1)}
+.card:hover{transform:translateY(-5px)}
+.card:hover .ph{box-shadow:0 20px 44px rgba(40,50,100,.18)}
+.card:hover .ph img{transform:scale(1.05)}
+.ph-mark{color:rgba(18,20,28,.22)}
+.btn{background:#12141c;color:#fff;border:0;box-shadow:0 6px 18px rgba(18,20,28,.18);-webkit-backdrop-filter:none;backdrop-filter:none;transition:transform .45s cubic-bezier(.16,1,.3,1),background .3s,box-shadow .3s}
+.btn:hover{background:#262a3a;color:#fff;transform:translateY(-2px);box-shadow:0 10px 24px rgba(18,20,28,.22)}
+.btn:active{transform:scale(.97)}
+.btn.ghost{background:rgba(255,255,255,.75);color:var(--ink);border:1px solid var(--line);box-shadow:none}
+.btn.ghost:hover{background:#fff;color:var(--ink);border-color:var(--line)}
+.cartbtn{background:rgba(255,255,255,.8);color:var(--ink);border:1px solid var(--line)}
+.cartbtn:hover{background:#fff}
+.tag{background:rgba(255,255,255,.9);color:var(--ink);border:1px solid var(--line)}
+.tag.out{background:var(--shu);color:#fff;border:0}
+.tag.ex{background:#12141c;color:#fff;border:0}
+.fab{background:#12141c;color:#fff;border:0}
+.fab:hover{background:#262a3a;color:#fff}
+.toast{background:#12141c;color:#fff}
+.scrim{background:rgba(18,20,28,.25)}
+.layer{background:rgba(255,255,255,.86);color:var(--ink)}
+.layer.side{border-left:1px solid var(--line)}
+.layer.modal{border:1px solid var(--line)}
+.lh,.savebar{background:rgba(255,255,255,.6)}
+.xbtn{background:rgba(18,20,28,.06);color:var(--ink);border:0}
+.xbtn:hover{background:rgba(18,20,28,.12)}
+input[type=text],input[type=tel],input[type=number],input[type=url],textarea,select{background:rgba(255,255,255,.85);color:var(--ink);border:1px solid var(--line)}
+::placeholder{color:rgba(18,20,28,.4)}
+.opt:has(input:checked){background:#fff;border-color:#12141c}
+.paybox,.carrier{border-color:var(--line);background:rgba(255,255,255,.6)}
+.order{color:var(--ink)}
+.qty{border-color:var(--line)}
+.hanko{background:#12141c;color:#fff;border:0}
+.foot a:not(.btn){color:var(--ink)}
+.qrbox{border:1px solid var(--line)}
+:focus-visible{outline-color:#12141c}
+#root>*{transform:translateY(18px) scale(.985);filter:blur(8px);transition:opacity 1.2s cubic-bezier(.16,1,.3,1),transform 1.2s cubic-bezier(.16,1,.3,1),filter 1.2s cubic-bezier(.16,1,.3,1);transition-delay:calc(var(--n,0)*.1s + .1s)}
+#welcome{background:rgba(255,255,255,.78);-webkit-backdrop-filter:blur(24px);backdrop-filter:blur(24px);transition:opacity 1.1s cubic-bezier(.16,1,.3,1),visibility 1.1s}
+#welcome h1{color:var(--ink);text-shadow:none;font-weight:600;animation:wel 2.5s cubic-bezier(.16,1,.3,1) both}
+@keyframes wel{0%{opacity:0;filter:blur(16px);transform:translateY(16px) scale(.97);letter-spacing:.06em}40%,72%{opacity:1;filter:blur(0);transform:none;letter-spacing:-.04em}100%{opacity:0;filter:blur(10px);transform:translateY(-10px) scale(1.03);letter-spacing:-.04em}}
+/* open/close motion + report */
+.tools{display:flex;align-items:center;gap:.6rem}
+select.lang{appearance:none;-webkit-appearance:none;background:rgba(255,255,255,.8) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%2312141c' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat right .75rem center/10px;border:1px solid var(--line);border-radius:999px;padding:.5rem 1.9rem .5rem .9rem;font:inherit;font-size:.9rem;color:var(--ink);cursor:pointer;max-width:9.5rem;transition:background-color .3s}
+select.lang:hover{background-color:#fff}
+.tag.stock{left:auto;right:.7rem}
+.foot,.foot h3{color:var(--ink)}
+.foot p{color:var(--ink-2)}
+.tag.out{background:rgba(255,255,255,.92);color:#d1245a;border:1px solid var(--line)}
+.tag.ex{background:rgba(255,255,255,.92);color:var(--ink-2);border:1px solid var(--line)}
+.card.out .ph{background:var(--paper-2)}
+#welcome h1{font-size:clamp(2.2rem,8vw,4.8rem);text-align:center;max-width:14ch;padding:0 1.2rem;text-wrap:balance;line-height:1.05}
+.card:active{transform:scale(.97)}
+.scrim{animation:fade .35s ease both}
+.scrim.leaving{animation:fadeout .26s ease both;pointer-events:none}
+.layer{animation:fade .3s ease both}
+.layer.modal{animation:popin .55s cubic-bezier(.16,1,.3,1) both}
+.layer.side{animation:slidein .5s cubic-bezier(.16,1,.3,1) both}
+.layer.leaving{pointer-events:none;animation:popout .26s cubic-bezier(.4,0,1,1) both}
+.layer.side.leaving{animation:slideout .26s cubic-bezier(.4,0,1,1) both}
+@keyframes fade{from{opacity:0}}
+@keyframes fadeout{to{opacity:0}}
+@keyframes popin{from{opacity:0;transform:translate(-50%,-47%) scale(.92);filter:blur(10px)}}
+@keyframes popout{to{opacity:0;transform:translate(-50%,-48%) scale(.96);filter:blur(6px)}}
+@keyframes slidein{from{opacity:0;transform:translateX(40px)}}
+@keyframes slideout{to{opacity:0;transform:translateX(40px)}}
+@keyframes sheetin{from{opacity:0;transform:translateY(40px)}}
+@keyframes sheetout{to{opacity:0;transform:translateY(40px)}}
+@media (max-width:640px){.layer.modal{animation:sheetin .5s cubic-bezier(.16,1,.3,1) both}.layer.modal.leaving{animation:sheetout .26s cubic-bezier(.4,0,1,1) both}}
+@keyframes imgin{from{opacity:0;transform:scale(1.06)}}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}}
+.pm .pleft{animation:imgin .8s cubic-bezier(.16,1,.3,1) both}
+.pm .pinfo>*{animation:rise .6s cubic-bezier(.16,1,.3,1) both}
+.pm .pinfo>*:nth-child(1){animation-delay:.12s}.pm .pinfo>*:nth-child(2){animation-delay:.18s}.pm .pinfo>*:nth-child(3){animation-delay:.24s}.pm .pinfo>*:nth-child(4){animation-delay:.3s}.pm .pinfo>*:nth-child(5){animation-delay:.36s}
+.report{margin-top:1.2rem;background:none;border:0;color:var(--ink-3);font:inherit;font-size:.9rem;cursor:pointer;padding:.4rem .2rem;border-radius:8px;transition:color .2s}
+.report:hover{color:#e0335f}
+.rp{padding:1.2rem 1.4rem;display:grid;gap:1rem}
+.rp textarea{width:100%;min-height:100px;padding:.7rem .9rem;font:inherit}
+.rp .btn{width:100%;justify-content:center}
+.rp-out{display:grid;gap:.7rem}
+</style><script type="application/json" id="state">{"v":1,"shop":{"name":"AirPods_store","tagline":"A small shop for AirPods and accessories. Pick your items, send payment to our card, and we ship your parcel with the postal service that suits you best.","about":"","telegram":"","phone":"","instagram":""},"pay":{"card":"","holder":"","bank":"","jar":"","note":""},"ship":{"np":{"enabled":true,"mode":"tariff","fee":0,"note":""},"up":{"enabled":true,"mode":"tariff","fee":0,"note":""},"meest":{"enabled":false,"mode":"tariff","fee":0,"note":""},"justin":{"enabled":false,"mode":"tariff","fee":0,"note":""},"pickup":{"enabled":false,"mode":"free","fee":0,"note":""}},"products":[{"id":"ex1","name":"какі слонішкі","price":380,"desc":"Sample product. The owner replaces it with a real one in the management panel.","imgs":[],"inStock":true,"example":false},{"id":"ex2","name":"Charging cable","price":290,"desc":"Sample product. Name, price and photos can be edited or removed.","imgs":[],"inStock":true,"example":true},{"id":"ex3","name":"Spare ear tips","price":220,"desc":"Sample product. The “Example” label disappears once the owner edits the card.","imgs":[],"inStock":false,"example":true}]}</script><script type="text/plain" id="src-css">/* Liquid glass over cherry blossoms */
+:root{
+  --paper:#EFEEE8;--paper-2:#E5E3DB;--paper-3:#D6D3C8;
+  --ink:#1B1E23;--ink-2:#454A52;--ink-3:#5F646C;
+  --ai:#243B5E;--ai-ink:#F3F2EC;
+  --shu:#BF3A2A;--shu-ink:#FFFFFF;
+  --line:rgba(27,30,35,.2);
+  --foot-bg:#1B2D4B;--foot-fg:#E9E7E0;--wave-a:#1B2D4B;--wave-b:#2B4872;
+  --serif:'Noto Serif JP','Hiragino Mincho ProN','Yu Mincho','PT Serif',Georgia,serif;
+  --sans:'Noto Sans JP','Hiragino Sans','Yu Gothic',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --paper:#14161A;--paper-2:#1C1F25;--paper-3:#292D35;
+    --ink:#E8E6DF;--ink-2:#B1B5BC;--ink-3:#8D929A;
+    --ai:#9DB9E6;--ai-ink:#14161A;
+    --shu:#E0604A;--shu-ink:#1A0D0A;
+    --line:rgba(232,230,223,.2);
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#14161A;--paper-2:#1C1F25;--paper-3:#292D35;
+  --ink:#E8E6DF;--ink-2:#B1B5BC;--ink-3:#8D929A;
+  --ai:#9DB9E6;--ai-ink:#14161A;
+  --shu:#E0604A;--shu-ink:#1A0D0A;
+  --line:rgba(232,230,223,.2);
+  color-scheme:dark;
+}
+
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--paper);color:var(--ink);font:400 16px/1.75 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body.lock{overflow:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--paper);z-index:60}
+h1,h2,h3,p{margin:0}
+a{color:var(--ai)}
+:focus-visible{outline:2px solid var(--ai);outline-offset:2px}
+.jp{font-family:var(--sans)}
+
+.wrap{width:100%;max-width:1180px;margin-inline:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+@media (min-width:720px){
+  .wrap{padding-left:max(32px,env(safe-area-inset-left,0px));padding-right:max(32px,env(safe-area-inset-right,0px))}
+}
+
+/* hanko */
+.hanko{display:inline-grid;place-items:center;flex:none;width:2.1rem;aspect-ratio:1;background:var(--shu);color:var(--shu-ink);font:700 1.1rem/1 var(--serif);border-radius:3px;transform:rotate(-4deg)}
+.hanko.big{width:5.5rem;font-size:2.6rem;border-radius:5px}
+.hanko.stamp{animation:stamp .55s cubic-bezier(.2,.8,.2,1) both}
+@keyframes stamp{0%{transform:scale(1.9) rotate(-14deg);opacity:0}60%{transform:scale(.94) rotate(-4deg);opacity:1}100%{transform:scale(1) rotate(-4deg);opacity:1}}
+
+/* buttons */
+.btn{appearance:none;display:inline-block;border:1px solid var(--ink);background:var(--ink);color:var(--paper);padding:.75rem 1.4rem;font:500 .95rem/1.3 var(--sans);letter-spacing:.05em;cursor:pointer;border-radius:0;text-decoration:none;text-align:center}
+.btn:hover{background:var(--ai);border-color:var(--ai);color:var(--ai-ink)}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.ghost:hover{background:var(--paper-2);color:var(--ink);border-color:var(--ink)}
+.btn[disabled]{opacity:.45;cursor:not-allowed}
+.btn.sm{padding:.45rem .9rem;font-size:.85rem}
+.lnk{appearance:none;background:none;border:0;padding:0;color:var(--ai);font:inherit;font-size:.85rem;text-decoration:underline;cursor:pointer}
+.lnk.danger{color:var(--shu)}
+
+/* header */
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--paper);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:64px}
+.brand{display:flex;align-items:center;gap:.8rem;min-width:0;font:700 1.15rem/1.2 var(--serif);letter-spacing:.06em}
+.brand>span:last-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cartbtn{appearance:none;display:flex;align-items:center;gap:.55rem;background:transparent;color:var(--ink);border:1px solid var(--ink);padding:.45rem .85rem;font:500 .9rem/1.2 var(--sans);cursor:pointer;flex:none}
+.cartbtn .jp{font-size:.72rem;letter-spacing:.18em;color:var(--ink-3)}
+.cartbtn:hover{background:var(--paper-2)}
+.count{display:inline-grid;place-items:center;min-width:1.5rem;height:1.5rem;padding:0 .35rem;background:var(--shu);color:var(--shu-ink);font:600 .8rem/1 var(--sans);font-variant-numeric:tabular-nums;border-radius:999px}
+.count[data-zero]{background:var(--paper-3);color:var(--ink-2)}
+
+/* owner strip */
+.ownerbar{background:var(--paper-2);border-bottom:1px solid var(--line);font-size:.9rem}
+.ownerbar .wrap{display:flex;flex-wrap:wrap;gap:.6rem 1rem;align-items:center;justify-content:space-between;padding-block:.6rem}
+
+/* hero */
+.hero{padding-block:clamp(2.5rem,7vw,6rem) clamp(2rem,5vw,4rem)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(1rem,4vw,4rem);align-items:stretch}
+.eyebrow{font:500 .78rem/1.4 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--ink-2)}
+.hero h1{font:700 clamp(2.3rem,7vw,5rem)/1.14 var(--serif);letter-spacing:.04em;margin:.7rem 0 1.3rem;text-wrap:balance;overflow-wrap:anywhere}
+.hero p{max-width:34rem;color:var(--ink-2);font-size:1.05rem}
+.hero p+p{margin-top:1.8rem}
+
+/* sections */
+.sec{padding-block:clamp(2rem,5vw,4rem)}
+.sec-head{display:flex;align-items:baseline;flex-wrap:wrap;gap:.3rem 1rem;border-bottom:1px solid var(--line);padding-bottom:.9rem;margin-bottom:2rem}
+.sec-head .jp{font-size:.8rem;letter-spacing:.3em;color:var(--shu)}
+.sec-head h2{font:700 clamp(1.4rem,3vw,1.9rem)/1.3 var(--serif);letter-spacing:.04em}
+.empty{color:var(--ink-2)}
+
+/* goods */
+.goods{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:2.75rem 1.75rem}
+.card{appearance:none;display:block;width:100%;border:0;background:none;color:inherit;font:inherit;text-align:left;padding:0;cursor:pointer}
+.ph{position:relative;display:grid;place-items:center;aspect-ratio:4/5;background:var(--paper-2);overflow:hidden}
+.ph img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s ease}
+.card:hover .ph img{transform:scale(1.035)}
+.card.out .ph img{filter:grayscale(1);opacity:.55}
+.ph-mark{font:700 clamp(3rem,9vw,5.5rem)/1 var(--serif);color:var(--paper-3)}
+.tag{position:absolute;left:.6rem;top:.6rem;background:var(--ink);color:var(--paper);font:500 .72rem/1.4 var(--sans);letter-spacing:.08em;padding:.15rem .55rem}
+.tag.out{background:var(--shu);color:var(--shu-ink)}
+.tag.ex{left:auto;right:.6rem;background:var(--paper);color:var(--ink-2);border:1px solid var(--line)}
+.cap{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;border-top:1px solid var(--line);margin-top:.9rem;padding-top:.7rem}
+.nm{font:500 1.05rem/1.4 var(--serif);min-width:0;overflow-wrap:anywhere}
+.pr{font:500 .95rem/1.4 var(--sans);font-variant-numeric:tabular-nums;white-space:nowrap}
+
+/* how + delivery */
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:2rem}
+.steps li{border-top:2px solid var(--ink);padding-top:1rem}
+.steps b{display:block;font:700 2rem/1 var(--serif);color:var(--ai);margin-bottom:.6rem}
+.steps span{color:var(--ink-2)}
+.ships{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.ships>div{background:var(--paper);padding:1.2rem 1.3rem}
+.ships b{font:700 1.05rem/1.4 var(--serif);display:block}
+.ships small{display:block;color:var(--ink-2);font-size:.88rem;line-height:1.6}
+
+/* footer */
+.foot{background:var(--foot-bg);color:var(--foot-fg);margin-top:2rem}
+.waves{height:50px;background-color:var(--wave-a);background-image:
+  radial-gradient(circle at 100% 150%,var(--wave-a) 24%,var(--wave-b) 24%,var(--wave-b) 28%,var(--wave-a) 28%,var(--wave-a) 36%,var(--wave-b) 36%,var(--wave-b) 40%,transparent 40%,transparent),
+  radial-gradient(circle at 0 150%,var(--wave-a) 24%,var(--wave-b) 24%,var(--wave-b) 28%,var(--wave-a) 28%,var(--wave-a) 36%,var(--wave-b) 36%,var(--wave-b) 40%,transparent 40%,transparent),
+  radial-gradient(circle at 50% 100%,var(--wave-b) 10%,var(--wave-a) 10%,var(--wave-a) 23%,var(--wave-b) 23%,var(--wave-b) 30%,var(--wave-a) 30%,var(--wave-a) 43%,var(--wave-b) 43%,var(--wave-b) 50%,var(--wave-a) 50%,var(--wave-a) 63%,var(--wave-b) 63%,var(--wave-b) 71%,transparent 71%,transparent),
+  radial-gradient(circle at 100% 50%,var(--wave-b) 5%,var(--wave-a) 5%,var(--wave-a) 15%,var(--wave-b) 15%,var(--wave-b) 20%,var(--wave-a) 20%,var(--wave-a) 29%,var(--wave-b) 29%,var(--wave-b) 34%,var(--wave-a) 34%,var(--wave-a) 44%,var(--wave-b) 44%,var(--wave-b) 49%,transparent 49%,transparent),
+  radial-gradient(circle at 0 50%,var(--wave-b) 5%,var(--wave-a) 5%,var(--wave-a) 15%,var(--wave-b) 15%,var(--wave-b) 20%,var(--wave-a) 20%,var(--wave-a) 29%,var(--wave-b) 29%,var(--wave-b) 34%,var(--wave-a) 34%,var(--wave-a) 44%,var(--wave-b) 44%,var(--wave-b) 49%,transparent 49%,transparent);
+  background-size:100px 50px}
+.foot .wrap{display:flex;flex-wrap:wrap;gap:1.5rem 3rem;justify-content:space-between;padding-block:2.2rem 2.6rem}
+.foot h3{font:700 1.2rem/1.3 var(--serif);letter-spacing:.06em;margin-bottom:.6rem}
+.foot p{max-width:30rem;opacity:.85;font-size:.95rem}
+.foot a{color:var(--foot-fg)}
+.contacts{display:grid;gap:.3rem;font-size:.95rem;align-content:start}
+
+/* layers */
+.scrim{position:fixed;inset:0;background:rgba(10,12,16,.55);z-index:40}
+.layer{position:fixed;z-index:50;background:var(--paper);color:var(--ink);overflow:auto;overscroll-behavior:contain}
+.layer.side{top:0;right:0;bottom:0;width:min(520px,100%);border-left:1px solid var(--line);padding:env(safe-area-inset-top,0px) env(safe-area-inset-right,0px) env(safe-area-inset-bottom,0px) 0}
+.layer.side.wide{width:min(680px,100%)}
+.layer.modal{top:50%;left:50%;transform:translate(-50%,-50%);width:min(940px,calc(100% - 32px));max-height:calc(100% - 32px);border:1px solid var(--line)}
+@media (max-width:640px){
+  .layer.modal{top:0;left:0;transform:none;width:100%;height:100%;max-height:none;border:0;padding:env(safe-area-inset-top,0px) env(safe-area-inset-right,0px) env(safe-area-inset-bottom,0px) env(safe-area-inset-left,0px)}
+}
+.lh{position:sticky;top:0;z-index:2;display:flex;justify-content:space-between;align-items:center;gap:1rem;background:var(--paper);border-bottom:1px solid var(--line);padding:.9rem 1.25rem}
+.lh .jp{font-size:.72rem;letter-spacing:.3em;color:var(--shu)}
+.lh h2{font:700 1.25rem/1.3 var(--serif);letter-spacing:.04em}
+.lb{padding:1.25rem}
+.xbtn{appearance:none;flex:none;width:2.4rem;height:2.4rem;border:1px solid var(--line);background:var(--paper);color:var(--ink);font:400 1.5rem/1 var(--sans);cursor:pointer}
+.xbtn:hover{background:var(--paper-2)}
+
+/* product modal */
+.pm{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr)}
+@media (max-width:640px){.pm{grid-template-columns:minmax(0,1fr)}}
+.pmain{display:grid;place-items:center;aspect-ratio:4/5;background:var(--paper-2);overflow:hidden}
+.pmain img{width:100%;height:100%;object-fit:cover}
+.pthumbs{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.5rem}
+.tb{appearance:none;width:3.4rem;aspect-ratio:4/5;padding:0;border:1px solid var(--line);background:var(--paper-2);cursor:pointer;overflow:hidden}
+.tb img{width:100%;height:100%;object-fit:cover;display:block}
+.tb[aria-current="true"]{border-color:var(--ink);outline:1px solid var(--ink)}
+.pleft{padding:1rem}
+.pinfo{padding:1.5rem;display:flex;flex-direction:column;gap:1.1rem;min-width:0}
+.pinfo .top-row{display:flex;justify-content:space-between;gap:1rem;align-items:flex-start}
+.pinfo h2{font:700 clamp(1.4rem,3vw,1.9rem)/1.3 var(--serif);overflow-wrap:anywhere}
+.pinfo .price{font:500 1.4rem/1.3 var(--sans);font-variant-numeric:tabular-nums}
+.pinfo .desc{color:var(--ink-2);white-space:pre-line;overflow-wrap:anywhere}
+.qty{display:inline-flex;align-items:center;border:1px solid var(--ink)}
+.qty button{appearance:none;width:2.4rem;height:2.4rem;border:0;background:transparent;color:var(--ink);font:500 1.2rem/1 var(--sans);cursor:pointer}
+.qty button:hover{background:var(--paper-2)}
+.qv{min-width:2.4rem;text-align:center;font-variant-numeric:tabular-nums}
+.row{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center}
+
+/* cart lines */
+.line{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:.9rem;padding:1rem 0;border-bottom:1px solid var(--line);align-items:start}
+.line .th{aspect-ratio:4/5;background:var(--paper-2);overflow:hidden;display:grid;place-items:center}
+.line .th img{width:100%;height:100%;object-fit:cover}
+.line .th .ph-mark{font-size:1.6rem}
+.line .nm{font-size:1rem}
+.line .sum{font-variant-numeric:tabular-nums;font-weight:500;white-space:nowrap}
+.totals{display:grid;gap:.4rem;padding:1.1rem 0}
+.totals div{display:flex;justify-content:space-between;gap:1rem;font-variant-numeric:tabular-nums}
+.totals .grand{border-top:1px solid var(--ink);padding-top:.7rem;margin-top:.3rem;font:700 1.2rem/1.4 var(--serif)}
+.note{color:var(--ink-2);font-size:.9rem}
+
+/* forms */
+.blk{padding-bottom:1.4rem;margin-bottom:1.4rem;border-bottom:1px solid var(--line)}
+.blk:last-child{border-bottom:0;margin-bottom:0}
+.blk-head{display:flex;align-items:baseline;gap:.8rem;margin-bottom:1rem}
+.blk-head .jp{font-size:.75rem;letter-spacing:.28em;color:var(--shu)}
+.blk-head h3{font:700 1.1rem/1.4 var(--serif);letter-spacing:.04em}
+.fld{display:grid;gap:.35rem;margin-bottom:1rem}
+.fld>label,.lbl{font:500 .8rem/1.4 var(--sans);letter-spacing:.06em;color:var(--ink-2)}
+.fld small{color:var(--ink-3);font-size:.8rem;line-height:1.5}
+input[type=text],input[type=tel],input[type=number],input[type=url],textarea,select{width:100%;min-width:0;font:inherit;color:var(--ink);background:var(--paper);border:1px solid var(--ink-3);border-radius:2px;padding:.65rem .75rem}
+textarea{min-height:5.5rem;resize:vertical}
+.opts{display:grid;gap:.6rem;margin-bottom:1rem}
+.opt{display:flex;gap:.75rem;align-items:flex-start;border:1px solid var(--line);padding:.75rem .9rem;cursor:pointer}
+.opt:has(input:checked){border-color:var(--ink);background:var(--paper-2)}
+.opt input{accent-color:var(--ai);margin:.4rem 0 0;flex:none}
+.opt b{display:block;font:500 1rem/1.4 var(--sans)}
+.opt small{display:block;color:var(--ink-2);font-size:.85rem;line-height:1.5}
+.seg{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1rem}
+.seg .opt{padding:.5rem .85rem;align-items:center}
+.seg .opt input{margin:0}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 .9rem}
+@media (max-width:480px){.grid2{grid-template-columns:minmax(0,1fr)}}
+.err{color:var(--shu);font-weight:500;margin:.5rem 0}
+.paybox{border:1px solid var(--ink);padding:1.1rem 1.2rem;display:grid;gap:.6rem}
+.cardnum{font:600 clamp(1.15rem,4.4vw,1.55rem)/1.3 var(--sans);letter-spacing:.1em;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.order{white-space:pre-wrap;overflow-wrap:anywhere;font:.9rem/1.6 ui-monospace,Menlo,Consolas,monospace;background:var(--paper-2);padding:1rem;border:1px solid var(--line);margin:1rem 0}
+.done{display:grid;gap:1rem;justify-items:start}
+
+/* admin */
+.fab{position:fixed;z-index:30;left:max(16px,env(safe-area-inset-left,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));display:flex;gap:.6rem;align-items:center;background:var(--ink);color:var(--paper);border:0;padding:.7rem 1.1rem;font:500 .9rem/1.2 var(--sans);letter-spacing:.05em;cursor:pointer;box-shadow:0 4px 18px rgba(0,0,0,.25)}
+.fab .jp{font-size:.75rem;letter-spacing:.2em;opacity:.8}
+.fab:hover{background:var(--ai);color:var(--ai-ink)}
+.tabs{display:flex;border-bottom:1px solid var(--line);overflow-x:auto;padding-inline:1.25rem;gap:1.4rem}
+.tabs button{appearance:none;background:none;border:0;border-bottom:2px solid transparent;padding:.8rem 0;color:var(--ink-2);font:500 .95rem/1.2 var(--sans);cursor:pointer;white-space:nowrap}
+.tabs button[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--ink)}
+.checks{list-style:none;margin:0 0 1.4rem;padding:0;display:grid;gap:.35rem;font-size:.92rem}
+.checks li::before{content:"○";display:inline-block;width:1.5rem;color:var(--ink-3)}
+.checks li.ok::before{content:"●";color:var(--ai)}
+.checks li.ok{color:var(--ink-2)}
+.prow{display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:.8rem;align-items:center;padding:.7rem 0;border-bottom:1px solid var(--line)}
+.prow .th{width:56px;aspect-ratio:4/5;background:var(--paper-2);overflow:hidden;display:grid;place-items:center}
+.prow .th img{width:100%;height:100%;object-fit:cover}
+.prow .th .ph-mark{font-size:1.4rem}
+.prow .nm{font-size:.98rem}
+.prow small{display:block;color:var(--ink-3);font-size:.82rem}
+.photos{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1rem}
+.ph-item{width:104px;display:grid;gap:.3rem}
+.ph-item img{width:104px;aspect-ratio:4/5;object-fit:cover;background:var(--paper-2);display:block}
+.ph-act{display:grid;gap:.15rem;justify-items:start}
+.savebar{position:sticky;bottom:0;z-index:2;background:var(--paper);border-top:1px solid var(--line);padding:.9rem 1.25rem;display:flex;flex-wrap:wrap;gap:.75rem;align-items:center;justify-content:space-between}
+.savebar .st{font-size:.88rem;color:var(--ink-2);min-width:0;flex:1 1 12rem}
+.savebar .st.bad{color:var(--shu);font-weight:500}
+.carrier{border:1px solid var(--line);padding:1rem;margin-bottom:.9rem}
+.carrier h4{margin:0 0 .6rem;font:700 1.05rem/1.4 var(--serif)}
+.check{display:flex;gap:.6rem;align-items:center;margin-bottom:.8rem;font-weight:500}
+.check input{accent-color:var(--ai);width:1.1rem;height:1.1rem}
+
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:70;max-width:calc(100% - 32px);background:var(--ink);color:var(--paper);padding:.7rem 1.1rem;font-size:.92rem;line-height:1.5}
+
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+  .hanko.stamp{opacity:1}
+}
+
+/* ===== Liquid Glass ===== */
+html:root,html:root:not([data-theme="light"]),html:root[data-theme="dark"],html:root[data-theme="light"]{
+ color-scheme:dark;
+ --paper:rgba(255,255,255,.14);--paper-2:rgba(255,255,255,.12);--paper-3:rgba(255,255,255,.22);
+ --ink:#fff;--ink-2:rgba(255,255,255,.86);--ink-3:rgba(255,255,255,.7);
+ --ai:#fff;--ai-ink:#14203a;--shu:#ff7a9c;--shu-ink:#2a0b16;--line:rgba(255,255,255,.3);
+ --glass:rgba(255,255,255,.14);--edge:rgba(255,255,255,.42);--shadow:0 18px 50px rgba(20,30,70,.3);
+ --blur:blur(26px) saturate(1.9) brightness(1.05);
+ --serif:-apple-system,BlinkMacSystemFont,"SF Pro Display","Inter","Segoe UI",system-ui,sans-serif;
+ --sans:-apple-system,BlinkMacSystemFont,"SF Pro Text","Inter","Segoe UI",system-ui,sans-serif;
+}
+body{background:#7fa0c9;color:#fff}
+body::before{display:none}
+.bgimg{position:fixed;inset:0;z-index:-3;background:#7fa0c9 none center/cover no-repeat;transform:scale(1.08);animation:drift 30s ease-in-out infinite alternate}
+.bgimg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,30,70,.2),rgba(20,30,70,.42))}
+@keyframes drift{to{transform:scale(1.16) translate(-1.5%,-1%)}}
+#petals{position:fixed;inset:0;z-index:-2;pointer-events:none}
+.top,.hero-box,.card,.steps li,.ships>div,.foot,.ownerbar{background:var(--glass);border:1px solid var(--edge);box-shadow:inset 0 1px 0 rgba(255,255,255,.65),inset 0 -1px 0 rgba(255,255,255,.1),var(--shadow);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur)}
+.top{top:calc(env(safe-area-inset-top,0px) + 10px);margin:10px max(10px,env(safe-area-inset-left,0px)) 0;border-radius:30px}
+.top .wrap{min-height:60px}
+.brand{letter-spacing:0}
+.hero .wrap{grid-template-columns:minmax(0,1fr)}
+.hero-box{padding:clamp(1.5rem,4vw,3rem);border-radius:36px;max-width:46rem}
+.hero h1{letter-spacing:-.03em}
+.sec-head{border-bottom-color:var(--line)}
+.goods{gap:1.25rem}
+.card{padding:.7rem;border-radius:28px;transition:transform .35s cubic-bezier(.3,1.4,.5,1)}
+.card:hover{transform:translateY(-4px)}
+.ph{border-radius:20px}
+.cap{border-top:0;margin-top:.7rem;padding:0 .3rem .2rem}
+.ph-mark{color:rgba(255,255,255,.55)}
+.steps li{padding:1.3rem;border-radius:24px}
+.ships{background:none;border:0;gap:14px}
+.ships>div{border-radius:24px}
+.waves{display:none}
+.foot{margin:2rem max(10px,env(safe-area-inset-left,0px)) 14px;border-radius:34px;color:#fff}
+.foot .wrap{align-items:flex-start}
+.foot a:not(.btn){color:#fff}
+.contacts{display:grid;gap:.7rem;align-content:start;justify-items:start}
+.qrcol{display:grid;gap:.5rem;justify-items:center}
+.qrcol small{color:var(--ink-2)}
+.qrbox{width:150px;aspect-ratio:1;background:#fff;border-radius:20px;padding:12px}
+.qrbox svg{width:100%;height:100%;display:block}
+.btn{border-radius:999px;background:rgba(255,255,255,.24);color:#fff;border:1px solid var(--edge);box-shadow:inset 0 1px 0 rgba(255,255,255,.6);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);transition:transform .35s cubic-bezier(.3,1.5,.5,1),background .25s}
+.btn:hover{background:rgba(255,255,255,.38);border-color:var(--edge);color:#fff;transform:scale(1.04)}
+.btn:active{transform:scale(.97)}
+.btn.ghost{background:rgba(255,255,255,.08);color:#fff}
+.btn.ghost:hover{background:rgba(255,255,255,.22);color:#fff;border-color:var(--edge)}
+.cartbtn{border-radius:999px;border-color:var(--edge);background:rgba(255,255,255,.18);color:#fff}
+.cartbtn:hover{background:rgba(255,255,255,.3)}
+.tag{background:rgba(10,20,50,.55);color:#fff;border-radius:999px;padding:.15rem .65rem}
+.tag.out{background:var(--shu);color:var(--shu-ink)}
+.tag.ex{background:rgba(255,255,255,.25);color:#fff;border:1px solid var(--edge)}
+.fab{background:rgba(255,255,255,.22);color:#fff;border:1px solid var(--edge);border-radius:999px;-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur)}
+.fab:hover{background:rgba(255,255,255,.34);color:#fff}
+.toast{background:rgba(20,30,60,.72);color:#fff;border-radius:999px;-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur)}
+.scrim{background:rgba(10,20,50,.35);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.layer{background:rgba(28,40,80,.5);color:#fff;-webkit-backdrop-filter:blur(34px) saturate(1.8);backdrop-filter:blur(34px) saturate(1.8)}
+.layer.side{border-radius:32px 0 0 32px;border-left:1px solid var(--edge)}
+.layer.modal{border-radius:32px;border:1px solid var(--edge)}
+@media (max-width:640px){.layer.side,.layer.modal{border-radius:0}}
+.lh,.savebar{background:rgba(255,255,255,.08);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px)}
+.xbtn{border-radius:50%;background:rgba(255,255,255,.18);color:#fff;border-color:var(--edge)}
+.xbtn:hover{background:rgba(255,255,255,.3)}
+input[type=text],input[type=tel],input[type=number],input[type=url],textarea,select{background:rgba(255,255,255,.12);color:#fff;border:1px solid var(--edge);border-radius:14px}
+::placeholder{color:rgba(255,255,255,.55)}
+select option{color:#111;background:#fff}
+.opt{border-radius:18px}
+.opt:has(input:checked){background:rgba(255,255,255,.22);border-color:#fff}
+.paybox,.carrier{border-color:var(--edge);background:rgba(255,255,255,.1);border-radius:20px}
+.order{border-radius:16px;color:#fff}
+.qty{border-radius:999px;overflow:hidden;border-color:var(--edge)}
+.pmain,.tb,.line .th,.prow .th{border-radius:18px}
+.ph-item img{border-radius:14px}
+.hanko{background:rgba(255,255,255,.25);border:1px solid var(--edge);border-radius:50%;color:#fff;transform:none}
+.hanko.big{width:5rem;font-size:2.4rem}
+:focus-visible{outline-color:#fff}
+#root>*{opacity:0;transform:translateY(28px) scale(.97);filter:blur(12px);transition:opacity 1.1s cubic-bezier(.22,.8,.2,1),transform 1.1s cubic-bezier(.22,.8,.2,1),filter 1.1s;transition-delay:calc(var(--n,0)*.14s + .15s)}
+body.ready #root>*{opacity:1;transform:none;filter:none}
+#welcome{position:fixed;inset:0;z-index:100;display:grid;place-items:center;background:rgba(255,255,255,.1);-webkit-backdrop-filter:blur(34px);backdrop-filter:blur(34px);transition:opacity 1s ease,visibility 1s,backdrop-filter 1s}
+#welcome h1{font:700 clamp(3rem,14vw,8rem)/1 var(--sans);letter-spacing:-.04em;color:#fff;text-shadow:0 6px 40px rgba(20,30,70,.4);animation:wel 2.4s cubic-bezier(.22,.8,.2,1) both}
+@keyframes wel{0%{opacity:0;filter:blur(18px);transform:scale(.88)}35%,72%{opacity:1;filter:blur(0);transform:scale(1)}100%{opacity:0;filter:blur(14px);transform:scale(1.06)}}
+body.ready #welcome{opacity:0;visibility:hidden;-webkit-backdrop-filter:blur(0);backdrop-filter:blur(0)}
+/* minimal */
+.bgimg{animation:none;transform:none}
+.bgimg::after{background:rgba(15,25,55,.4)}
+.hero-box{background:none;border:0;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none;padding:clamp(2rem,8vw,5rem) 0 1rem;max-width:40rem}
+.hero h1{font-weight:600;font-size:clamp(2.4rem,8vw,4.5rem)}
+.top{margin:10px;border-radius:999px;box-shadow:none}
+.top .wrap{min-height:52px}
+.card{background:none;border:0;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none;padding:0}
+.card:hover{transform:none}
+.ph{border-radius:24px;box-shadow:0 10px 30px rgba(0,0,0,.2)}
+.cap{margin-top:.8rem;padding:0}
+.steps li,.ships>div{background:none;border:0;border-top:1px solid var(--line);box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none;border-radius:0;padding:1rem 0 0}
+.steps b{font-size:1.4rem}
+.sec-head{border-bottom:0;margin-bottom:1.2rem}
+.sec{padding-block:clamp(1.5rem,4vw,3rem)}
+.foot{box-shadow:none}
+.qrbox{width:120px;border-radius:16px;padding:10px}
+/* white + soft motion */
+html:root,html:root:not([data-theme="light"]),html:root[data-theme="dark"],html:root[data-theme="light"]{
+ color-scheme:light;
+ --paper:#fff;--paper-2:#f5f6fa;--paper-3:#eceef5;
+ --ink:#12141c;--ink-2:rgba(18,20,28,.72);--ink-3:rgba(18,20,28,.5);
+ --ai:#12141c;--ai-ink:#fff;--shu:#ff5c85;--shu-ink:#fff;--line:rgba(18,20,28,.1);
+ --glass:rgba(255,255,255,.72);--edge:rgba(18,20,28,.08);--shadow:0 12px 40px rgba(40,50,100,.1);
+ --blur:blur(24px) saturate(1.8);
+}
+html{scroll-behavior:smooth}
+body{background:#fff;color:var(--ink)}
+.bgimg{background:#fff;transform:none;animation:none}
+.bgimg::before,.bgimg::after{content:"";position:absolute;inset:auto;width:46vmax;height:46vmax;border-radius:50%;filter:blur(80px);opacity:.45;animation:float 22s ease-in-out infinite alternate}
+.bgimg::before{left:-14vmax;bottom:-16vmax;background:#cfe0ff}
+.bgimg::after{right:-12vmax;top:-14vmax;background:#ffd6e6;animation-delay:-8s}
+@keyframes float{to{transform:translate(4vmax,-3vmax) scale(1.12)}}
+.top,.foot,.ownerbar{border-color:var(--edge);box-shadow:var(--shadow)}
+.brand{display:inline-flex;align-items:center;gap:.65rem;font-weight:700;letter-spacing:-.01em}
+.brand::before{content:"";width:38px;height:38px;border-radius:12px;background:url("data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBAUEBAYFBQUGBgYHCQ4JCQgICRINDQoOFRIWFhUSFBQXGiEcFxgfGRQUHScdHyIjJSUlFhwpLCgkKyEkJST/2wBDAQYGBgkICREJCREkGBQYJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCT/wAARCACMAIwDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD3jyfY0eQferQ4GBS4FKwFUQkd6PKPrVvaDQFFICoIj70vlmrgQYo8v5qQin5Zo2H0q75YpDGMUDKeyjbVry/ajyx6UAVdtIVq1s9qaYhQBWwaKseUPWm+V70AQc0HmpjGaaY+DQBEeBTD1qYxmm7DQK5dIo207BpKq4wHFFFLtJ7GlcBQ2BTg3FNEbn+E/lTvJf8Au0gDcKUHNKLZ/b86QqVOKAFpCKKWgBpBxTCMVLTSuaAI6DxTiuKTFADD1pKfSEcUANwKTYKdjiiqSAtxIpBGBxUgjXHQVTub6PTgryK7BztG31qs3iKL+C3kP1IFSBqlSANuB9RUHm3JOBDj6kCsxvEcn8Nsv4tUT+IbtvuxRL+BP9aLgbI+1OT8qIB6tnP5VNErBBvOWPXHTNc02t6g3SRV+iiom1K+fg3Un4HFIDrelRTFBglgD061x8lxcN96eQ/VjSafltSt8kn94OpouB1u2jbS0UxDcGjBp1FADaKcRTcYoGIVBphU+1SUUAR7TSbTUtJVJgVNdTdZqcfdcVjbeK3tUG6wk9sH9axBwBmpAZso2e1P69KUL60AV5HSLO4gcZ57VUsLme4dxP8AZGUgNFJbuSGHfIPT6gnPtXM6j4U1aDxDrl6051HQ9Vt1EljI/wDqXAw2Mn7rL1ArV8IQxNYLcRwrBGg8qGFBhYkHGAB9KANuRMCl0wZ1O3/380sgylSaSudSg47k/oaQHTmkqnqMpSe1RTjcxLfQKf64qaJyaYE9FYknhqOSR5P7T1dWdi2FuiFGTnAHYUw+GT/DresL/wBtwf6UAbtFYkXh+6hnilXX9TdY3DGORlKuAeQeO9axTJzvcH2Y0ASHFJUULkyzRMxbYRgn0I/xzUxGKAEooooAjuxus5h/sGsFeRXQuN0br6qRXOocCgB4rifFt5rOrGDT9F1IaXcw38Mkjkkb4VY70OB34rtgwAzWB4p8i3FpeMkaETqHkxgkdsmgDRguJNRgncIY423Im8YyeRn6VHpFg2m2Yt2ZG2njbn+tXVkBiXntSb19aAEc/LT9KDDUInwxUZyce1RxlZZkQ9CeabrL3RXbbs0aL/c4JpXGkb8kZuL6NmB2pGx/HI/+vVgq8ajy0D+oLYrltF1S+DG3uGkz1Rz39jV698VLpnE2JG/uqOaLhY2fMuP+fX/yIOaPMl3bfsz4/vbl/wAaoaT4mtdWXgGMg4IPatjbTEVvOcHBtpvqNv8AjT0bzBnY6+zDFS0lAFQER6mw/wCekAP/AHyxz/6EKt8GqN/lLu1kHcSR/mu7/wBkqe2ct1oAmIpKdRgUAQM52ketc4ZdrMPQ4rqCi45rHuPDsMkrSefcgMc7Q4AH5DNAGa0/vUT3kcfDSov1atQeH7JeWh8w/wDTR2b+ZqeHT7aH/V20Kf7qAUAYJu1kOI98h/2FLfyFG26fhLO4PuV2/wAyK6YJxjtUbLg0WAwIrDVHcOlukYU5LPIOPyzVt21m88UCwj0+2t9FtY1ae+uCWku3YH5IVU/KF4yzd+AO9aF4sF1p8ljc+Ysb8iSM4ZG7EfSqk2mjVtNuLC7vAEuImhkkhkaJ8EYJUjlT9DxSsAur3OkaEYmvLyG3EpIjMgxkj/8AXWY2k22qp5lrcW9znnMcob+RrUg8EWE0VrDfP/aVta2y20S3X71+OrlzyWIxk1Tm+Guj2WoRajYzXVnNEwZUVw8ZI9mBP5EUmirkWnaK2nzFwCoIINdBb65amMKzEMoxn1qhqltqC2TS/alkiQgONu08/iayo4ztFCJZ1Q1ezb/lp+lOGp2ZP+tUfWuaVacV4qgN+7uLacQ7JoiUlVjlu3IP6E0+24Irnoxl1HqRXQRnawxQgLZpKKKaACM00inUU2gGFMim+UDUtFSBGYagaH5qt01kyKAMe/whx7VTDAjg1c1mNioKpI56YRSx/IVVttCvh++ZCB/dJGfyoAVJZIzlHZT7GrMeqXOQHZH/AN5c1T3KJHiLDzEOGXuv1p0eNwoAn8QX8/8AZBOzeWdRtQYrn0vZsAG1lz7DP8q6WQo8aRnnnNSx20ZGKLAc1HduWwbecH3Q1N9qboYZgfdDXUR2aDmpfsy+9KwHL2Upku4l8uT7wPKGukVScHBqQQKDkVIFwMUwFA4oooqkAUUUUwCiiiiwCj3pTjFNrL8RapfaTYPPYWS3k4HyxOxRWPuwBx37GlYC7dXS2cZfq54UVDpmpCS1aa5mQKm4u5OFAHUknoKoCzutYHmTK0MbDgHqKo6n4VkuNPk0wlZrKbiVSSCwzkjjqDUgZmrXjeJ9Qt9V8NX6fZ2i2Fmh+SbDHDc4JHoe4q1Z22vZC3C2QH95Q2fyJrb0rRktERfLCKgACjjAHatZYFoAyra0f+PJbuavQ2+081a8tR2pdooAaBiilIxSUAFFFFABRRRTQBRSkYoqgEoopR1oASnDpQBS0AFFFFKwBjFFFFFgCiiilYApCMClpHpANooooAKKKKaQH//Z") center/cover;flex:none}
+.hero h1{font-weight:700;letter-spacing:-.04em}
+.hero p{color:var(--ink-2);max-width:34rem}
+.ph{overflow:hidden;box-shadow:0 10px 30px rgba(40,50,100,.12);transition:box-shadow .5s cubic-bezier(.16,1,.3,1)}
+.ph img{transition:transform .8s cubic-bezier(.16,1,.3,1)}
+.card{transition:transform .5s cubic-bezier(.16,1,.3,1)}
+.card:hover{transform:translateY(-5px)}
+.card:hover .ph{box-shadow:0 20px 44px rgba(40,50,100,.18)}
+.card:hover .ph img{transform:scale(1.05)}
+.ph-mark{color:rgba(18,20,28,.22)}
+.btn{background:#12141c;color:#fff;border:0;box-shadow:0 6px 18px rgba(18,20,28,.18);-webkit-backdrop-filter:none;backdrop-filter:none;transition:transform .45s cubic-bezier(.16,1,.3,1),background .3s,box-shadow .3s}
+.btn:hover{background:#262a3a;color:#fff;transform:translateY(-2px);box-shadow:0 10px 24px rgba(18,20,28,.22)}
+.btn:active{transform:scale(.97)}
+.btn.ghost{background:rgba(255,255,255,.75);color:var(--ink);border:1px solid var(--line);box-shadow:none}
+.btn.ghost:hover{background:#fff;color:var(--ink);border-color:var(--line)}
+.cartbtn{background:rgba(255,255,255,.8);color:var(--ink);border:1px solid var(--line)}
+.cartbtn:hover{background:#fff}
+.tag{background:rgba(255,255,255,.9);color:var(--ink);border:1px solid var(--line)}
+.tag.out{background:var(--shu);color:#fff;border:0}
+.tag.ex{background:#12141c;color:#fff;border:0}
+.fab{background:#12141c;color:#fff;border:0}
+.fab:hover{background:#262a3a;color:#fff}
+.toast{background:#12141c;color:#fff}
+.scrim{background:rgba(18,20,28,.25)}
+.layer{background:rgba(255,255,255,.86);color:var(--ink)}
+.layer.side{border-left:1px solid var(--line)}
+.layer.modal{border:1px solid var(--line)}
+.lh,.savebar{background:rgba(255,255,255,.6)}
+.xbtn{background:rgba(18,20,28,.06);color:var(--ink);border:0}
+.xbtn:hover{background:rgba(18,20,28,.12)}
+input[type=text],input[type=tel],input[type=number],input[type=url],textarea,select{background:rgba(255,255,255,.85);color:var(--ink);border:1px solid var(--line)}
+::placeholder{color:rgba(18,20,28,.4)}
+.opt:has(input:checked){background:#fff;border-color:#12141c}
+.paybox,.carrier{border-color:var(--line);background:rgba(255,255,255,.6)}
+.order{color:var(--ink)}
+.qty{border-color:var(--line)}
+.hanko{background:#12141c;color:#fff;border:0}
+.foot a:not(.btn){color:var(--ink)}
+.qrbox{border:1px solid var(--line)}
+:focus-visible{outline-color:#12141c}
+#root>*{transform:translateY(18px) scale(.985);filter:blur(8px);transition:opacity 1.2s cubic-bezier(.16,1,.3,1),transform 1.2s cubic-bezier(.16,1,.3,1),filter 1.2s cubic-bezier(.16,1,.3,1);transition-delay:calc(var(--n,0)*.1s + .1s)}
+#welcome{background:rgba(255,255,255,.78);-webkit-backdrop-filter:blur(24px);backdrop-filter:blur(24px);transition:opacity 1.1s cubic-bezier(.16,1,.3,1),visibility 1.1s}
+#welcome h1{color:var(--ink);text-shadow:none;font-weight:600;animation:wel 2.5s cubic-bezier(.16,1,.3,1) both}
+@keyframes wel{0%{opacity:0;filter:blur(16px);transform:translateY(16px) scale(.97);letter-spacing:.06em}40%,72%{opacity:1;filter:blur(0);transform:none;letter-spacing:-.04em}100%{opacity:0;filter:blur(10px);transform:translateY(-10px) scale(1.03);letter-spacing:-.04em}}
+/* open/close motion + report */
+.tools{display:flex;align-items:center;gap:.6rem}
+select.lang{appearance:none;-webkit-appearance:none;background:rgba(255,255,255,.8) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%2312141c' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat right .75rem center/10px;border:1px solid var(--line);border-radius:999px;padding:.5rem 1.9rem .5rem .9rem;font:inherit;font-size:.9rem;color:var(--ink);cursor:pointer;max-width:9.5rem;transition:background-color .3s}
+select.lang:hover{background-color:#fff}
+.tag.stock{left:auto;right:.7rem}
+.foot,.foot h3{color:var(--ink)}
+.foot p{color:var(--ink-2)}
+.tag.out{background:rgba(255,255,255,.92);color:#d1245a;border:1px solid var(--line)}
+.tag.ex{background:rgba(255,255,255,.92);color:var(--ink-2);border:1px solid var(--line)}
+.card.out .ph{background:var(--paper-2)}
+#welcome h1{font-size:clamp(2.2rem,8vw,4.8rem);text-align:center;max-width:14ch;padding:0 1.2rem;text-wrap:balance;line-height:1.05}
+.card:active{transform:scale(.97)}
+.scrim{animation:fade .35s ease both}
+.scrim.leaving{animation:fadeout .26s ease both;pointer-events:none}
+.layer{animation:fade .3s ease both}
+.layer.modal{animation:popin .55s cubic-bezier(.16,1,.3,1) both}
+.layer.side{animation:slidein .5s cubic-bezier(.16,1,.3,1) both}
+.layer.leaving{pointer-events:none;animation:popout .26s cubic-bezier(.4,0,1,1) both}
+.layer.side.leaving{animation:slideout .26s cubic-bezier(.4,0,1,1) both}
+@keyframes fade{from{opacity:0}}
+@keyframes fadeout{to{opacity:0}}
+@keyframes popin{from{opacity:0;transform:translate(-50%,-47%) scale(.92);filter:blur(10px)}}
+@keyframes popout{to{opacity:0;transform:translate(-50%,-48%) scale(.96);filter:blur(6px)}}
+@keyframes slidein{from{opacity:0;transform:translateX(40px)}}
+@keyframes slideout{to{opacity:0;transform:translateX(40px)}}
+@keyframes sheetin{from{opacity:0;transform:translateY(40px)}}
+@keyframes sheetout{to{opacity:0;transform:translateY(40px)}}
+@media (max-width:640px){.layer.modal{animation:sheetin .5s cubic-bezier(.16,1,.3,1) both}.layer.modal.leaving{animation:sheetout .26s cubic-bezier(.4,0,1,1) both}}
+@keyframes imgin{from{opacity:0;transform:scale(1.06)}}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}}
+.pm .pleft{animation:imgin .8s cubic-bezier(.16,1,.3,1) both}
+.pm .pinfo>*{animation:rise .6s cubic-bezier(.16,1,.3,1) both}
+.pm .pinfo>*:nth-child(1){animation-delay:.12s}.pm .pinfo>*:nth-child(2){animation-delay:.18s}.pm .pinfo>*:nth-child(3){animation-delay:.24s}.pm .pinfo>*:nth-child(4){animation-delay:.3s}.pm .pinfo>*:nth-child(5){animation-delay:.36s}
+.report{margin-top:1.2rem;background:none;border:0;color:var(--ink-3);font:inherit;font-size:.9rem;cursor:pointer;padding:.4rem .2rem;border-radius:8px;transition:color .2s}
+.report:hover{color:#e0335f}
+.rp{padding:1.2rem 1.4rem;display:grid;gap:1rem}
+.rp textarea{width:100%;min-height:100px;padding:.7rem .9rem;font:inherit}
+.rp .btn{width:100%;justify-content:center}
+.rp-out{display:grid;gap:.7rem}
+</script><script type="text/plain" id="src-app">(() => {
+'use strict';
+
+/* ---------- helpers ---------- */
+const q = (s, r = document) => r.querySelector(s);
+const LANGS = [['en', 'English'], ['uk', 'Українська'], ['ru', 'Русский'], ['pl', 'Polski'], ['de', 'Deutsch'], ['fr', 'Français'], ['es', 'Español'], ['it', 'Italiano'], ['pt', 'Português'], ['tr', 'Türkçe'], ['cs', 'Čeština']];
+const LI = { uk: 0, pl: 1, de: 2, fr: 3, es: 4, it: 5, pt: 6, tr: 7, cs: 8, ru: 9 };
+const I18N = {"Welcome to AirPods Store": ["Ласкаво просимо до AirPods Store", "Witamy w AirPods Store", "Willkommen bei AirPods Store", "Bienvenue chez AirPods Store", "Bienvenido a AirPods Store", "Benvenuto su AirPods Store", "Bem-vindo à AirPods Store", "AirPods Store’a hoş geldiniz", "Vítejte v AirPods Store", "Добро пожаловать в AirPods Store"], "Shop now": ["Перейти до покупок", "Kup teraz", "Jetzt einkaufen", "Acheter", "Comprar ahora", "Acquista ora", "Comprar agora", "Alışverişe başla", "Nakupovat", "Перейти к покупкам"], "Products": ["Товари", "Produkty", "Produkte", "Produits", "Productos", "Prodotti", "Produtos", "Ürünler", "Produkty", "Товары"], "Products will appear here soon.": ["Товари скоро зʼявляться тут.", "Produkty pojawią się tu wkrótce.", "Produkte erscheinen bald hier.", "Les produits arriveront bientôt.", "Los productos aparecerán pronto.", "I prodotti arriveranno presto.", "Os produtos aparecerão em breve.", "Ürünler yakında burada olacak.", "Produkty se zde brzy objeví.", "Товары скоро появятся здесь."], "Cart": ["Кошик", "Koszyk", "Warenkorb", "Panier", "Carrito", "Carrello", "Carrinho", "Sepet", "Košík", "Корзина"], "Open cart": ["Відкрити кошик", "Otwórz koszyk", "Warenkorb öffnen", "Ouvrir le panier", "Abrir carrito", "Apri il carrello", "Abrir carrinho", "Sepeti aç", "Otevřít košík", "Открыть корзину"], "Add to cart": ["Додати в кошик", "Dodaj do koszyka", "In den Warenkorb", "Ajouter au panier", "Añadir al carrito", "Aggiungi al carrello", "Adicionar ao carrinho", "Sepete ekle", "Přidat do košíku", "Добавить в корзину"], "Added to cart": ["Додано в кошик", "Dodano do koszyka", "Zum Warenkorb hinzugefügt", "Ajouté au panier", "Añadido al carrito", "Aggiunto al carrello", "Adicionado ao carrinho", "Sepete eklendi", "Přidáno do košíku", "Добавлено в корзину"], "Out of stock": ["Немає в наявності", "Brak w magazynie", "Nicht auf Lager", "Rupture de stock", "Agotado", "Esaurito", "Esgotado", "Stokta yok", "Není skladem", "Нет в наличии"], "This item is currently out of stock.": ["Цього товару зараз немає в наявності.", "Tego produktu obecnie nie ma w magazynie.", "Dieser Artikel ist derzeit nicht auf Lager.", "Cet article est actuellement en rupture de stock.", "Este artículo está agotado por el momento.", "Questo articolo è al momento esaurito.", "Este item está esgotado no momento.", "Bu ürün şu anda stokta yok.", "Tato položka není momentálně skladem.", "Этого товара сейчас нет в наличии."], "Report a problem": ["Поскаржитись", "Zgłoś problem", "Problem melden", "Signaler un problème", "Informar de un problema", "Segnala un problema", "Reportar um problema", "Sorun bildir", "Nahlásit problém", "Пожаловаться"], "Reason": ["Причина", "Powód", "Grund", "Motif", "Motivo", "Motivo", "Motivo", "Neden", "Důvod", "Причина"], "Details": ["Деталі", "Szczegóły", "Details", "Détails", "Detalles", "Dettagli", "Detalhes", "Ayrıntılar", "Podrobnosti", "Подробности"], "Tell us what is wrong": ["Розкажіть, що не так", "Napisz, co jest nie tak", "Sag uns, was nicht stimmt", "Dites-nous ce qui ne va pas", "Cuéntanos qué pasa", "Dicci cosa non va", "Conte-nos o que há de errado", "Neyin yanlış olduğunu yazın", "Napište, co je špatně", "Расскажите, что не так"], "Send complaint": ["Надіслати скаргу", "Wyślij zgłoszenie", "Meldung senden", "Envoyer le signalement", "Enviar reclamación", "Invia segnalazione", "Enviar reclamação", "Şikayeti gönder", "Odeslat stížnost", "Отправить жалобу"], "Copy text": ["Копіювати текст", "Kopiuj tekst", "Text kopieren", "Copier le texte", "Copiar texto", "Copia testo", "Copiar texto", "Metni kopyala", "Kopírovat text", "Копировать текст"], "Open in Telegram": ["Відкрити в Telegram", "Otwórz w Telegramie", "In Telegram öffnen", "Ouvrir dans Telegram", "Abrir en Telegram", "Apri in Telegram", "Abrir no Telegram", "Telegram’da aç", "Otevřít v Telegramu", "Открыть в Telegram"], "Your cart is empty": ["Ваш кошик порожній", "Twój koszyk jest pusty", "Dein Warenkorb ist leer", "Votre panier est vide", "Tu carrito está vacío", "Il carrello è vuoto", "O seu carrinho está vazio", "Sepetiniz boş", "Váš košík je prázdný", "Ваша корзина пуста"], "Total": ["Разом", "Razem", "Gesamt", "Total", "Total", "Totale", "Total", "Toplam", "Celkem", "Итого"], "Checkout": ["Оформлення замовлення", "Zamówienie", "Zur Kasse", "Commande", "Finalizar compra", "Cassa", "Finalizar compra", "Ödeme", "Pokladna", "Оформление заказа"], "Create order": ["Створити замовлення", "Utwórz zamówienie", "Bestellung erstellen", "Créer la commande", "Crear pedido", "Crea ordine", "Criar pedido", "Sipariş oluştur", "Vytvořit objednávku", "Создать заказ"], "Scan to open the store": ["Скануйте, щоб відкрити магазин", "Zeskanuj, aby otworzyć sklep", "Scannen, um den Shop zu öffnen", "Scannez pour ouvrir la boutique", "Escanea para abrir la tienda", "Scansiona per aprire il negozio", "Digitalize para abrir a loja", "Mağazayı açmak için tarayın", "Naskenujte pro otevření obchodu", "Сканируйте, чтобы открыть магазин"], "Thanks for stopping by.": ["Дякуємо, що завітали.", "Dziękujemy za wizytę.", "Danke für deinen Besuch.", "Merci de votre visite.", "Gracias por tu visita.", "Grazie per la visita.", "Obrigado pela visita.", "Ziyaret ettiğiniz için teşekkürler.", "Děkujeme za návštěvu.", "Спасибо, что заглянули."], "Delivery": ["Доставка", "Dostawa", "Lieferung", "Livraison", "Envío", "Consegna", "Entrega", "Teslimat", "Doprava", "Доставка"], "How to order": ["Як замовити", "Jak zamówić", "So bestellst du", "Comment commander", "Cómo pedir", "Come ordinare", "Como encomendar", "Nasıl sipariş verilir", "Jak objednat", "Как заказать"], "Close": ["Закрити", "Zamknij", "Schließen", "Fermer", "Cerrar", "Chiudi", "Fechar", "Kapat", "Zavřít", "Закрыть"], "Contact": ["Контакти", "Kontakt", "Kontakt", "Contact", "Contacto", "Contatto", "Contacto", "İletişim", "Kontakt", "Контакты"], "Full name": ["Повне імʼя", "Imię i nazwisko", "Vollständiger Name", "Nom complet", "Nombre completo", "Nome completo", "Nome completo", "Ad soyad", "Celé jméno", "Полное имя"], "Phone": ["Телефон", "Telefon", "Telefon", "Téléphone", "Teléfono", "Telefono", "Telefone", "Telefon", "Telefon", "Телефон"], "Copied": ["Скопійовано", "Skopiowano", "Kopiert", "Copié", "Copiado", "Copiato", "Copiado", "Kopyalandı", "Zkopírováno", "Скопировано"], "Remove": ["Видалити", "Usuń", "Entfernen", "Retirer", "Quitar", "Rimuovi", "Remover", "Kaldır", "Odebrat", "Удалить"]};
+let lang = (() => {
+  try { const s = localStorage.getItem('apl'); if (s && LANGS.some(l => l[0] === s)) return s; } catch (e) {}
+  const n = String(navigator.language || 'en').slice(0, 2);
+  return LANGS.some(l => l[0] === n) ? n : 'en';
+})();
+const tr = s => {
+  if (typeof s !== 'string' || lang === 'en') return s;
+  if (s.startsWith('\u2691 ')) return '\u2691 ' + tr(s.slice(2));
+  let r = I18N[s], dot = '';
+  if (!r && s.endsWith('.')) { r = I18N[s.slice(0, -1)]; dot = '.'; }
+  if (!r) return s;
+  const x = r[LI[lang]];
+  return dot && !x.endsWith('.') ? x + dot : x;
+};
+function langSel() {
+  const s = h('select', { class: 'lang', 'aria-label': 'Language', onchange: e => { lang = e.target.value; try { localStorage.setItem('apl', lang); } catch (x) {} render(); } }, LANGS.map(l => h('option', { value: l[0], text: l[1] })));
+  s.value = lang;
+  return s;
+}
+
+function h(tag, attrs, ...kids) {
+  const n = document.createElement(tag);
+  if (attrs) for (const [k, v] of Object.entries(attrs)) {
+    if (v == null || v === false) continue;
+    if (k === 'class') n.className = v;
+    else if (k === 'text') n.textContent = tr(v);
+    else if (k === 'value') n.value = v;
+    else if (k === 'checked') n.checked = !!v;
+    else if (k === 'disabled') n.disabled = !!v;
+    else if (k.startsWith('on')) n.addEventListener(k.slice(2), v);
+    else n.setAttribute(k, v === true ? '' : (k === 'placeholder' || k === 'aria-label') ? tr(v) : v);
+  }
+  for (const c of kids.flat(Infinity)) {
+    if (c == null || c === false) continue;
+    n.append(c.nodeType ? c : document.createTextNode(String(c)));
+  }
+  return n;
+}
+const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+const clone = o => JSON.parse(JSON.stringify(o));
+const money = n => '₴' + new Intl.NumberFormat('en-US', { maximumFractionDigits: 2 }).format(Number(n) || 0);
+const uid = () => 'p' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+const mkStore = area => ({
+  get(k) { try { return window[area].getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { window[area].setItem(k, v); } catch (e) {} },
+  del(k) { try { window[area].removeItem(k); } catch (e) {} }
+});
+const local = mkStore('localStorage');
+const sess = mkStore('sessionStorage');
+const imgUrl = id => '/_blob/' + id;
+const IMG_ID = /^[0-9a-f]{32}$/;
+const TG = /^[A-Za-z0-9_]{4,32}$/;
+const IG = /^[A-Za-z0-9._]{1,30}$/;
+
+const SITE = 'https://AirPods_store.com';
+const QR_SVG = "\n<svg role=\"img\" version=\"1.1\" viewBox=\"0 0 25 25\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M0,0H1V1H0zM1,0H2V1H1zM2,0H3V1H2zM3,0H4V1H3zM4,0H5V1H4zM5,0H6V1H5zM6,0H7V1H6zM8,0H9V1H8zM9,0H10V1H9zM11,0H12V1H11zM12,0H13V1H12zM14,0H15V1H14zM16,0H17V1H16zM18,0H19V1H18zM19,0H20V1H19zM20,0H21V1H20zM21,0H22V1H21zM22,0H23V1H22zM23,0H24V1H23zM24,0H25V1H24zM0,1H1V2H0zM6,1H7V2H6zM8,1H9V2H8zM9,1H10V2H9zM10,1H11V2H10zM16,1H17V2H16zM18,1H19V2H18zM24,1H25V2H24zM0,2H1V3H0zM2,2H3V3H2zM3,2H4V3H3zM4,2H5V3H4zM6,2H7V3H6zM9,2H10V3H9zM10,2H11V3H10zM11,2H12V3H11zM13,2H14V3H13zM15,2H16V3H15zM16,2H17V3H16zM18,2H19V3H18zM20,2H21V3H20zM21,2H22V3H21zM22,2H23V3H22zM24,2H25V3H24zM0,3H1V4H0zM2,3H3V4H2zM3,3H4V4H3zM4,3H5V4H4zM6,3H7V4H6zM8,3H9V4H8zM10,3H11V4H10zM12,3H13V4H12zM13,3H14V4H13zM14,3H15V4H14zM15,3H16V4H15zM16,3H17V4H16zM18,3H19V4H18zM20,3H21V4H20zM21,3H22V4H21zM22,3H23V4H22zM24,3H25V4H24zM0,4H1V5H0zM2,4H3V5H2zM3,4H4V5H3zM4,4H5V5H4zM6,4H7V5H6zM11,4H12V5H11zM13,4H14V5H13zM14,4H15V5H14zM15,4H16V5H15zM16,4H17V5H16zM18,4H19V5H18zM20,4H21V5H20zM21,4H22V5H21zM22,4H23V5H22zM24,4H25V5H24zM0,5H1V6H0zM6,5H7V6H6zM9,5H10V6H9zM10,5H11V6H10zM11,5H12V6H11zM12,5H13V6H12zM14,5H15V6H14zM18,5H19V6H18zM24,5H25V6H24zM0,6H1V7H0zM1,6H2V7H1zM2,6H3V7H2zM3,6H4V7H3zM4,6H5V7H4zM5,6H6V7H5zM6,6H7V7H6zM8,6H9V7H8zM10,6H11V7H10zM12,6H13V7H12zM14,6H15V7H14zM16,6H17V7H16zM18,6H19V7H18zM19,6H20V7H19zM20,6H21V7H20zM21,6H22V7H21zM22,6H23V7H22zM23,6H24V7H23zM24,6H25V7H24zM8,7H9V8H8zM9,7H10V8H9zM12,7H13V8H12zM15,7H16V8H15zM16,7H17V8H16zM0,8H1V9H0zM2,8H3V9H2zM3,8H4V9H3zM5,8H6V9H5zM6,8H7V9H6zM7,8H8V9H7zM9,8H10V9H9zM10,8H11V9H10zM11,8H12V9H11zM14,8H15V9H14zM15,8H16V9H15zM18,8H19V9H18zM21,8H22V9H21zM23,8H24V9H23zM24,8H25V9H24zM3,9H4V10H3zM4,9H5V10H4zM5,9H6V10H5zM14,9H15V10H14zM15,9H16V10H15zM16,9H17V10H16zM19,9H20V10H19zM23,9H24V10H23zM2,10H3V11H2zM3,10H4V11H3zM4,10H5V11H4zM5,10H6V11H5zM6,10H7V11H6zM7,10H8V11H7zM8,10H9V11H8zM9,10H10V11H9zM10,10H11V11H10zM13,10H14V11H13zM14,10H15V11H14zM16,10H17V11H16zM17,10H18V11H17zM18,10H19V11H18zM19,10H20V11H19zM20,10H21V11H20zM0,11H1V12H0zM1,11H2V12H1zM3,11H4V12H3zM5,11H6V12H5zM9,11H10V12H9zM10,11H11V12H10zM11,11H12V12H11zM13,11H14V12H13zM15,11H16V12H15zM16,11H17V12H16zM17,11H18V12H17zM19,11H20V12H19zM21,11H22V12H21zM22,11H23V12H22zM1,12H2V13H1zM6,12H7V13H6zM7,12H8V13H7zM9,12H10V13H9zM12,12H13V13H12zM13,12H14V13H13zM14,12H15V13H14zM15,12H16V13H15zM16,12H17V13H16zM17,12H18V13H17zM18,12H19V13H18zM22,12H23V13H22zM23,12H24V13H23zM24,12H25V13H24zM2,13H3V14H2zM3,13H4V14H3zM4,13H5V14H4zM5,13H6V14H5zM8,13H9V14H8zM11,13H12V14H11zM12,13H13V14H12zM14,13H15V14H14zM15,13H16V14H15zM16,13H17V14H16zM18,13H19V14H18zM19,13H20V14H19zM20,13H21V14H20zM24,13H25V14H24zM1,14H2V15H1zM2,14H3V15H2zM4,14H5V15H4zM6,14H7V15H6zM8,14H9V15H8zM9,14H10V15H9zM11,14H12V15H11zM13,14H14V15H13zM14,14H15V15H14zM16,14H17V15H16zM20,14H21V15H20zM22,14H23V15H22zM23,14H24V15H23zM0,15H1V16H0zM2,15H3V16H2zM4,15H5V16H4zM5,15H6V16H5zM8,15H9V16H8zM11,15H12V16H11zM14,15H15V16H14zM15,15H16V16H15zM16,15H17V16H16zM19,15H20V16H19zM20,15H21V16H20zM24,15H25V16H24zM3,16H4V17H3zM4,16H5V17H4zM5,16H6V17H5zM6,16H7V17H6zM7,16H8V17H7zM8,16H9V17H8zM10,16H11V17H10zM13,16H14V17H13zM14,16H15V17H14zM16,16H17V17H16zM17,16H18V17H17zM18,16H19V17H18zM19,16H20V17H19zM20,16H21V17H20zM21,16H22V17H21zM22,16H23V17H22zM23,16H24V17H23zM24,16H25V17H24zM8,17H9V18H8zM9,17H10V18H9zM10,17H11V18H10zM16,17H17V18H16zM20,17H21V18H20zM22,17H23V18H22zM24,17H25V18H24zM0,18H1V19H0zM1,18H2V19H1zM2,18H3V19H2zM3,18H4V19H3zM4,18H5V19H4zM5,18H6V19H5zM6,18H7V19H6zM8,18H9V19H8zM9,18H10V19H9zM13,18H14V19H13zM14,18H15V19H14zM16,18H17V19H16zM18,18H19V19H18zM20,18H21V19H20zM22,18H23V19H22zM23,18H24V19H23zM24,18H25V19H24zM0,19H1V20H0zM6,19H7V20H6zM8,19H9V20H8zM9,19H10V20H9zM10,19H11V20H10zM11,19H12V20H11zM12,19H13V20H12zM14,19H15V20H14zM15,19H16V20H15zM16,19H17V20H16zM20,19H21V20H20zM0,20H1V21H0zM2,20H3V21H2zM3,20H4V21H3zM4,20H5V21H4zM6,20H7V21H6zM9,20H10V21H9zM11,20H12V21H11zM14,20H15V21H14zM16,20H17V21H16zM17,20H18V21H17zM18,20H19V21H18zM19,20H20V21H19zM20,20H21V21H20zM21,20H22V21H21zM24,20H25V21H24zM0,21H1V22H0zM2,21H3V22H2zM3,21H4V22H3zM4,21H5V22H4zM6,21H7V22H6zM8,21H9V22H8zM9,21H10V22H9zM11,21H12V22H11zM16,21H17V22H16zM17,21H18V22H17zM18,21H19V22H18zM20,21H21V22H20zM21,21H22V22H21zM22,21H23V22H22zM23,21H24V22H23zM24,21H25V22H24zM0,22H1V23H0zM2,22H3V23H2zM3,22H4V23H3zM4,22H5V23H4zM6,22H7V23H6zM8,22H9V23H8zM9,22H10V23H9zM11,22H12V23H11zM12,22H13V23H12zM13,22H14V23H13zM14,22H15V23H14zM15,22H16V23H15zM16,22H17V23H16zM20,22H21V23H20zM22,22H23V23H22zM23,22H24V23H23zM0,23H1V24H0zM6,23H7V24H6zM9,23H10V24H9zM11,23H12V24H11zM12,23H13V24H12zM13,23H14V24H13zM14,23H15V24H14zM20,23H21V24H20zM22,23H23V24H22zM0,24H1V25H0zM1,24H2V25H1zM2,24H3V25H2zM3,24H4V25H3zM4,24H5V25H4zM5,24H6V25H5zM6,24H7V25H6zM8,24H9V25H8zM9,24H10V25H9zM11,24H12V25H11zM12,24H13V25H12zM13,24H14V25H13zM14,24H15V25H14zM18,24H19V25H18zM19,24H20V25H19zM20,24H21V25H20zM21,24H22V25H21zM22,24H23V25H22zM23,24H24V25H23zM24,24H25V25H24z\" id=\"qr-path\" fill=\"#000000\" fill-opacity=\"1\" fill-rule=\"nonzero\" stroke=\"none\"/></svg>";
+const reduced = () => window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* ---------- data ---------- */
+const CARRIERS = [
+  { id: 'np', name: 'Nova Poshta', types: [['branch', 'Branch'], ['locker', 'Parcel locker'], ['courier', 'Courier to your address']] },
+  { id: 'up', name: 'Ukrposhta', types: [['branch', 'Post office'], ['courier', 'To your address']] },
+  { id: 'meest', name: 'Meest', types: [['branch', 'Branch'], ['courier', 'To your address']] },
+  { id: 'justin', name: 'Justin', types: [['branch', 'Branch']] },
+  { id: 'pickup', name: 'Pickup', types: [] }
+];
+
+function defaults() {
+  const tariff = on => ({ enabled: on, mode: 'tariff', fee: 0, note: '' });
+  return {
+    v: 1,
+    shop: {
+      name: 'AirPods_store',
+      tagline: 'A small shop for AirPods and accessories. Pick your items, send payment to our card, and we ship your parcel with the postal service that suits you best.',
+      about: '', telegram: '', telegram2: '', telegram3: '', phone: '', instagram: ''
+    },
+    pay: { card: '', holder: '', bank: '', jar: '', note: '' },
+    ship: { np: tariff(true), up: tariff(true), meest: tariff(false), justin: tariff(false), pickup: { enabled: false, mode: 'free', fee: 0, note: '' } },
+    products: [
+      { id: 'ex1', name: 'Silicone case', price: 380, desc: 'Sample product. The owner replaces it with a real one in the management panel.', imgs: [], inStock: true, example: true },
+      { id: 'ex2', name: 'Charging cable', price: 290, desc: 'Sample product. Name, price and photos can be edited or removed.', imgs: [], inStock: true, example: true },
+      { id: 'ex3', name: 'Spare ear tips', price: 220, desc: 'Sample product. The “Example” label disappears once the owner edits the card.', imgs: [], inStock: false, example: true }
+    ]
+  };
+}
+
+const stockOf = p => (p.stock === undefined || p.stock === null || p.stock === '') ? (p.inStock === false ? 0 : 1) : Math.max(0, Math.floor(Number(p.stock)) || 0);
+
+function normalize(s) {
+  const d = defaults();
+  s = s && typeof s === 'object' ? s : {};
+  const o = {
+    v: 1,
+    shop: Object.assign({}, d.shop, s.shop),
+    pay: Object.assign({}, d.pay, s.pay),
+    ship: {},
+    products: Array.isArray(s.products) ? s.products : d.products
+  };
+  for (const c of CARRIERS) o.ship[c.id] = Object.assign({}, d.ship[c.id], s.ship && s.ship[c.id]);
+  o.products = o.products.filter(p => p && p.id).map(p => ({
+    id: String(p.id),
+    name: String(p.name || ''),
+    price: Number(p.price) || 0,
+    desc: String(p.desc || ''),
+    imgs: (Array.isArray(p.imgs) ? p.imgs : []).filter(i => IMG_ID.test(i)),
+    stock: stockOf(p),
+    inStock: stockOf(p) > 0,
+    example: !!p.example
+  }));
+  return o;
+}
+
+let state;
+try { state = normalize(JSON.parse(q('#state').textContent)); } catch (e) { state = normalize({}); }
+
+/* ---------- cart ---------- */
+let cart = [];
+try { cart = JSON.parse(local.get('lavka-cart') || '[]'); } catch (e) { cart = []; }
+cart = (Array.isArray(cart) ? cart : []).filter(c => c && state.products.some(p => p.id === c.id) && c.qty > 0);
+const saveCart = () => { local.set('lavka-cart', JSON.stringify(cart)); updateBadge(); };
+const cartLines = () => cart.map(c => ({ p: state.products.find(x => x.id === c.id), qty: c.qty })).filter(l => l.p && l.p.inStock).map(l => ({ p: l.p, qty: Math.min(l.qty, l.p.stock) }));
+const subtotal = () => cartLines().reduce((a, l) => a + l.p.price * l.qty, 0);
+const cartCount = () => cartLines().reduce((a, l) => a + l.qty, 0);
+function updateBadge() {
+  const n = cartCount();
+  document.querySelectorAll('[data-count]').forEach(e => {
+    e.textContent = String(n);
+    if (n) e.removeAttribute('data-zero'); else e.setAttribute('data-zero', '');
+  });
+}
+function addToCart(id, n) {
+  const it = cart.find(c => c.id === id);
+  if (it) it.qty = Math.min(99, it.qty + n); else cart.push({ id, qty: n });
+  saveCart();
+}
+
+/* ---------- toast + layers ---------- */
+let toastTimer;
+function toast(m) {
+  m = tr(m);
+  const t = q('#toast');
+  t.textContent = m; t.hidden = false;
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => { t.hidden = true; }, 3400);
+}
+const stack = [];
+function openLayer(content, opts) {
+  opts = opts || {};
+  const rec = { opener: document.activeElement, onClose: opts.onClose };
+  rec.scrim = h('div', { class: 'scrim', onclick: () => closeLayer(rec) });
+  rec.wrap = h('div', { class: 'layer ' + (opts.cls || ''), role: 'dialog', 'aria-modal': 'true', 'aria-label': opts.label || '' }, content);
+  q('#layer').append(rec.scrim, rec.wrap);
+  stack.push(rec);
+  document.body.classList.add('lock');
+  const f = rec.wrap.querySelector('[data-autofocus]') || rec.wrap.querySelector('button,input,select,textarea');
+  if (f) f.focus({ preventScroll: true });
+  return rec;
+}
+function closeLayer(rec) {
+  rec = rec || stack[stack.length - 1];
+  if (!rec || stack.indexOf(rec) < 0) return;
+  if (rec.onClose && rec.onClose() === false) return;
+  rec.scrim.classList.add('leaving'); rec.wrap.classList.add('leaving');
+  setTimeout(() => { rec.scrim.remove(); rec.wrap.remove(); }, 260);
+  stack.splice(stack.indexOf(rec), 1);
+  if (!stack.length) document.body.classList.remove('lock');
+  if (rec.opener && rec.opener.isConnected && rec.opener.focus) rec.opener.focus({ preventScroll: true });
+}
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLayer(); });
+
+function sheetHead(title, onClose) {
+  return h('div', { class: 'lh' },
+    h('div', null, h('h2', { text: title })),
+    h('button', { class: 'xbtn', type: 'button', 'aria-label': 'Close', onclick: onClose, text: '×' }));
+}
+function fld(label, input, hint) {
+  return h('div', { class: 'fld' }, h('label', { for: input.id, text: label }), input, hint && h('small', { text: hint }));
+}
+function blkHead(title) {
+  return h('div', { class: 'blk-head' }, h('h3', { text: title }));
+}
+async function copyText(text, node) {
+  try { await navigator.clipboard.writeText(text); toast('Copied'); }
+  catch (e) {
+    if (node) {
+      const r = document.createRange(); r.selectNodeContents(node);
+      const s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+    }
+    toast('Text selected. Copy it manually (Ctrl+C).');
+  }
+}
+const fmtCard = s => {
+  const d = String(s).replace(/\D/g, '');
+  return d.length >= 13 ? d.replace(/(.{4})/g, '$1 ').trim() : String(s);
+};
+const paras = t => String(t).split(/\n{2,}/).map(x => x.trim()).filter(Boolean);
+
+/* ---------- storefront ---------- */
+let canEdit = false;
+
+function photo(p, i) {
+  const id = p.imgs[i || 0];
+  return id ? h('img', { src: imgUrl(id), alt: p.name, loading: 'lazy', decoding: 'async' })
+            : h('span', { class: 'ph-mark', 'aria-hidden': 'true', text: [...p.name][0] || 'A' });
+}
+
+function shipNote(id) {
+  const c = state.ship[id];
+  let t = '';
+  if (c.mode === 'fixed' && c.fee > 0) t = 'Delivery ' + money(c.fee);
+  else if (c.mode === 'free') t = 'Free delivery';
+  else t = 'Delivery at the carrier’s rates, paid on receipt';
+  if (id === 'pickup') t = c.mode === 'free' ? 'Free' : t;
+  return c.note ? t + '. ' + c.note : t;
+}
+const enabledCarriers = () => CARRIERS.filter(c => state.ship[c.id].enabled);
+
+function header() {
+  return h('header', { class: 'top' }, h('div', { class: 'wrap' },
+    h('div', { class: 'brand' }, h('span', { text: state.shop.name })),
+    h('div', { class: 'tools' }, langSel(),
+      h('button', { class: 'cartbtn', type: 'button', onclick: openCart, 'aria-label': 'Open cart' },
+        h('span', { text: 'Cart' }), h('span', { class: 'count', 'data-count': '', text: '0' })))));
+}
+
+function ownerBar() {
+  const todo = [];
+  if (state.products.some(p => p.example)) todo.push('замініть приклади власними товарами');
+  if (String(state.pay.card).replace(/\D/g, '').length < 13) todo.push('вкажіть картку для оплати');
+  if (!TG.test(state.shop.telegram)) todo.push('додайте Telegram для замовлень');
+  if (!todo.length) return null;
+  return h('div', { class: 'ownerbar' }, h('div', { class: 'wrap' },
+    h('span', { text: 'Ви бачите сторінку як власник. Що лишилось: ' + todo.join(', ') + '.' }),
+    h('button', { class: 'btn sm', type: 'button', onclick: () => openAdmin(), text: 'Відкрити керування' })));
+}
+
+function hero() {
+  return h('section', { class: 'hero' }, h('div', { class: 'wrap' },
+    h('div', { class: 'hero-box' },
+      h('h1', { text: state.shop.name }),
+      h('p', { text: state.shop.tagline }),
+      h('p', null, h('button', { class: 'btn', type: 'button', onclick: () => { const g = q('#goods'); if (g) g.scrollIntoView({ behavior: reduced() ? 'auto' : 'smooth', block: 'start' }); }, text: 'Shop now' })))));
+}
+
+function secHead(title) {
+  return h('div', { class: 'sec-head' }, h('h2', { text: title }));
+}
+
+function card(p) {
+  return h('button', { class: 'card' + (p.inStock ? '' : ' out'), type: 'button', onclick: () => openProduct(p.id) },
+    h('span', { class: 'ph' }, photo(p, 0),
+      p.example && h('span', { class: 'tag ex', text: 'Example' }),
+      canEdit ? h('span', { class: 'tag stock ' + (p.inStock ? 'ex' : 'out'), text: 'Left: ' + p.stock }) : (!p.inStock && h('span', { class: 'tag out', text: 'Out of stock' }))),
+    h('span', { class: 'cap' }, h('span', { class: 'nm', text: p.name }), h('span', { class: 'pr', text: money(p.price) })));
+}
+
+function goodsSection() {
+  const wrap = h('div', { class: 'wrap' }, secHead('Products'));
+  if (!state.products.length) wrap.append(h('p', { class: 'empty', text: 'Products will appear here soon.' }));
+  else wrap.append(h('div', { class: 'goods' }, state.products.map(card)));
+  return h('section', { class: 'sec', id: 'goods' }, wrap);
+}
+
+function howSection() {
+  const hasTg = TG.test(state.shop.telegram);
+  const step = (n, t) => h('li', null, h('b', { text: String(n) }), h('span', { text: t }));
+  return h('section', { class: 'sec' }, h('div', { class: 'wrap' },
+    secHead('How to order'),
+    h('ol', { class: 'steps' },
+      step(1, 'Add items to your cart and choose a delivery service: Nova Poshta, Ukrposhta or another available option.'),
+      step(2, 'Transfer the total to the seller’s card. The payment details appear at the end of checkout.'),
+      step(3, hasTg ? 'Send the generated order to the seller on Telegram. After that we ship your parcel.' : 'Send the generated order to the seller. After that we ship your parcel.'))));
+}
+
+function deliverySection() {
+  const list = enabledCarriers();
+  if (!list.length) return null;
+  return h('section', { class: 'sec' }, h('div', { class: 'wrap' },
+    secHead('Delivery'),
+    h('div', { class: 'ships' }, list.map(c => h('div', null,
+      h('b', { text: c.name }),
+      c.types.length && h('small', { text: c.types.map(t => t[1]).join(' · ') }),
+      h('small', { text: shipNote(c.id) }))))));
+}
+
+function footer() {
+  const s = state.shop;
+  const tgs = [s.telegram, s.telegram2, s.telegram3].filter(u => TG.test(u));
+  const links = [
+    ...tgs.map(u => h('a', { class: 'btn', href: 'https://t.me/' + u, target: '_blank', rel: 'noopener', text: 'Telegram' + (tgs.length > 1 ? ' @' + u : '') })),
+    canEdit && tgs.length < 3 && h('button', { class: 'btn ghost', type: 'button', text: 'Додати Telegram', onclick: () => { openAdmin(); setTimeout(() => { const f = ['#sp-tg', '#sp-tg2', '#sp-tg3'].map(x => q(x)).find(x => x && !x.value) || q('#sp-tg'); if (f) f.focus(); }, 150); } })
+  ].filter(Boolean);
+  if (IG.test(s.instagram)) links.push(h('a', { class: 'btn ghost', href: 'https://instagram.com/' + s.instagram, target: '_blank', rel: 'noopener', text: 'Instagram' }));
+  if (s.phone) links.push(h('span', { text: 'Phone: ' + s.phone }));
+  const qr = h('div', { class: 'qrbox', role: 'img', 'aria-label': 'QR code for AirPods_store.com' });
+  qr.innerHTML = QR_SVG;
+  return h('footer', { class: 'foot' },
+    h('div', { class: 'wrap' },
+      h('div', { class: 'fabout' }, h('h3', { text: s.name }), paras(s.about).map(t => h('p', { text: t })), !s.about && h('p', { text: 'Thanks for stopping by.' })),
+      h('div', { class: 'contacts' }, links),
+      h('div', { class: 'qrcol' }, qr, h('small', { text: 'Scan to open the store' }))));
+}
+
+function render() {
+  document.documentElement.lang = lang;
+  document.title = state.shop.name;
+  document.documentElement.lang = 'en';
+  q('#root').replaceChildren(...[header(), canEdit ? ownerBar() : null, hero(), goodsSection(), howSection(), deliverySection(), footer()].filter(Boolean));
+  [...q('#root').children].forEach((n, i) => n.style.setProperty('--n', i));
+  updateBadge();
+}
+
+/* ---------- product ---------- */
+function openProduct(id) {
+  const p = state.products.find(x => x.id === id);
+  if (!p) return;
+  let qty = 1;
+  const main = h('div', { class: 'pmain' }, photo(p, 0));
+  const thumbs = h('div', { class: 'pthumbs' });
+  const setImg = i => {
+    main.replaceChildren(photo(p, i));
+    thumbs.querySelectorAll('button').forEach((b, j) => b.setAttribute('aria-current', j === i ? 'true' : 'false'));
+  };
+  if (p.imgs.length > 1) p.imgs.forEach((im, i) => thumbs.append(h('button', { type: 'button', class: 'tb', 'aria-label': 'Photo ' + (i + 1), 'aria-current': i === 0 ? 'true' : 'false', onclick: () => setImg(i) }, h('img', { src: imgUrl(im), alt: '' }))));
+  const qv = h('span', { class: 'qv', 'aria-live': 'polite', text: '1' });
+  const step = d => { qty = Math.min(99, Math.max(1, qty + d)); qv.textContent = String(qty); };
+  const rec = openLayer(h('div', { class: 'pm' },
+    h('div', { class: 'pleft' }, main, thumbs),
+    h('div', { class: 'pinfo' },
+      h('div', { class: 'top-row' }, h('h2', { text: p.name }),
+        h('button', { class: 'xbtn', type: 'button', 'aria-label': 'Close', onclick: () => closeLayer(rec), text: '×' })),
+      h('div', { class: 'price', text: money(p.price) }),
+      p.desc && h('div', { class: 'desc', text: p.desc }),
+      canEdit && h('p', { class: 'note', text: 'На складі: ' + p.stock + ' (бачите тільки ви)' }),
+      p.inStock
+        ? h('div', { class: 'row' },
+            h('div', { class: 'qty' }, h('button', { type: 'button', 'aria-label': 'Less', onclick: () => step(-1), text: '−' }), qv, h('button', { type: 'button', 'aria-label': 'More', onclick: () => step(1), text: '+' })),
+            h('button', { class: 'btn', type: 'button', 'data-autofocus': '', onclick: () => { addToCart(p.id, qty); closeLayer(rec); toast('Added to cart'); }, text: 'Add to cart' }))
+        : h('p', { class: 'note', text: 'This item is currently out of stock.' }),
+      h('button', { class: 'report', type: 'button', onclick: () => openReport(p), text: '⚑ Report a problem' }))
+  ), { cls: 'modal', label: p.name });
+}
+
+/* ---------- report a problem ---------- */
+let lastReport = 0;
+function openReport(p) {
+  const reason = h('select', { id: 'rp-reason' }, ['Wrong description', 'Poor quality or damaged', 'Wrong price', 'Suspicious or fake item', 'Other'].map(x => h('option', { value: x, text: x })));
+  const msg = h('textarea', { id: 'rp-msg', rows: '4', maxlength: '500', placeholder: 'Tell us what is wrong' });
+  const contact = h('input', { id: 'rp-contact', type: 'text', maxlength: '80', placeholder: 'Your contact (optional)' });
+  const out = h('div', { class: 'rp-out' });
+  const build = () => ['Complaint about: ' + p.name + ' (' + money(p.price) + ')', 'Reason: ' + reason.value,
+    msg.value.trim() && 'Details: ' + msg.value.trim(), contact.value.trim() && 'Contact: ' + contact.value.trim()].filter(Boolean).join('\n');
+  const send = h('button', { class: 'btn', type: 'button', text: 'Send complaint', onclick: () => {
+    if (Date.now() - lastReport < 30000) { toast('Please wait a moment'); return; }
+    lastReport = Date.now();
+    const text = build();
+    const box = h('textarea', { rows: '5', readonly: '', 'aria-label': 'Complaint text' });
+    box.value = text;
+    out.replaceChildren(
+      TG.test(state.shop.telegram)
+        ? h('a', { class: 'btn', href: 'https://t.me/' + state.shop.telegram + '?text=' + encodeURIComponent(text), target: '_blank', rel: 'noopener', text: 'Open in Telegram' })
+        : h('p', { class: 'note', text: 'The shop has not connected Telegram yet. Copy the text and send it to the seller.' }),
+      box,
+      h('button', { class: 'btn ghost', type: 'button', text: 'Copy text', onclick: async () => {
+        try { await navigator.clipboard.writeText(text); toast('Copied'); } catch (e) { box.select(); toast('Select and copy the text'); }
+      } }));
+  } });
+  const rec = openLayer([sheetHead('Report a problem', () => closeLayer(rec)),
+    h('div', { class: 'rp' }, h('p', { class: 'note', text: p.name }),
+      fld('Reason', reason), fld('Details', msg), fld('Contact', contact), send, out)], { cls: 'side', label: 'Report a problem' });
+}
+
+/* ---------- cart sheet ---------- */
+function openCart() {
+  const body = h('div', { class: 'lb' });
+  const rec = openLayer([sheetHead('Cart', () => closeLayer(rec)), body], { cls: 'side', label: 'Cart' });
+  const draw = () => {
+    const lines = cartLines();
+    if (!lines.length) {
+      body.replaceChildren(h('p', { class: 'empty', text: 'Your cart is empty.' }),
+        h('p', null, h('button', { class: 'btn ghost', type: 'button', onclick: () => closeLayer(rec), text: 'Browse products' })));
+      return;
+    }
+    const rows = lines.map(l => {
+      const set = n => {
+        const it = cart.find(c => c.id === l.p.id);
+        if (!it) return;
+        it.qty = n;
+        if (n <= 0) cart.splice(cart.indexOf(it), 1);
+        saveCart(); draw();
+      };
+      return h('div', { class: 'line' },
+        h('div', { class: 'th' }, photo(l.p, 0)),
+        h('div', null, h('div', { class: 'nm', text: l.p.name }), h('div', { class: 'note', text: money(l.p.price) }),
+          h('div', { class: 'row', style: 'margin-top:.4rem' },
+            h('div', { class: 'qty' }, h('button', { type: 'button', 'aria-label': 'Less', onclick: () => set(l.qty - 1), text: '−' }), h('span', { class: 'qv', text: String(l.qty) }), h('button', { type: 'button', 'aria-label': 'More', onclick: () => set(Math.min(99, l.qty + 1)), text: '+' })),
+            h('button', { class: 'lnk', type: 'button', onclick: () => set(0), text: 'Remove' }))),
+        h('div', { class: 'sum', text: money(l.p.price * l.qty) }));
+    });
+    body.replaceChildren(...rows,
+      h('div', { class: 'totals' },
+        h('div', { class: 'grand' }, h('span', { text: 'Items' }), h('span', { text: money(subtotal()) })),
+        h('div', { class: 'note', text: 'Delivery cost depends on the service you choose. You will see it at the next step.' })),
+      h('button', { class: 'btn', type: 'button', style: 'width:100%', 'data-autofocus': '', onclick: () => { closeLayer(rec); openCheckout(); }, text: 'Checkout' }));
+  };
+  draw();
+}
+
+/* ---------- checkout ---------- */
+const CO_KEY = 'lavka-co';
+const co = { name: '', phone: '', carrier: '', type: '', city: '', branch: '', street: '', comment: '' };
+try { Object.assign(co, JSON.parse(local.get(CO_KEY) || '{}')); } catch (e) {}
+const saveCo = () => local.set(CO_KEY, JSON.stringify(co));
+const bind = key => e => { co[key] = e.target.value; saveCo(); };
+
+function shipCost() {
+  const c = co.carrier && state.ship[co.carrier];
+  return c && c.mode === 'fixed' ? Number(c.fee) || 0 : 0;
+}
+function shipLabel() {
+  const c = co.carrier && state.ship[co.carrier];
+  if (!c) return '';
+  if (c.mode === 'fixed' && c.fee > 0) return money(c.fee);
+  if (c.mode === 'free') return 'free';
+  return 'at carrier rates';
+}
+
+function openCheckout() {
+  if (!cartLines().length) { toast('Your cart is empty'); return; }
+  const carriers = enabledCarriers();
+  if (!carriers.some(c => c.id === co.carrier)) { co.carrier = carriers[0] ? carriers[0].id : ''; co.type = ''; }
+  const body = h('div', { class: 'lb' });
+  const rec = openLayer([sheetHead('Checkout', () => closeLayer(rec)), body], { cls: 'side wide', label: 'Checkout' });
+  const err = h('p', { class: 'err', role: 'alert', hidden: true });
+  const dv = h('div');
+  const pay = h('div');
+
+  const drawDelivery = () => {
+    const c = CARRIERS.find(x => x.id === co.carrier);
+    if (c && c.types.length && !c.types.some(t => t[0] === co.type)) co.type = c.types[0][0];
+    const kids = [];
+    if (!carriers.length) {
+      kids.push(h('p', { class: 'note', text: 'The seller has not added delivery options yet. Please contact the seller.' }));
+    } else {
+      kids.push(h('div', { class: 'opts', role: 'radiogroup', 'aria-label': 'Delivery service' }, carriers.map(x =>
+        h('label', { class: 'opt' },
+          h('input', { type: 'radio', name: 'carrier', value: x.id, checked: co.carrier === x.id, onchange: () => { co.carrier = x.id; co.type = x.types[0] ? x.types[0][0] : ''; saveCo(); drawDelivery(); drawPay(); } }),
+          h('span', null, h('b', { text: x.name }), h('small', { text: shipNote(x.id) }))))));
+    }
+    if (c && c.types.length > 1) {
+      kids.push(h('div', { class: 'seg', role: 'radiogroup', 'aria-label': 'Pickup method' }, c.types.map(t =>
+        h('label', { class: 'opt' },
+          h('input', { type: 'radio', name: 'dtype', value: t[0], checked: co.type === t[0], onchange: () => { co.type = t[0]; saveCo(); drawDelivery(); } }),
+          h('span', { text: t[1] })))));
+    }
+    if (c && c.id === 'pickup') {
+      kids.push(h('p', { class: 'note', text: state.ship.pickup.note || 'Ask the seller for the pickup address.' }));
+    } else if (c) {
+      kids.push(fld('City or town', h('input', { type: 'text', id: 'co-city', autocomplete: 'address-level2', value: co.city, oninput: bind('city') })));
+      if (co.type === 'courier') {
+        kids.push(fld('Street, building, apartment', h('input', { type: 'text', id: 'co-street', autocomplete: 'street-address', value: co.street, oninput: bind('street') })));
+      } else {
+        const what = co.type === 'locker' ? 'parcel locker' : 'branch';
+        kids.push(fld('Number of the ' + what, h('input', { type: 'text', id: 'co-branch', value: co.branch, oninput: bind('branch') }), 'For example: 12, or the address if there is no number'));
+      }
+    }
+    kids.push(fld('Order comment (optional)', h('textarea', { id: 'co-comment', value: co.comment, oninput: bind('comment') })));
+    dv.replaceChildren(...kids);
+  };
+
+  const drawPay = () => {
+    const p = state.pay;
+    const total = subtotal() + shipCost();
+    const hasCard = String(p.card).replace(/\D/g, '').length >= 13;
+    const box = h('div', { class: 'paybox' },
+      h('div', { class: 'note', text: 'Amount to transfer' }),
+      h('div', { class: 'cardnum', text: money(total) }));
+    if (hasCard) {
+      const num = h('div', { class: 'cardnum', id: 'cardnum', text: fmtCard(p.card) });
+      box.append(h('div', { class: 'note', text: 'Card number' }), num,
+        h('div', { class: 'row' }, h('button', { class: 'btn sm', type: 'button', onclick: () => copyText(String(p.card).replace(/\D/g, ''), num), text: 'Copy number' }),
+          p.jar && /^https:\/\//.test(p.jar) && h('a', { class: 'btn sm ghost', href: p.jar, target: '_blank', rel: 'noopener', text: 'Open payment jar' })),
+        (p.holder || p.bank) && h('div', { class: 'note', text: [p.holder, p.bank].filter(Boolean).join(' · ') }));
+    } else {
+      box.append(h('p', { class: 'note', text: 'The seller will send payment details in reply to your order.' }));
+    }
+    if (p.note) box.append(h('p', { class: 'note', text: p.note }));
+    pay.replaceChildren(
+      h('div', { class: 'totals' },
+        h('div', null, h('span', { text: 'Items' }), h('span', { text: money(subtotal()) })),
+        h('div', null, h('span', { text: 'Delivery' }), h('span', { text: shipLabel() || '—' })),
+        shipCost() > 0 && h('div', { class: 'grand' }, h('span', { text: 'Total' }), h('span', { text: money(total) }))),
+      box);
+  };
+
+  const buildText = num => {
+    const c = CARRIERS.find(x => x.id === co.carrier);
+    const t = c && c.types.find(x => x[0] === co.type);
+    let where = c ? c.name + (t ? ', ' + t[1] : '') : '—';
+    if (c && c.id !== 'pickup') where += ', ' + co.city + (co.type === 'courier' ? ', ' + co.street : ', #' + co.branch);
+    const total = subtotal() + shipCost();
+    return [
+      'Order #' + num,
+      'Name: ' + co.name.trim(),
+      'Phone: ' + co.phone.trim(),
+      '',
+      'Items:',
+      ...cartLines().map(l => '— ' + l.p.name + ' × ' + l.qty + ' = ' + money(l.p.price * l.qty)),
+      'Items subtotal: ' + money(subtotal()),
+      'Delivery: ' + where + ' (' + shipLabel() + ')',
+      'Amount to transfer to card: ' + money(total),
+      co.comment.trim() ? 'Comment: ' + co.comment.trim() : null,
+      '',
+      'I will pay by card transfer and send the confirmation.'
+    ].filter(x => x !== null).join('\n');
+  };
+
+  const validate = () => {
+    const c = CARRIERS.find(x => x.id === co.carrier);
+    const checks = [
+      [co.name.trim().length >= 2, 'co-name', 'Enter your full name.'],
+      [co.phone.replace(/\D/g, '').length >= 9, 'co-phone', 'Enter your phone number.'],
+      [!!c, null, 'Choose a delivery service.']
+    ];
+    if (c && c.id !== 'pickup') {
+      checks.push([co.city.trim().length >= 2, 'co-city', 'Enter your city.']);
+      if (co.type === 'courier') checks.push([co.street.trim().length >= 3, 'co-street', 'Enter the delivery address.']);
+      else checks.push([co.branch.trim().length >= 1, 'co-branch', 'Enter the branch or locker number.']);
+    }
+    const bad = checks.find(x => !x[0]);
+    if (bad) {
+      err.textContent = bad[2]; err.hidden = false;
+      const f = bad[1] && q('#' + bad[1], rec.wrap);
+      if (f) f.focus();
+      return false;
+    }
+    err.hidden = true;
+    return true;
+  };
+
+  const finish = () => {
+    if (!validate()) return;
+    const d = new Date();
+    const num = String(d.getMonth() + 1).padStart(2, '0') + String(d.getDate()).padStart(2, '0') + '-' + String(Math.floor(100 + Math.random() * 900));
+    const text = buildText(num);
+    const pre = h('div', { class: 'order', id: 'order-text', text });
+    const tg = TG.test(state.shop.telegram);
+    const stamp = h('span', { class: 'hanko big stamp', 'aria-hidden': 'true', text: '✓' });
+    body.replaceChildren(h('div', { class: 'done' },
+      stamp,
+      h('h3', { style: 'font:700 1.4rem/1.3 var(--serif)', text: 'Order request created' }),
+      h('p', { text: 'Send this message to the seller' + (tg ? ' on Telegram' : '') + '. The order is confirmed only after the seller replies to you.' }),
+      pre,
+      h('div', { class: 'row' },
+        tg && h('a', { class: 'btn', href: 'https://t.me/' + state.shop.telegram + '?text=' + encodeURIComponent(text), target: '_blank', rel: 'noopener', text: 'Send on Telegram' }),
+        h('button', { class: 'btn' + (tg ? ' ghost' : ''), type: 'button', onclick: () => copyText(text, pre), text: 'Copy order' })),
+      !tg && state.shop.phone && h('p', { class: 'note', text: 'Seller’s phone: ' + state.shop.phone }),
+      h('p', { class: 'note', text: 'If the Telegram button did not open the chat, copy the text and send it manually.' }),
+      h('button', { class: 'lnk', type: 'button', onclick: () => { cart = []; saveCart(); closeLayer(rec); toast('Thank you! Your cart is cleared.'); }, text: 'I have sent it, clear my cart' })));
+    rec.wrap.scrollTo({ top: 0 });
+  };
+
+  body.append(
+    h('section', { class: 'blk' }, blkHead('Contact'),
+      fld('Full name', h('input', { type: 'text', id: 'co-name', autocomplete: 'name', value: co.name, oninput: bind('name') })),
+      fld('Phone', h('input', { type: 'tel', id: 'co-phone', autocomplete: 'tel', inputmode: 'tel', value: co.phone, oninput: bind('phone') }))),
+    h('section', { class: 'blk' }, blkHead('Delivery'), dv),
+    h('section', { class: 'blk' }, blkHead('Payment by card transfer'), pay),
+    h('section', { class: 'blk' }, err,
+      h('button', { class: 'btn', type: 'button', style: 'width:100%', onclick: finish, text: 'Create order' })));
+  drawDelivery(); drawPay();
+}
+
+/* ---------- owner panel ---------- */
+let artifactNS = null, assetsNS = null;
+let draft = null, dirty = false, tab = 'goods', editing = null, adminRec = null, closeArmed = false, statusEl = null;
+
+function markDirty() { dirty = true; closeArmed = false; setStatus('Є неопубліковані зміни.'); }
+function setStatus(t, bad) { if (statusEl) { statusEl.textContent = t; statusEl.classList.toggle('bad', !!bad); } }
+
+function openAdmin() {
+  if (adminRec && stack.includes(adminRec)) return;
+  if (!draft) draft = clone(state);
+  adminRec = openLayer(h('div'), {
+    cls: 'side wide', label: 'Керування магазином',
+    onClose: () => {
+      if (!dirty || closeArmed) { return true; }
+      closeArmed = true;
+      setStatus('Зміни не опубліковано. Натисніть «Закрити» ще раз, щоб вийти без збереження, або опублікуйте.', true);
+      return false;
+    }
+  });
+  drawAdmin();
+}
+
+function readiness(s) {
+  return [
+    [s.products.some(p => !p.example), 'Додано власні товари'],
+    [String(s.pay.card).replace(/\D/g, '').length >= 13, 'Вказано картку для оплати'],
+    [Object.values(s.ship).some(x => x.enabled), 'Обрано служби доставки'],
+    [TG.test(s.shop.telegram), 'Вказано Telegram для отримання замовлень']
+  ];
+}
+
+function drawAdmin() {
+  const w = adminRec.wrap;
+  const tabs = [['goods', 'Товари'], ['pay', 'Оплата'], ['ship', 'Доставка'], ['shop', 'Магазин']];
+  statusEl = h('div', { class: 'st', role: 'status', text: dirty ? 'Є неопубліковані зміни.' : 'Змін немає.' });
+  const panel = h('div', { class: 'lb' });
+  const pubBtn = h('button', { class: 'btn', type: 'button', text: 'Опублікувати', onclick: () => publish(pubBtn) });
+  w.replaceChildren(
+    sheetHead('Керування магазином', () => closeLayer(adminRec)),
+    h('div', { class: 'tabs', role: 'tablist' }, tabs.map(t => h('button', { type: 'button', role: 'tab', 'aria-selected': tab === t[0] ? 'true' : 'false', onclick: () => { tab = t[0]; editing = null; drawAdmin(); }, text: t[1] }))),
+    panel,
+    h('div', { class: 'savebar' }, statusEl,
+      h('div', { class: 'row' },
+        dirty && h('button', { class: 'btn ghost', type: 'button', text: 'Скасувати зміни', onclick: () => { draft = clone(state); dirty = false; closeArmed = false; sess.del('lavka-draft'); editing = null; drawAdmin(); } }),
+        pubBtn)));
+  if (tab === 'goods') drawGoodsTab(panel);
+  else if (tab === 'pay') drawPayTab(panel);
+  else if (tab === 'ship') drawShipTab(panel);
+  else drawShopTab(panel);
+}
+
+function textInput(id, obj, key, opts) {
+  opts = opts || {};
+  return h('input', {
+    type: opts.type || 'text', id, value: obj[key] == null ? '' : obj[key], placeholder: opts.ph, inputmode: opts.mode, autocomplete: 'off',
+    oninput: e => { obj[key] = opts.num ? e.target.value.replace(',', '.') : e.target.value; if (opts.clean) obj[key] = opts.clean(e.target.value); markDirty(); }
+  });
+}
+
+function drawGoodsTab(panel) {
+  if (editing) return drawProductForm(panel);
+  const items = readiness(normalize(draft));
+  panel.append(h('ul', { class: 'checks' }, items.map(i => h('li', { class: i[0] ? 'ok' : '', text: i[1] }))));
+  panel.append(h('div', { class: 'row', style: 'margin-bottom:.6rem' },
+    h('button', { class: 'btn', type: 'button', text: 'Додати товар', onclick: () => { const p = { id: uid(), name: '', price: 0, desc: '', imgs: [], stock: 1, inStock: true, example: false }; draft.products.unshift(p); editing = p.id; markDirty(); drawAdmin(); } })));
+  if (!draft.products.length) panel.append(h('p', { class: 'note', text: 'Товарів поки немає. Додайте перший.' }));
+  draft.products.forEach(p => {
+    panel.append(h('div', { class: 'prow' },
+      h('div', { class: 'th' }, photo(Object.assign({}, p, { imgs: (p.imgs || []).filter(i => IMG_ID.test(i)) }), 0)),
+      h('div', { style: 'min-width:0' }, h('div', { class: 'nm', text: p.name || 'Без назви' }),
+        h('small', { text: money(p.price) + ' · на складі: ' + p.stock + (p.example ? ' · приклад' : '') })),
+      h('button', { class: 'btn sm ghost', type: 'button', text: 'Змінити', onclick: () => { editing = p.id; drawAdmin(); } })));
+  });
+}
+
+function drawProductForm(panel) {
+  const p = draft.products.find(x => x.id === editing);
+  if (!p) { editing = null; return drawGoodsTab(panel); }
+  let armDelete = false;
+  const delBtn = h('button', { class: 'lnk danger', type: 'button', text: 'Видалити товар', onclick: () => {
+    if (!armDelete) { armDelete = true; delBtn.textContent = 'Справді видалити? Натисніть ще раз'; return; }
+    draft.products = draft.products.filter(x => x.id !== p.id); editing = null; markDirty(); drawAdmin();
+  } });
+  const stockIn = h('input', { id: 'pf-stock', type: 'number', min: '0', step: '1', inputmode: 'numeric', value: String(p.stock), oninput: e => { const n = Math.max(0, Math.floor(Number(e.target.value)) || 0); p.stock = n; p.inStock = n > 0; markDirty(); } });
+  const nameIn = textInput('pf-name', p, 'name');
+  nameIn.setAttribute('data-autofocus', '');
+  panel.append(
+    h('div', { class: 'row', style: 'margin-bottom:1rem' }, h('button', { class: 'lnk', type: 'button', text: '← До списку товарів', onclick: () => { editing = null; drawAdmin(); } })),
+    fld('Назва', nameIn),
+    h('div', { class: 'grid2' },
+      fld('Ціна, ₴', textInput('pf-price', p, 'price', { type: 'number', mode: 'decimal' })),
+      fld('Кількість на складі (бачите тільки ви)', stockIn)),
+    fld('Опис', h('textarea', { id: 'pf-desc', value: p.desc, oninput: e => { p.desc = e.target.value; markDirty(); } })),
+    h('div', { class: 'lbl', style: 'margin-bottom:.5rem', text: 'Фото (перше показується в каталозі)' }),
+    photosEditor(p),
+    h('div', { style: 'margin-top:1.5rem' }, delBtn));
+  const price = q('#pf-price', panel);
+  if (price) price.addEventListener('input', e => { p.price = Number(String(e.target.value).replace(',', '.')) || 0; });
+  p.example = false;
+}
+
+async function shrink(file) {
+  const bmp = await createImageBitmap(file);
+  const sc = Math.min(1, 1400 / Math.max(bmp.width, bmp.height));
+  const c = document.createElement('canvas');
+  c.width = Math.max(1, Math.round(bmp.width * sc)); c.height = Math.max(1, Math.round(bmp.height * sc));
+  const g = c.getContext('2d');
+  g.fillStyle = '#fff'; g.fillRect(0, 0, c.width, c.height); g.drawImage(bmp, 0, 0, c.width, c.height);
+  return new Promise((res, rej) => c.toBlob(b => b ? res(b) : rej(new Error('blob')), 'image/jpeg', 0.86));
+}
+
+function photosEditor(p) {
+  const box = h('div');
+  const msg = h('p', { class: 'note', role: 'status' });
+  const list = h('div', { class: 'photos' });
+  const draw = () => {
+    list.replaceChildren(...p.imgs.map((id, i) => h('div', { class: 'ph-item' },
+      h('img', { src: imgUrl(id), alt: '' }),
+      h('div', { class: 'ph-act' },
+        i > 0 && h('button', { type: 'button', class: 'lnk', text: 'Зробити головним', onclick: () => { p.imgs.splice(i, 1); p.imgs.unshift(id); markDirty(); draw(); } }),
+        h('button', { type: 'button', class: 'lnk', text: 'Прибрати', onclick: () => { p.imgs.splice(i, 1); markDirty(); draw(); } })))));
+  };
+  draw();
+  box.append(list);
+  if (!assetsNS) {
+    box.append(h('p', { class: 'note', text: 'Завантаження фото недоступне в цьому вікні. Відкрийте сторінку у своєму акаунті Claude як власник.' }));
+    return box;
+  }
+  const input = h('input', { type: 'file', id: 'pf-files', accept: 'image/*', multiple: true, hidden: true, onchange: async e => {
+    const files = [...e.target.files].slice(0, 8);
+    e.target.value = '';
+    for (const f of files) {
+      if (p.imgs.length >= 8) { msg.textContent = 'Можна додати до 8 фото.'; break; }
+      msg.textContent = 'Завантажую «' + f.name + '»…';
+      try {
+        const blob = await shrink(f);
+        const r = await assetsNS.upload(blob, { type: 'image/jpeg' });
+        p.imgs.push(r.id); markDirty(); draw(); msg.textContent = '';
+      } catch (er) {
+        const c = er && er.code;
+        msg.textContent = c === 'quota_or_state' ? 'Місце для фото закінчилось. Приберіть зайві фото.'
+          : c === 'rate_limited' ? 'Забагато завантажень поспіль. Зачекайте хвилину.'
+          : c ? 'Не вдалося завантажити фото. Спробуйте ще раз.'
+          : 'Цей формат фото не підтримується. Використайте JPG або PNG.';
+        break;
+      }
+    }
+  } });
+  box.append(input, h('button', { class: 'btn sm ghost', type: 'button', text: 'Додати фото', onclick: () => input.click() }), msg);
+  return box;
+}
+
+function drawPayTab(panel) {
+  const p = draft.pay;
+  const cardIn = textInput('pay-card', p, 'card', { mode: 'numeric', ph: '0000 0000 0000 0000' });
+  panel.append(
+    blkHead('Куди покупці переводять гроші'),
+    fld('Номер картки', cardIn, 'Лише номер картки. Термін дії та CVV не вказуйте: номер побачать усі, хто відкриє сторінку.'),
+    fld('Імʼя власника картки', textInput('pay-holder', p, 'holder')),
+    fld('Банк (необовʼязково)', textInput('pay-bank', p, 'bank', { ph: 'monobank, ПриватБанк…' })),
+    fld('Посилання на банку (необовʼязково)', textInput('pay-jar', p, 'jar', { type: 'url', ph: 'https://send.monobank.ua/…' }), 'Має починатися з https://'),
+    fld('Підказка для покупця (необовʼязково)', h('textarea', { id: 'pay-note', value: p.note, oninput: e => { p.note = e.target.value; markDirty(); } }), 'Наприклад: «У коментарі до переказу напишіть номер замовлення».'));
+}
+
+function drawShipTab(panel) {
+  panel.append(blkHead('Якими службами можна відправити посилку'));
+  CARRIERS.forEach(c => {
+    const s = draft.ship[c.id];
+    const extra = h('div');
+    const drawExtra = () => {
+      const kids = [];
+      if (c.id !== 'pickup' || s.enabled) {
+        kids.push(fld('Вартість доставки для покупця', h('select', { id: 'sh-mode-' + c.id, onchange: e => { s.mode = e.target.value; markDirty(); drawExtra(); } },
+          h('option', { value: 'tariff', selected: s.mode === 'tariff', text: 'За тарифами перевізника, оплата при отриманні' }),
+          h('option', { value: 'fixed', selected: s.mode === 'fixed', text: 'Фіксована сума, додається до переказу' }),
+          h('option', { value: 'free', selected: s.mode === 'free', text: 'Безкоштовно' }))));
+        if (s.mode === 'fixed') kids.push(fld('Сума, ₴', textInput('sh-fee-' + c.id, s, 'fee', { type: 'number', mode: 'decimal' })));
+        kids.push(fld(c.id === 'pickup' ? 'Адреса самовивозу' : 'Примітка для покупця (необовʼязково)', h('textarea', { id: 'sh-note-' + c.id, value: s.note, oninput: e => { s.note = e.target.value; markDirty(); } })));
+      }
+      extra.replaceChildren(...kids);
+      kids.forEach(k => { const n = k.querySelector && k.querySelector('input[type=number]'); if (n) n.addEventListener('input', e => { s.fee = Number(String(e.target.value).replace(',', '.')) || 0; }); });
+    };
+    panel.append(h('div', { class: 'carrier' },
+      h('h4', { text: c.name }),
+      h('label', { class: 'check' }, h('input', { type: 'checkbox', checked: s.enabled, onchange: e => { s.enabled = e.target.checked; markDirty(); drawExtra(); } }), h('span', { text: 'Показувати покупцям' })),
+      extra));
+    drawExtra();
+  });
+}
+
+function drawShopTab(panel) {
+  const s = draft.shop;
+  panel.append(
+    blkHead('Про магазин'),
+    fld('Назва магазину', textInput('sp-name', s, 'name')),
+    fld('Короткий опис під назвою', h('textarea', { id: 'sp-tag', value: s.tagline, oninput: e => { s.tagline = e.target.value; markDirty(); } })),
+    fld('Текст у підвалі сторінки (необовʼязково)', h('textarea', { id: 'sp-about', value: s.about, oninput: e => { s.about = e.target.value; markDirty(); } })),
+    blkHead('Куди приходять замовлення'),
+    fld('Telegram (імʼя користувача)', textInput('sp-tg', s, 'telegram', { ph: 'username', clean: v => v.trim().replace(/^https?:\/\/t\.me\//i, '').replace(/^@/, '') }), 'Покупці надсилатимуть сформоване замовлення цьому акаунту. Без @.'),
+    fld('Другий Telegram (необовʼязково)', textInput('sp-tg2', s, 'telegram2', { ph: 'username', clean: v => v.trim().replace(/^https?:\/\/t\.me\//i, '').replace(/^@/, '') }), 'Показується у підвалі сайту. Замовлення йдуть на перший.'),
+    fld('Третій Telegram (необовʼязково)', textInput('sp-tg3', s, 'telegram3', { ph: 'username', clean: v => v.trim().replace(/^https?:\/\/t\.me\//i, '').replace(/^@/, '') })),
+    fld('Телефон (показується текстом)', textInput('sp-phone', s, 'phone', { type: 'tel' })),
+    fld('Instagram (необовʼязково)', textInput('sp-ig', s, 'instagram', { clean: v => v.trim().replace(/^https?:\/\/(www\.)?instagram\.com\//i, '').replace(/^@/, '').replace(/\/$/, '') })));
+}
+
+/* ---------- save: the page republishes itself ---------- */
+const SKEL_HEAD = '<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>';
+const META = '<meta name="claude:viewport-fit-sides" content="cover"><meta name="claude:search" content="Online store for AirPods and accessories: product catalog, cart, choice of delivery service (Nova Poshta, Ukrposhta, Meest, Justin), payment by card transfer. The owner adds products in a management panel. Liquid-glass interface over cherry blossoms and Mount Fuji, welcome animation, QR code and Telegram link.">';
+
+function buildDoc(s) {
+  const css = q('#src-css').textContent;
+  const app = q('#src-app').textContent;
+  const json = JSON.stringify(s).replace(/</g, '\\u003c').split(String.fromCharCode(8232)).join('\\u2028').split(String.fromCharCode(8233)).join('\\u2029');
+  const S = 'script';
+  return SKEL_HEAD
+    + '<title>' + esc(s.shop.name.trim() || 'AirPods_store') + '</title>' + META
+    + '<style id="css">' + css + '</style>'
+    + '<' + S + ' type="application/json" id="state">' + json + '</' + S + '>'
+    + '<' + S + ' type="text/plain" id="src-css">' + css + '</' + S + '>'
+    + '<' + S + ' type="text/plain" id="src-app">' + app + '</' + S + '>'
+    + '<div id="root"></div><div id="layer"></div><div class="toast" id="toast" role="status" aria-live="polite" hidden></div>'
+    + '<' + S + ' id="app">' + app + '</' + S + '></body></html>';
+}
+
+async function publish(btn) {
+  if (!artifactNS) { setStatus('Збереження недоступне в цьому вікні. Відкрийте сторінку у своєму акаунті Claude.', true); return; }
+  const s = normalize(draft);
+  if (!s.shop.name.trim()) { tab = 'shop'; drawAdmin(); setStatus('Вкажіть назву магазину.', true); return; }
+  const noName = s.products.find(p => !p.name.trim());
+  if (noName) { tab = 'goods'; editing = noName.id; drawAdmin(); setStatus('У товару немає назви.', true); return; }
+  const card = String(s.pay.card);
+  if (card && !/^[\d\s]+$/.test(card)) { tab = 'pay'; drawAdmin(); setStatus('У номері картки мають бути лише цифри.', true); return; }
+  if (s.pay.jar && !/^https:\/\//.test(s.pay.jar)) { tab = 'pay'; drawAdmin(); setStatus('Посилання на банку має починатися з https://', true); return; }
+  s.shop.telegram = TG.test(s.shop.telegram) ? s.shop.telegram : '';
+  s.shop.telegram2 = TG.test(s.shop.telegram2) ? s.shop.telegram2 : '';
+  s.shop.telegram3 = TG.test(s.shop.telegram3) ? s.shop.telegram3 : '';
+  s.shop.instagram = IG.test(s.shop.instagram) ? s.shop.instagram : '';
+  btn.disabled = true; setStatus('Публікую…');
+  sess.set('lavka-draft', JSON.stringify(draft));
+  sess.set('lavka-pub', '1');
+  try {
+    await artifactNS.publish(buildDoc(s));
+  } catch (e) {
+    sess.del('lavka-pub');
+    btn.disabled = false;
+    const c = e && e.code;
+    if (c === 'conflict') setStatus('Сторінку щойно змінили в іншому вікні, вона зараз оновиться. Ваші зміни збережено й повернуться після оновлення.', true);
+    else if (c === 'not_writer' || c === 'not_granted' || c === 'not_declared' || c === 'capability_disabled' || c === 'consent_required') setStatus('З цього вікна зберегти не можна. Відкрийте сторінку у своєму акаунті Claude як власник.', true);
+    else if (c === 'rate_limited') setStatus('Забагато збережень поспіль. Зачекайте хвилину.', true);
+    else if (c === 'too_large') setStatus('Сторінка стала завелика. Приберіть зайві товари або фото.', true);
+    else setStatus('Не вдалося опублікувати. Спробуйте ще раз.', true);
+  }
+}
+
+/* ---------- owner mount ---------- */
+function mountOwner() {
+  render();
+  q('#layer').after(h('button', { class: 'fab', type: 'button', onclick: () => openAdmin() }, h('span', { text: 'Керування' })));
+  const stash = sess.get('lavka-draft');
+  if (sess.get('lavka-pub')) {
+    sess.del('lavka-pub'); sess.del('lavka-draft');
+    toast('Зміни опубліковано. Їх бачать усі покупці.');
+  } else if (stash) {
+    try { draft = normalize(JSON.parse(stash)); dirty = true; toast('Відновлено неопубліковані зміни. Відкрийте «Керування».'); } catch (e) { sess.del('lavka-draft'); }
+  }
+}
+
+/* ---------- background, petals, welcome ---------- */
+function fx() {
+  const body = document.body;
+  body.append(h('div', { class: 'bgimg', 'aria-hidden': 'true' }), h('div', { id: 'welcome', 'aria-hidden': 'true' }, h('h1', { text: 'Welcome to AirPods Store' })));
+  setTimeout(() => body.classList.add('ready'), reduced() ? 1300 : 2150);
+  return;
+  const c = q('#petals'), x = c.getContext('2d'), P = [];
+  let W, H;
+  const size = () => { W = c.width = innerWidth; H = c.height = innerHeight; };
+  size(); addEventListener('resize', size);
+  for (let i = 0; i < 32; i++) P.push({ x: Math.random() * W, y: Math.random() * H, r: 4 + Math.random() * 6, s: .4 + Math.random() * .9, d: Math.random() * 6, a: Math.random() * 6 });
+  (function f() {
+    x.clearRect(0, 0, W, H);
+    for (const p of P) {
+      p.y += p.s; p.d += .015; p.x += Math.sin(p.d) * .7 + .25; p.a += .02;
+      if (p.y > H + 10) { p.y = -10; p.x = Math.random() * W; }
+      if (p.x > W + 10) p.x = -10;
+      x.save(); x.translate(p.x, p.y); x.rotate(p.a); x.scale(1, .6 + .4 * Math.sin(p.a * 1.3));
+      x.fillStyle = 'rgba(255,214,228,.85)'; x.beginPath(); x.ellipse(0, 0, p.r, p.r * .6, 0, 0, 6.3); x.fill(); x.restore();
+    }
+    requestAnimationFrame(f);
+  })();
+}
+
+/* ---------- boot ---------- */
+fx();
+render();
+(async () => {
+  const c = window.claude;
+  if (!c || !c.use) return;
+  try { const u = await c.use('user'); canEdit = u ? !!(await u.canEdit()) : false; } catch (e) { canEdit = false; }
+  if (!canEdit) return;
+  try { artifactNS = await c.use('artifact'); } catch (e) { artifactNS = null; }
+  try { assetsNS = await c.use('assets'); } catch (e) { assetsNS = null; }
+  mountOwner();
+})();
+})();
+</script><div id="root"></div><div id="layer"></div><div class="toast" id="toast" role="status" aria-live="polite" hidden></div><script id="app">(() => {
+'use strict';
+
+/* ---------- helpers ---------- */
+const q = (s, r = document) => r.querySelector(s);
+const LANGS = [['en', 'English'], ['uk', 'Українська'], ['ru', 'Русский'], ['pl', 'Polski'], ['de', 'Deutsch'], ['fr', 'Français'], ['es', 'Español'], ['it', 'Italiano'], ['pt', 'Português'], ['tr', 'Türkçe'], ['cs', 'Čeština']];
+const LI = { uk: 0, pl: 1, de: 2, fr: 3, es: 4, it: 5, pt: 6, tr: 7, cs: 8, ru: 9 };
+const I18N = {"Welcome to AirPods Store": ["Ласкаво просимо до AirPods Store", "Witamy w AirPods Store", "Willkommen bei AirPods Store", "Bienvenue chez AirPods Store", "Bienvenido a AirPods Store", "Benvenuto su AirPods Store", "Bem-vindo à AirPods Store", "AirPods Store’a hoş geldiniz", "Vítejte v AirPods Store", "Добро пожаловать в AirPods Store"], "Shop now": ["Перейти до покупок", "Kup teraz", "Jetzt einkaufen", "Acheter", "Comprar ahora", "Acquista ora", "Comprar agora", "Alışverişe başla", "Nakupovat", "Перейти к покупкам"], "Products": ["Товари", "Produkty", "Produkte", "Produits", "Productos", "Prodotti", "Produtos", "Ürünler", "Produkty", "Товары"], "Products will appear here soon.": ["Товари скоро зʼявляться тут.", "Produkty pojawią się tu wkrótce.", "Produkte erscheinen bald hier.", "Les produits arriveront bientôt.", "Los productos aparecerán pronto.", "I prodotti arriveranno presto.", "Os produtos aparecerão em breve.", "Ürünler yakında burada olacak.", "Produkty se zde brzy objeví.", "Товары скоро появятся здесь."], "Cart": ["Кошик", "Koszyk", "Warenkorb", "Panier", "Carrito", "Carrello", "Carrinho", "Sepet", "Košík", "Корзина"], "Open cart": ["Відкрити кошик", "Otwórz koszyk", "Warenkorb öffnen", "Ouvrir le panier", "Abrir carrito", "Apri il carrello", "Abrir carrinho", "Sepeti aç", "Otevřít košík", "Открыть корзину"], "Add to cart": ["Додати в кошик", "Dodaj do koszyka", "In den Warenkorb", "Ajouter au panier", "Añadir al carrito", "Aggiungi al carrello", "Adicionar ao carrinho", "Sepete ekle", "Přidat do košíku", "Добавить в корзину"], "Added to cart": ["Додано в кошик", "Dodano do koszyka", "Zum Warenkorb hinzugefügt", "Ajouté au panier", "Añadido al carrito", "Aggiunto al carrello", "Adicionado ao carrinho", "Sepete eklendi", "Přidáno do košíku", "Добавлено в корзину"], "Out of stock": ["Немає в наявності", "Brak w magazynie", "Nicht auf Lager", "Rupture de stock", "Agotado", "Esaurito", "Esgotado", "Stokta yok", "Není skladem", "Нет в наличии"], "This item is currently out of stock.": ["Цього товару зараз немає в наявності.", "Tego produktu obecnie nie ma w magazynie.", "Dieser Artikel ist derzeit nicht auf Lager.", "Cet article est actuellement en rupture de stock.", "Este artículo está agotado por el momento.", "Questo articolo è al momento esaurito.", "Este item está esgotado no momento.", "Bu ürün şu anda stokta yok.", "Tato položka není momentálně skladem.", "Этого товара сейчас нет в наличии."], "Report a problem": ["Поскаржитись", "Zgłoś problem", "Problem melden", "Signaler un problème", "Informar de un problema", "Segnala un problema", "Reportar um problema", "Sorun bildir", "Nahlásit problém", "Пожаловаться"], "Reason": ["Причина", "Powód", "Grund", "Motif", "Motivo", "Motivo", "Motivo", "Neden", "Důvod", "Причина"], "Details": ["Деталі", "Szczegóły", "Details", "Détails", "Detalles", "Dettagli", "Detalhes", "Ayrıntılar", "Podrobnosti", "Подробности"], "Tell us what is wrong": ["Розкажіть, що не так", "Napisz, co jest nie tak", "Sag uns, was nicht stimmt", "Dites-nous ce qui ne va pas", "Cuéntanos qué pasa", "Dicci cosa non va", "Conte-nos o que há de errado", "Neyin yanlış olduğunu yazın", "Napište, co je špatně", "Расскажите, что не так"], "Send complaint": ["Надіслати скаргу", "Wyślij zgłoszenie", "Meldung senden", "Envoyer le signalement", "Enviar reclamación", "Invia segnalazione", "Enviar reclamação", "Şikayeti gönder", "Odeslat stížnost", "Отправить жалобу"], "Copy text": ["Копіювати текст", "Kopiuj tekst", "Text kopieren", "Copier le texte", "Copiar texto", "Copia testo", "Copiar texto", "Metni kopyala", "Kopírovat text", "Копировать текст"], "Open in Telegram": ["Відкрити в Telegram", "Otwórz w Telegramie", "In Telegram öffnen", "Ouvrir dans Telegram", "Abrir en Telegram", "Apri in Telegram", "Abrir no Telegram", "Telegram’da aç", "Otevřít v Telegramu", "Открыть в Telegram"], "Your cart is empty": ["Ваш кошик порожній", "Twój koszyk jest pusty", "Dein Warenkorb ist leer", "Votre panier est vide", "Tu carrito está vacío", "Il carrello è vuoto", "O seu carrinho está vazio", "Sepetiniz boş", "Váš košík je prázdný", "Ваша корзина пуста"], "Total": ["Разом", "Razem", "Gesamt", "Total", "Total", "Totale", "Total", "Toplam", "Celkem", "Итого"], "Checkout": ["Оформлення замовлення", "Zamówienie", "Zur Kasse", "Commande", "Finalizar compra", "Cassa", "Finalizar compra", "Ödeme", "Pokladna", "Оформление заказа"], "Create order": ["Створити замовлення", "Utwórz zamówienie", "Bestellung erstellen", "Créer la commande", "Crear pedido", "Crea ordine", "Criar pedido", "Sipariş oluştur", "Vytvořit objednávku", "Создать заказ"], "Scan to open the store": ["Скануйте, щоб відкрити магазин", "Zeskanuj, aby otworzyć sklep", "Scannen, um den Shop zu öffnen", "Scannez pour ouvrir la boutique", "Escanea para abrir la tienda", "Scansiona per aprire il negozio", "Digitalize para abrir a loja", "Mağazayı açmak için tarayın", "Naskenujte pro otevření obchodu", "Сканируйте, чтобы открыть магазин"], "Thanks for stopping by.": ["Дякуємо, що завітали.", "Dziękujemy za wizytę.", "Danke für deinen Besuch.", "Merci de votre visite.", "Gracias por tu visita.", "Grazie per la visita.", "Obrigado pela visita.", "Ziyaret ettiğiniz için teşekkürler.", "Děkujeme za návštěvu.", "Спасибо, что заглянули."], "Delivery": ["Доставка", "Dostawa", "Lieferung", "Livraison", "Envío", "Consegna", "Entrega", "Teslimat", "Doprava", "Доставка"], "How to order": ["Як замовити", "Jak zamówić", "So bestellst du", "Comment commander", "Cómo pedir", "Come ordinare", "Como encomendar", "Nasıl sipariş verilir", "Jak objednat", "Как заказать"], "Close": ["Закрити", "Zamknij", "Schließen", "Fermer", "Cerrar", "Chiudi", "Fechar", "Kapat", "Zavřít", "Закрыть"], "Contact": ["Контакти", "Kontakt", "Kontakt", "Contact", "Contacto", "Contatto", "Contacto", "İletişim", "Kontakt", "Контакты"], "Full name": ["Повне імʼя", "Imię i nazwisko", "Vollständiger Name", "Nom complet", "Nombre completo", "Nome completo", "Nome completo", "Ad soyad", "Celé jméno", "Полное имя"], "Phone": ["Телефон", "Telefon", "Telefon", "Téléphone", "Teléfono", "Telefono", "Telefone", "Telefon", "Telefon", "Телефон"], "Copied": ["Скопійовано", "Skopiowano", "Kopiert", "Copié", "Copiado", "Copiato", "Copiado", "Kopyalandı", "Zkopírováno", "Скопировано"], "Remove": ["Видалити", "Usuń", "Entfernen", "Retirer", "Quitar", "Rimuovi", "Remover", "Kaldır", "Odebrat", "Удалить"]};
+let lang = (() => {
+  try { const s = localStorage.getItem('apl'); if (s && LANGS.some(l => l[0] === s)) return s; } catch (e) {}
+  const n = String(navigator.language || 'en').slice(0, 2);
+  return LANGS.some(l => l[0] === n) ? n : 'en';
+})();
+const tr = s => {
+  if (typeof s !== 'string' || lang === 'en') return s;
+  if (s.startsWith('\u2691 ')) return '\u2691 ' + tr(s.slice(2));
+  let r = I18N[s], dot = '';
+  if (!r && s.endsWith('.')) { r = I18N[s.slice(0, -1)]; dot = '.'; }
+  if (!r) return s;
+  const x = r[LI[lang]];
+  return dot && !x.endsWith('.') ? x + dot : x;
+};
+function langSel() {
+  const s = h('select', { class: 'lang', 'aria-label': 'Language', onchange: e => { lang = e.target.value; try { localStorage.setItem('apl', lang); } catch (x) {} render(); } }, LANGS.map(l => h('option', { value: l[0], text: l[1] })));
+  s.value = lang;
+  return s;
+}
+
+function h(tag, attrs, ...kids) {
+  const n = document.createElement(tag);
+  if (attrs) for (const [k, v] of Object.entries(attrs)) {
+    if (v == null || v === false) continue;
+    if (k === 'class') n.className = v;
+    else if (k === 'text') n.textContent = tr(v);
+    else if (k === 'value') n.value = v;
+    else if (k === 'checked') n.checked = !!v;
+    else if (k === 'disabled') n.disabled = !!v;
+    else if (k.startsWith('on')) n.addEventListener(k.slice(2), v);
+    else n.setAttribute(k, v === true ? '' : (k === 'placeholder' || k === 'aria-label') ? tr(v) : v);
+  }
+  for (const c of kids.flat(Infinity)) {
+    if (c == null || c === false) continue;
+    n.append(c.nodeType ? c : document.createTextNode(String(c)));
+  }
+  return n;
+}
+const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+const clone = o => JSON.parse(JSON.stringify(o));
+const money = n => '₴' + new Intl.NumberFormat('en-US', { maximumFractionDigits: 2 }).format(Number(n) || 0);
+const uid = () => 'p' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+const mkStore = area => ({
+  get(k) { try { return window[area].getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { window[area].setItem(k, v); } catch (e) {} },
+  del(k) { try { window[area].removeItem(k); } catch (e) {} }
+});
+const local = mkStore('localStorage');
+const sess = mkStore('sessionStorage');
+const imgUrl = id => '/_blob/' + id;
+const IMG_ID = /^[0-9a-f]{32}$/;
+const TG = /^[A-Za-z0-9_]{4,32}$/;
+const IG = /^[A-Za-z0-9._]{1,30}$/;
+
+const SITE = 'https://AirPods_store.com';
+const QR_SVG = "\n<svg role=\"img\" version=\"1.1\" viewBox=\"0 0 25 25\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M0,0H1V1H0zM1,0H2V1H1zM2,0H3V1H2zM3,0H4V1H3zM4,0H5V1H4zM5,0H6V1H5zM6,0H7V1H6zM8,0H9V1H8zM9,0H10V1H9zM11,0H12V1H11zM12,0H13V1H12zM14,0H15V1H14zM16,0H17V1H16zM18,0H19V1H18zM19,0H20V1H19zM20,0H21V1H20zM21,0H22V1H21zM22,0H23V1H22zM23,0H24V1H23zM24,0H25V1H24zM0,1H1V2H0zM6,1H7V2H6zM8,1H9V2H8zM9,1H10V2H9zM10,1H11V2H10zM16,1H17V2H16zM18,1H19V2H18zM24,1H25V2H24zM0,2H1V3H0zM2,2H3V3H2zM3,2H4V3H3zM4,2H5V3H4zM6,2H7V3H6zM9,2H10V3H9zM10,2H11V3H10zM11,2H12V3H11zM13,2H14V3H13zM15,2H16V3H15zM16,2H17V3H16zM18,2H19V3H18zM20,2H21V3H20zM21,2H22V3H21zM22,2H23V3H22zM24,2H25V3H24zM0,3H1V4H0zM2,3H3V4H2zM3,3H4V4H3zM4,3H5V4H4zM6,3H7V4H6zM8,3H9V4H8zM10,3H11V4H10zM12,3H13V4H12zM13,3H14V4H13zM14,3H15V4H14zM15,3H16V4H15zM16,3H17V4H16zM18,3H19V4H18zM20,3H21V4H20zM21,3H22V4H21zM22,3H23V4H22zM24,3H25V4H24zM0,4H1V5H0zM2,4H3V5H2zM3,4H4V5H3zM4,4H5V5H4zM6,4H7V5H6zM11,4H12V5H11zM13,4H14V5H13zM14,4H15V5H14zM15,4H16V5H15zM16,4H17V5H16zM18,4H19V5H18zM20,4H21V5H20zM21,4H22V5H21zM22,4H23V5H22zM24,4H25V5H24zM0,5H1V6H0zM6,5H7V6H6zM9,5H10V6H9zM10,5H11V6H10zM11,5H12V6H11zM12,5H13V6H12zM14,5H15V6H14zM18,5H19V6H18zM24,5H25V6H24zM0,6H1V7H0zM1,6H2V7H1zM2,6H3V7H2zM3,6H4V7H3zM4,6H5V7H4zM5,6H6V7H5zM6,6H7V7H6zM8,6H9V7H8zM10,6H11V7H10zM12,6H13V7H12zM14,6H15V7H14zM16,6H17V7H16zM18,6H19V7H18zM19,6H20V7H19zM20,6H21V7H20zM21,6H22V7H21zM22,6H23V7H22zM23,6H24V7H23zM24,6H25V7H24zM8,7H9V8H8zM9,7H10V8H9zM12,7H13V8H12zM15,7H16V8H15zM16,7H17V8H16zM0,8H1V9H0zM2,8H3V9H2zM3,8H4V9H3zM5,8H6V9H5zM6,8H7V9H6zM7,8H8V9H7zM9,8H10V9H9zM10,8H11V9H10zM11,8H12V9H11zM14,8H15V9H14zM15,8H16V9H15zM18,8H19V9H18zM21,8H22V9H21zM23,8H24V9H23zM24,8H25V9H24zM3,9H4V10H3zM4,9H5V10H4zM5,9H6V10H5zM14,9H15V10H14zM15,9H16V10H15zM16,9H17V10H16zM19,9H20V10H19zM23,9H24V10H23zM2,10H3V11H2zM3,10H4V11H3zM4,10H5V11H4zM5,10H6V11H5zM6,10H7V11H6zM7,10H8V11H7zM8,10H9V11H8zM9,10H10V11H9zM10,10H11V11H10zM13,10H14V11H13zM14,10H15V11H14zM16,10H17V11H16zM17,10H18V11H17zM18,10H19V11H18zM19,10H20V11H19zM20,10H21V11H20zM0,11H1V12H0zM1,11H2V12H1zM3,11H4V12H3zM5,11H6V12H5zM9,11H10V12H9zM10,11H11V12H10zM11,11H12V12H11zM13,11H14V12H13zM15,11H16V12H15zM16,11H17V12H16zM17,11H18V12H17zM19,11H20V12H19zM21,11H22V12H21zM22,11H23V12H22zM1,12H2V13H1zM6,12H7V13H6zM7,12H8V13H7zM9,12H10V13H9zM12,12H13V13H12zM13,12H14V13H13zM14,12H15V13H14zM15,12H16V13H15zM16,12H17V13H16zM17,12H18V13H17zM18,12H19V13H18zM22,12H23V13H22zM23,12H24V13H23zM24,12H25V13H24zM2,13H3V14H2zM3,13H4V14H3zM4,13H5V14H4zM5,13H6V14H5zM8,13H9V14H8zM11,13H12V14H11zM12,13H13V14H12zM14,13H15V14H14zM15,13H16V14H15zM16,13H17V14H16zM18,13H19V14H18zM19,13H20V14H19zM20,13H21V14H20zM24,13H25V14H24zM1,14H2V15H1zM2,14H3V15H2zM4,14H5V15H4zM6,14H7V15H6zM8,14H9V15H8zM9,14H10V15H9zM11,14H12V15H11zM13,14H14V15H13zM14,14H15V15H14zM16,14H17V15H16zM20,14H21V15H20zM22,14H23V15H22zM23,14H24V15H23zM0,15H1V16H0zM2,15H3V16H2zM4,15H5V16H4zM5,15H6V16H5zM8,15H9V16H8zM11,15H12V16H11zM14,15H15V16H14zM15,15H16V16H15zM16,15H17V16H16zM19,15H20V16H19zM20,15H21V16H20zM24,15H25V16H24zM3,16H4V17H3zM4,16H5V17H4zM5,16H6V17H5zM6,16H7V17H6zM7,16H8V17H7zM8,16H9V17H8zM10,16H11V17H10zM13,16H14V17H13zM14,16H15V17H14zM16,16H17V17H16zM17,16H18V17H17zM18,16H19V17H18zM19,16H20V17H19zM20,16H21V17H20zM21,16H22V17H21zM22,16H23V17H22zM23,16H24V17H23zM24,16H25V17H24zM8,17H9V18H8zM9,17H10V18H9zM10,17H11V18H10zM16,17H17V18H16zM20,17H21V18H20zM22,17H23V18H22zM24,17H25V18H24zM0,18H1V19H0zM1,18H2V19H1zM2,18H3V19H2zM3,18H4V19H3zM4,18H5V19H4zM5,18H6V19H5zM6,18H7V19H6zM8,18H9V19H8zM9,18H10V19H9zM13,18H14V19H13zM14,18H15V19H14zM16,18H17V19H16zM18,18H19V19H18zM20,18H21V19H20zM22,18H23V19H22zM23,18H24V19H23zM24,18H25V19H24zM0,19H1V20H0zM6,19H7V20H6zM8,19H9V20H8zM9,19H10V20H9zM10,19H11V20H10zM11,19H12V20H11zM12,19H13V20H12zM14,19H15V20H14zM15,19H16V20H15zM16,19H17V20H16zM20,19H21V20H20zM0,20H1V21H0zM2,20H3V21H2zM3,20H4V21H3zM4,20H5V21H4zM6,20H7V21H6zM9,20H10V21H9zM11,20H12V21H11zM14,20H15V21H14zM16,20H17V21H16zM17,20H18V21H17zM18,20H19V21H18zM19,20H20V21H19zM20,20H21V21H20zM21,20H22V21H21zM24,20H25V21H24zM0,21H1V22H0zM2,21H3V22H2zM3,21H4V22H3zM4,21H5V22H4zM6,21H7V22H6zM8,21H9V22H8zM9,21H10V22H9zM11,21H12V22H11zM16,21H17V22H16zM17,21H18V22H17zM18,21H19V22H18zM20,21H21V22H20zM21,21H22V22H21zM22,21H23V22H22zM23,21H24V22H23zM24,21H25V22H24zM0,22H1V23H0zM2,22H3V23H2zM3,22H4V23H3zM4,22H5V23H4zM6,22H7V23H6zM8,22H9V23H8zM9,22H10V23H9zM11,22H12V23H11zM12,22H13V23H12zM13,22H14V23H13zM14,22H15V23H14zM15,22H16V23H15zM16,22H17V23H16zM20,22H21V23H20zM22,22H23V23H22zM23,22H24V23H23zM0,23H1V24H0zM6,23H7V24H6zM9,23H10V24H9zM11,23H12V24H11zM12,23H13V24H12zM13,23H14V24H13zM14,23H15V24H14zM20,23H21V24H20zM22,23H23V24H22zM0,24H1V25H0zM1,24H2V25H1zM2,24H3V25H2zM3,24H4V25H3zM4,24H5V25H4zM5,24H6V25H5zM6,24H7V25H6zM8,24H9V25H8zM9,24H10V25H9zM11,24H12V25H11zM12,24H13V25H12zM13,24H14V25H13zM14,24H15V25H14zM18,24H19V25H18zM19,24H20V25H19zM20,24H21V25H20zM21,24H22V25H21zM22,24H23V25H22zM23,24H24V25H23zM24,24H25V25H24z\" id=\"qr-path\" fill=\"#000000\" fill-opacity=\"1\" fill-rule=\"nonzero\" stroke=\"none\"/></svg>";
+const reduced = () => window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* ---------- data ---------- */
+const CARRIERS = [
+  { id: 'np', name: 'Nova Poshta', types: [['branch', 'Branch'], ['locker', 'Parcel locker'], ['courier', 'Courier to your address']] },
+  { id: 'up', name: 'Ukrposhta', types: [['branch', 'Post office'], ['courier', 'To your address']] },
+  { id: 'meest', name: 'Meest', types: [['branch', 'Branch'], ['courier', 'To your address']] },
+  { id: 'justin', name: 'Justin', types: [['branch', 'Branch']] },
+  { id: 'pickup', name: 'Pickup', types: [] }
+];
+
+function defaults() {
+  const tariff = on => ({ enabled: on, mode: 'tariff', fee: 0, note: '' });
+  return {
+    v: 1,
+    shop: {
+      name: 'AirPods_store',
+      tagline: 'A small shop for AirPods and accessories. Pick your items, send payment to our card, and we ship your parcel with the postal service that suits you best.',
+      about: '', telegram: '', telegram2: '', telegram3: '', phone: '', instagram: ''
+    },
+    pay: { card: '', holder: '', bank: '', jar: '', note: '' },
+    ship: { np: tariff(true), up: tariff(true), meest: tariff(false), justin: tariff(false), pickup: { enabled: false, mode: 'free', fee: 0, note: '' } },
+    products: [
+      { id: 'ex1', name: 'Silicone case', price: 380, desc: 'Sample product. The owner replaces it with a real one in the management panel.', imgs: [], inStock: true, example: true },
+      { id: 'ex2', name: 'Charging cable', price: 290, desc: 'Sample product. Name, price and photos can be edited or removed.', imgs: [], inStock: true, example: true },
+      { id: 'ex3', name: 'Spare ear tips', price: 220, desc: 'Sample product. The “Example” label disappears once the owner edits the card.', imgs: [], inStock: false, example: true }
+    ]
+  };
+}
+
+const stockOf = p => (p.stock === undefined || p.stock === null || p.stock === '') ? (p.inStock === false ? 0 : 1) : Math.max(0, Math.floor(Number(p.stock)) || 0);
+
+function normalize(s) {
+  const d = defaults();
+  s = s && typeof s === 'object' ? s : {};
+  const o = {
+    v: 1,
+    shop: Object.assign({}, d.shop, s.shop),
+    pay: Object.assign({}, d.pay, s.pay),
+    ship: {},
+    products: Array.isArray(s.products) ? s.products : d.products
+  };
+  for (const c of CARRIERS) o.ship[c.id] = Object.assign({}, d.ship[c.id], s.ship && s.ship[c.id]);
+  o.products = o.products.filter(p => p && p.id).map(p => ({
+    id: String(p.id),
+    name: String(p.name || ''),
+    price: Number(p.price) || 0,
+    desc: String(p.desc || ''),
+    imgs: (Array.isArray(p.imgs) ? p.imgs : []).filter(i => IMG_ID.test(i)),
+    stock: stockOf(p),
+    inStock: stockOf(p) > 0,
+    example: !!p.example
+  }));
+  return o;
+}
+
+let state;
+try { state = normalize(JSON.parse(q('#state').textContent)); } catch (e) { state = normalize({}); }
+
+/* ---------- cart ---------- */
+let cart = [];
+try { cart = JSON.parse(local.get('lavka-cart') || '[]'); } catch (e) { cart = []; }
+cart = (Array.isArray(cart) ? cart : []).filter(c => c && state.products.some(p => p.id === c.id) && c.qty > 0);
+const saveCart = () => { local.set('lavka-cart', JSON.stringify(cart)); updateBadge(); };
+const cartLines = () => cart.map(c => ({ p: state.products.find(x => x.id === c.id), qty: c.qty })).filter(l => l.p && l.p.inStock).map(l => ({ p: l.p, qty: Math.min(l.qty, l.p.stock) }));
+const subtotal = () => cartLines().reduce((a, l) => a + l.p.price * l.qty, 0);
+const cartCount = () => cartLines().reduce((a, l) => a + l.qty, 0);
+function updateBadge() {
+  const n = cartCount();
+  document.querySelectorAll('[data-count]').forEach(e => {
+    e.textContent = String(n);
+    if (n) e.removeAttribute('data-zero'); else e.setAttribute('data-zero', '');
+  });
+}
+function addToCart(id, n) {
+  const it = cart.find(c => c.id === id);
+  if (it) it.qty = Math.min(99, it.qty + n); else cart.push({ id, qty: n });
+  saveCart();
+}
+
+/* ---------- toast + layers ---------- */
+let toastTimer;
+function toast(m) {
+  m = tr(m);
+  const t = q('#toast');
+  t.textContent = m; t.hidden = false;
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => { t.hidden = true; }, 3400);
+}
+const stack = [];
+function openLayer(content, opts) {
+  opts = opts || {};
+  const rec = { opener: document.activeElement, onClose: opts.onClose };
+  rec.scrim = h('div', { class: 'scrim', onclick: () => closeLayer(rec) });
+  rec.wrap = h('div', { class: 'layer ' + (opts.cls || ''), role: 'dialog', 'aria-modal': 'true', 'aria-label': opts.label || '' }, content);
+  q('#layer').append(rec.scrim, rec.wrap);
+  stack.push(rec);
+  document.body.classList.add('lock');
+  const f = rec.wrap.querySelector('[data-autofocus]') || rec.wrap.querySelector('button,input,select,textarea');
+  if (f) f.focus({ preventScroll: true });
+  return rec;
+}
+function closeLayer(rec) {
+  rec = rec || stack[stack.length - 1];
+  if (!rec || stack.indexOf(rec) < 0) return;
+  if (rec.onClose && rec.onClose() === false) return;
+  rec.scrim.classList.add('leaving'); rec.wrap.classList.add('leaving');
+  setTimeout(() => { rec.scrim.remove(); rec.wrap.remove(); }, 260);
+  stack.splice(stack.indexOf(rec), 1);
+  if (!stack.length) document.body.classList.remove('lock');
+  if (rec.opener && rec.opener.isConnected && rec.opener.focus) rec.opener.focus({ preventScroll: true });
+}
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLayer(); });
+
+function sheetHead(title, onClose) {
+  return h('div', { class: 'lh' },
+    h('div', null, h('h2', { text: title })),
+    h('button', { class: 'xbtn', type: 'button', 'aria-label': 'Close', onclick: onClose, text: '×' }));
+}
+function fld(label, input, hint) {
+  return h('div', { class: 'fld' }, h('label', { for: input.id, text: label }), input, hint && h('small', { text: hint }));
+}
+function blkHead(title) {
+  return h('div', { class: 'blk-head' }, h('h3', { text: title }));
+}
+async function copyText(text, node) {
+  try { await navigator.clipboard.writeText(text); toast('Copied'); }
+  catch (e) {
+    if (node) {
+      const r = document.createRange(); r.selectNodeContents(node);
+      const s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+    }
+    toast('Text selected. Copy it manually (Ctrl+C).');
+  }
+}
+const fmtCard = s => {
+  const d = String(s).replace(/\D/g, '');
+  return d.length >= 13 ? d.replace(/(.{4})/g, '$1 ').trim() : String(s);
+};
+const paras = t => String(t).split(/\n{2,}/).map(x => x.trim()).filter(Boolean);
+
+/* ---------- storefront ---------- */
+let canEdit = false;
+
+function photo(p, i) {
+  const id = p.imgs[i || 0];
+  return id ? h('img', { src: imgUrl(id), alt: p.name, loading: 'lazy', decoding: 'async' })
+            : h('span', { class: 'ph-mark', 'aria-hidden': 'true', text: [...p.name][0] || 'A' });
+}
+
+function shipNote(id) {
+  const c = state.ship[id];
+  let t = '';
+  if (c.mode === 'fixed' && c.fee > 0) t = 'Delivery ' + money(c.fee);
+  else if (c.mode === 'free') t = 'Free delivery';
+  else t = 'Delivery at the carrier’s rates, paid on receipt';
+  if (id === 'pickup') t = c.mode === 'free' ? 'Free' : t;
+  return c.note ? t + '. ' + c.note : t;
+}
+const enabledCarriers = () => CARRIERS.filter(c => state.ship[c.id].enabled);
+
+function header() {
+  return h('header', { class: 'top' }, h('div', { class: 'wrap' },
+    h('div', { class: 'brand' }, h('span', { text: state.shop.name })),
+    h('div', { class: 'tools' }, langSel(),
+      h('button', { class: 'cartbtn', type: 'button', onclick: openCart, 'aria-label': 'Open cart' },
+        h('span', { text: 'Cart' }), h('span', { class: 'count', 'data-count': '', text: '0' })))));
+}
+
+function ownerBar() {
+  const todo = [];
+  if (state.products.some(p => p.example)) todo.push('замініть приклади власними товарами');
+  if (String(state.pay.card).replace(/\D/g, '').length < 13) todo.push('вкажіть картку для оплати');
+  if (!TG.test(state.shop.telegram)) todo.push('додайте Telegram для замовлень');
+  if (!todo.length) return null;
+  return h('div', { class: 'ownerbar' }, h('div', { class: 'wrap' },
+    h('span', { text: 'Ви бачите сторінку як власник. Що лишилось: ' + todo.join(', ') + '.' }),
+    h('button', { class: 'btn sm', type: 'button', onclick: () => openAdmin(), text: 'Відкрити керування' })));
+}
+
+function hero() {
+  return h('section', { class: 'hero' }, h('div', { class: 'wrap' },
+    h('div', { class: 'hero-box' },
+      h('h1', { text: state.shop.name }),
+      h('p', { text: state.shop.tagline }),
+      h('p', null, h('button', { class: 'btn', type: 'button', onclick: () => { const g = q('#goods'); if (g) g.scrollIntoView({ behavior: reduced() ? 'auto' : 'smooth', block: 'start' }); }, text: 'Shop now' })))));
+}
+
+function secHead(title) {
+  return h('div', { class: 'sec-head' }, h('h2', { text: title }));
+}
+
+function card(p) {
+  return h('button', { class: 'card' + (p.inStock ? '' : ' out'), type: 'button', onclick: () => openProduct(p.id) },
+    h('span', { class: 'ph' }, photo(p, 0),
+      p.example && h('span', { class: 'tag ex', text: 'Example' }),
+      canEdit ? h('span', { class: 'tag stock ' + (p.inStock ? 'ex' : 'out'), text: 'Left: ' + p.stock }) : (!p.inStock && h('span', { class: 'tag out', text: 'Out of stock' }))),
+    h('span', { class: 'cap' }, h('span', { class: 'nm', text: p.name }), h('span', { class: 'pr', text: money(p.price) })));
+}
+
+function goodsSection() {
+  const wrap = h('div', { class: 'wrap' }, secHead('Products'));
+  if (!state.products.length) wrap.append(h('p', { class: 'empty', text: 'Products will appear here soon.' }));
+  else wrap.append(h('div', { class: 'goods' }, state.products.map(card)));
+  return h('section', { class: 'sec', id: 'goods' }, wrap);
+}
+
+function howSection() {
+  const hasTg = TG.test(state.shop.telegram);
+  const step = (n, t) => h('li', null, h('b', { text: String(n) }), h('span', { text: t }));
+  return h('section', { class: 'sec' }, h('div', { class: 'wrap' },
+    secHead('How to order'),
+    h('ol', { class: 'steps' },
+      step(1, 'Add items to your cart and choose a delivery service: Nova Poshta, Ukrposhta or another available option.'),
+      step(2, 'Transfer the total to the seller’s card. The payment details appear at the end of checkout.'),
+      step(3, hasTg ? 'Send the generated order to the seller on Telegram. After that we ship your parcel.' : 'Send the generated order to the seller. After that we ship your parcel.'))));
+}
+
+function deliverySection() {
+  const list = enabledCarriers();
+  if (!list.length) return null;
+  return h('section', { class: 'sec' }, h('div', { class: 'wrap' },
+    secHead('Delivery'),
+    h('div', { class: 'ships' }, list.map(c => h('div', null,
+      h('b', { text: c.name }),
+      c.types.length && h('small', { text: c.types.map(t => t[1]).join(' · ') }),
+      h('small', { text: shipNote(c.id) }))))));
+}
+
+function footer() {
+  const s = state.shop;
+  const tgs = [s.telegram, s.telegram2, s.telegram3].filter(u => TG.test(u));
+  const links = [
+    ...tgs.map(u => h('a', { class: 'btn', href: 'https://t.me/' + u, target: '_blank', rel: 'noopener', text: 'Telegram' + (tgs.length > 1 ? ' @' + u : '') })),
+    canEdit && tgs.length < 3 && h('button', { class: 'btn ghost', type: 'button', text: 'Додати Telegram', onclick: () => { openAdmin(); setTimeout(() => { const f = ['#sp-tg', '#sp-tg2', '#sp-tg3'].map(x => q(x)).find(x => x && !x.value) || q('#sp-tg'); if (f) f.focus(); }, 150); } })
+  ].filter(Boolean);
+  if (IG.test(s.instagram)) links.push(h('a', { class: 'btn ghost', href: 'https://instagram.com/' + s.instagram, target: '_blank', rel: 'noopener', text: 'Instagram' }));
+  if (s.phone) links.push(h('span', { text: 'Phone: ' + s.phone }));
+  const qr = h('div', { class: 'qrbox', role: 'img', 'aria-label': 'QR code for AirPods_store.com' });
+  qr.innerHTML = QR_SVG;
+  return h('footer', { class: 'foot' },
+    h('div', { class: 'wrap' },
+      h('div', { class: 'fabout' }, h('h3', { text: s.name }), paras(s.about).map(t => h('p', { text: t })), !s.about && h('p', { text: 'Thanks for stopping by.' })),
+      h('div', { class: 'contacts' }, links),
+      h('div', { class: 'qrcol' }, qr, h('small', { text: 'Scan to open the store' }))));
+}
+
+function render() {
+  document.documentElement.lang = lang;
+  document.title = state.shop.name;
+  document.documentElement.lang = 'en';
+  q('#root').replaceChildren(...[header(), canEdit ? ownerBar() : null, hero(), goodsSection(), howSection(), deliverySection(), footer()].filter(Boolean));
+  [...q('#root').children].forEach((n, i) => n.style.setProperty('--n', i));
+  updateBadge();
+}
+
+/* ---------- product ---------- */
+function openProduct(id) {
+  const p = state.products.find(x => x.id === id);
+  if (!p) return;
+  let qty = 1;
+  const main = h('div', { class: 'pmain' }, photo(p, 0));
+  const thumbs = h('div', { class: 'pthumbs' });
+  const setImg = i => {
+    main.replaceChildren(photo(p, i));
+    thumbs.querySelectorAll('button').forEach((b, j) => b.setAttribute('aria-current', j === i ? 'true' : 'false'));
+  };
+  if (p.imgs.length > 1) p.imgs.forEach((im, i) => thumbs.append(h('button', { type: 'button', class: 'tb', 'aria-label': 'Photo ' + (i + 1), 'aria-current': i === 0 ? 'true' : 'false', onclick: () => setImg(i) }, h('img', { src: imgUrl(im), alt: '' }))));
+  const qv = h('span', { class: 'qv', 'aria-live': 'polite', text: '1' });
+  const step = d => { qty = Math.min(99, Math.max(1, qty + d)); qv.textContent = String(qty); };
+  const rec = openLayer(h('div', { class: 'pm' },
+    h('div', { class: 'pleft' }, main, thumbs),
+    h('div', { class: 'pinfo' },
+      h('div', { class: 'top-row' }, h('h2', { text: p.name }),
+        h('button', { class: 'xbtn', type: 'button', 'aria-label': 'Close', onclick: () => closeLayer(rec), text: '×' })),
+      h('div', { class: 'price', text: money(p.price) }),
+      p.desc && h('div', { class: 'desc', text: p.desc }),
+      canEdit && h('p', { class: 'note', text: 'На складі: ' + p.stock + ' (бачите тільки ви)' }),
+      p.inStock
+        ? h('div', { class: 'row' },
+            h('div', { class: 'qty' }, h('button', { type: 'button', 'aria-label': 'Less', onclick: () => step(-1), text: '−' }), qv, h('button', { type: 'button', 'aria-label': 'More', onclick: () => step(1), text: '+' })),
+            h('button', { class: 'btn', type: 'button', 'data-autofocus': '', onclick: () => { addToCart(p.id, qty); closeLayer(rec); toast('Added to cart'); }, text: 'Add to cart' }))
+        : h('p', { class: 'note', text: 'This item is currently out of stock.' }),
+      h('button', { class: 'report', type: 'button', onclick: () => openReport(p), text: '⚑ Report a problem' }))
+  ), { cls: 'modal', label: p.name });
+}
+
+/* ---------- report a problem ---------- */
+let lastReport = 0;
+function openReport(p) {
+  const reason = h('select', { id: 'rp-reason' }, ['Wrong description', 'Poor quality or damaged', 'Wrong price', 'Suspicious or fake item', 'Other'].map(x => h('option', { value: x, text: x })));
+  const msg = h('textarea', { id: 'rp-msg', rows: '4', maxlength: '500', placeholder: 'Tell us what is wrong' });
+  const contact = h('input', { id: 'rp-contact', type: 'text', maxlength: '80', placeholder: 'Your contact (optional)' });
+  const out = h('div', { class: 'rp-out' });
+  const build = () => ['Complaint about: ' + p.name + ' (' + money(p.price) + ')', 'Reason: ' + reason.value,
+    msg.value.trim() && 'Details: ' + msg.value.trim(), contact.value.trim() && 'Contact: ' + contact.value.trim()].filter(Boolean).join('\n');
+  const send = h('button', { class: 'btn', type: 'button', text: 'Send complaint', onclick: () => {
+    if (Date.now() - lastReport < 30000) { toast('Please wait a moment'); return; }
+    lastReport = Date.now();
+    const text = build();
+    const box = h('textarea', { rows: '5', readonly: '', 'aria-label': 'Complaint text' });
+    box.value = text;
+    out.replaceChildren(
+      TG.test(state.shop.telegram)
+        ? h('a', { class: 'btn', href: 'https://t.me/' + state.shop.telegram + '?text=' + encodeURIComponent(text), target: '_blank', rel: 'noopener', text: 'Open in Telegram' })
+        : h('p', { class: 'note', text: 'The shop has not connected Telegram yet. Copy the text and send it to the seller.' }),
+      box,
+      h('button', { class: 'btn ghost', type: 'button', text: 'Copy text', onclick: async () => {
+        try { await navigator.clipboard.writeText(text); toast('Copied'); } catch (e) { box.select(); toast('Select and copy the text'); }
+      } }));
+  } });
+  const rec = openLayer([sheetHead('Report a problem', () => closeLayer(rec)),
+    h('div', { class: 'rp' }, h('p', { class: 'note', text: p.name }),
+      fld('Reason', reason), fld('Details', msg), fld('Contact', contact), send, out)], { cls: 'side', label: 'Report a problem' });
+}
+
+/* ---------- cart sheet ---------- */
+function openCart() {
+  const body = h('div', { class: 'lb' });
+  const rec = openLayer([sheetHead('Cart', () => closeLayer(rec)), body], { cls: 'side', label: 'Cart' });
+  const draw = () => {
+    const lines = cartLines();
+    if (!lines.length) {
+      body.replaceChildren(h('p', { class: 'empty', text: 'Your cart is empty.' }),
+        h('p', null, h('button', { class: 'btn ghost', type: 'button', onclick: () => closeLayer(rec), text: 'Browse products' })));
+      return;
+    }
+    const rows = lines.map(l => {
+      const set = n => {
+        const it = cart.find(c => c.id === l.p.id);
+        if (!it) return;
+        it.qty = n;
+        if (n <= 0) cart.splice(cart.indexOf(it), 1);
+        saveCart(); draw();
+      };
+      return h('div', { class: 'line' },
+        h('div', { class: 'th' }, photo(l.p, 0)),
+        h('div', null, h('div', { class: 'nm', text: l.p.name }), h('div', { class: 'note', text: money(l.p.price) }),
+          h('div', { class: 'row', style: 'margin-top:.4rem' },
+            h('div', { class: 'qty' }, h('button', { type: 'button', 'aria-label': 'Less', onclick: () => set(l.qty - 1), text: '−' }), h('span', { class: 'qv', text: String(l.qty) }), h('button', { type: 'button', 'aria-label': 'More', onclick: () => set(Math.min(99, l.qty + 1)), text: '+' })),
+            h('button', { class: 'lnk', type: 'button', onclick: () => set(0), text: 'Remove' }))),
+        h('div', { class: 'sum', text: money(l.p.price * l.qty) }));
+    });
+    body.replaceChildren(...rows,
+      h('div', { class: 'totals' },
+        h('div', { class: 'grand' }, h('span', { text: 'Items' }), h('span', { text: money(subtotal()) })),
+        h('div', { class: 'note', text: 'Delivery cost depends on the service you choose. You will see it at the next step.' })),
+      h('button', { class: 'btn', type: 'button', style: 'width:100%', 'data-autofocus': '', onclick: () => { closeLayer(rec); openCheckout(); }, text: 'Checkout' }));
+  };
+  draw();
+}
+
+/* ---------- checkout ---------- */
+const CO_KEY = 'lavka-co';
+const co = { name: '', phone: '', carrier: '', type: '', city: '', branch: '', street: '', comment: '' };
+try { Object.assign(co, JSON.parse(local.get(CO_KEY) || '{}')); } catch (e) {}
+const saveCo = () => local.set(CO_KEY, JSON.stringify(co));
+const bind = key => e => { co[key] = e.target.value; saveCo(); };
+
+function shipCost() {
+  const c = co.carrier && state.ship[co.carrier];
+  return c && c.mode === 'fixed' ? Number(c.fee) || 0 : 0;
+}
+function shipLabel() {
+  const c = co.carrier && state.ship[co.carrier];
+  if (!c) return '';
+  if (c.mode === 'fixed' && c.fee > 0) return money(c.fee);
+  if (c.mode === 'free') return 'free';
+  return 'at carrier rates';
+}
+
+function openCheckout() {
+  if (!cartLines().length) { toast('Your cart is empty'); return; }
+  const carriers = enabledCarriers();
+  if (!carriers.some(c => c.id === co.carrier)) { co.carrier = carriers[0] ? carriers[0].id : ''; co.type = ''; }
+  const body = h('div', { class: 'lb' });
+  const rec = openLayer([sheetHead('Checkout', () => closeLayer(rec)), body], { cls: 'side wide', label: 'Checkout' });
+  const err = h('p', { class: 'err', role: 'alert', hidden: true });
+  const dv = h('div');
+  const pay = h('div');
+
+  const drawDelivery = () => {
+    const c = CARRIERS.find(x => x.id === co.carrier);
+    if (c && c.types.length && !c.types.some(t => t[0] === co.type)) co.type = c.types[0][0];
+    const kids = [];
+    if (!carriers.length) {
+      kids.push(h('p', { class: 'note', text: 'The seller has not added delivery options yet. Please contact the seller.' }));
+    } else {
+      kids.push(h('div', { class: 'opts', role: 'radiogroup', 'aria-label': 'Delivery service' }, carriers.map(x =>
+        h('label', { class: 'opt' },
+          h('input', { type: 'radio', name: 'carrier', value: x.id, checked: co.carrier === x.id, onchange: () => { co.carrier = x.id; co.type = x.types[0] ? x.types[0][0] : ''; saveCo(); drawDelivery(); drawPay(); } }),
+          h('span', null, h('b', { text: x.name }), h('small', { text: shipNote(x.id) }))))));
+    }
+    if (c && c.types.length > 1) {
+      kids.push(h('div', { class: 'seg', role: 'radiogroup', 'aria-label': 'Pickup method' }, c.types.map(t =>
+        h('label', { class: 'opt' },
+          h('input', { type: 'radio', name: 'dtype', value: t[0], checked: co.type === t[0], onchange: () => { co.type = t[0]; saveCo(); drawDelivery(); } }),
+          h('span', { text: t[1] })))));
+    }
+    if (c && c.id === 'pickup') {
+      kids.push(h('p', { class: 'note', text: state.ship.pickup.note || 'Ask the seller for the pickup address.' }));
+    } else if (c) {
+      kids.push(fld('City or town', h('input', { type: 'text', id: 'co-city', autocomplete: 'address-level2', value: co.city, oninput: bind('city') })));
+      if (co.type === 'courier') {
+        kids.push(fld('Street, building, apartment', h('input', { type: 'text', id: 'co-street', autocomplete: 'street-address', value: co.street, oninput: bind('street') })));
+      } else {
+        const what = co.type === 'locker' ? 'parcel locker' : 'branch';
+        kids.push(fld('Number of the ' + what, h('input', { type: 'text', id: 'co-branch', value: co.branch, oninput: bind('branch') }), 'For example: 12, or the address if there is no number'));
+      }
+    }
+    kids.push(fld('Order comment (optional)', h('textarea', { id: 'co-comment', value: co.comment, oninput: bind('comment') })));
+    dv.replaceChildren(...kids);
+  };
+
+  const drawPay = () => {
+    const p = state.pay;
+    const total = subtotal() + shipCost();
+    const hasCard = String(p.card).replace(/\D/g, '').length >= 13;
+    const box = h('div', { class: 'paybox' },
+      h('div', { class: 'note', text: 'Amount to transfer' }),
+      h('div', { class: 'cardnum', text: money(total) }));
+    if (hasCard) {
+      const num = h('div', { class: 'cardnum', id: 'cardnum', text: fmtCard(p.card) });
+      box.append(h('div', { class: 'note', text: 'Card number' }), num,
+        h('div', { class: 'row' }, h('button', { class: 'btn sm', type: 'button', onclick: () => copyText(String(p.card).replace(/\D/g, ''), num), text: 'Copy number' }),
+          p.jar && /^https:\/\//.test(p.jar) && h('a', { class: 'btn sm ghost', href: p.jar, target: '_blank', rel: 'noopener', text: 'Open payment jar' })),
+        (p.holder || p.bank) && h('div', { class: 'note', text: [p.holder, p.bank].filter(Boolean).join(' · ') }));
+    } else {
+      box.append(h('p', { class: 'note', text: 'The seller will send payment details in reply to your order.' }));
+    }
+    if (p.note) box.append(h('p', { class: 'note', text: p.note }));
+    pay.replaceChildren(
+      h('div', { class: 'totals' },
+        h('div', null, h('span', { text: 'Items' }), h('span', { text: money(subtotal()) })),
+        h('div', null, h('span', { text: 'Delivery' }), h('span', { text: shipLabel() || '—' })),
+        shipCost() > 0 && h('div', { class: 'grand' }, h('span', { text: 'Total' }), h('span', { text: money(total) }))),
+      box);
+  };
+
+  const buildText = num => {
+    const c = CARRIERS.find(x => x.id === co.carrier);
+    const t = c && c.types.find(x => x[0] === co.type);
+    let where = c ? c.name + (t ? ', ' + t[1] : '') : '—';
+    if (c && c.id !== 'pickup') where += ', ' + co.city + (co.type === 'courier' ? ', ' + co.street : ', #' + co.branch);
+    const total = subtotal() + shipCost();
+    return [
+      'Order #' + num,
+      'Name: ' + co.name.trim(),
+      'Phone: ' + co.phone.trim(),
+      '',
+      'Items:',
+      ...cartLines().map(l => '— ' + l.p.name + ' × ' + l.qty + ' = ' + money(l.p.price * l.qty)),
+      'Items subtotal: ' + money(subtotal()),
+      'Delivery: ' + where + ' (' + shipLabel() + ')',
+      'Amount to transfer to card: ' + money(total),
+      co.comment.trim() ? 'Comment: ' + co.comment.trim() : null,
+      '',
+      'I will pay by card transfer and send the confirmation.'
+    ].filter(x => x !== null).join('\n');
+  };
+
+  const validate = () => {
+    const c = CARRIERS.find(x => x.id === co.carrier);
+    const checks = [
+      [co.name.trim().length >= 2, 'co-name', 'Enter your full name.'],
+      [co.phone.replace(/\D/g, '').length >= 9, 'co-phone', 'Enter your phone number.'],
+      [!!c, null, 'Choose a delivery service.']
+    ];
+    if (c && c.id !== 'pickup') {
+      checks.push([co.city.trim().length >= 2, 'co-city', 'Enter your city.']);
+      if (co.type === 'courier') checks.push([co.street.trim().length >= 3, 'co-street', 'Enter the delivery address.']);
+      else checks.push([co.branch.trim().length >= 1, 'co-branch', 'Enter the branch or locker number.']);
+    }
+    const bad = checks.find(x => !x[0]);
+    if (bad) {
+      err.textContent = bad[2]; err.hidden = false;
+      const f = bad[1] && q('#' + bad[1], rec.wrap);
+      if (f) f.focus();
+      return false;
+    }
+    err.hidden = true;
+    return true;
+  };
+
+  const finish = () => {
+    if (!validate()) return;
+    const d = new Date();
+    const num = String(d.getMonth() + 1).padStart(2, '0') + String(d.getDate()).padStart(2, '0') + '-' + String(Math.floor(100 + Math.random() * 900));
+    const text = buildText(num);
+    const pre = h('div', { class: 'order', id: 'order-text', text });
+    const tg = TG.test(state.shop.telegram);
+    const stamp = h('span', { class: 'hanko big stamp', 'aria-hidden': 'true', text: '✓' });
+    body.replaceChildren(h('div', { class: 'done' },
+      stamp,
+      h('h3', { style: 'font:700 1.4rem/1.3 var(--serif)', text: 'Order request created' }),
+      h('p', { text: 'Send this message to the seller' + (tg ? ' on Telegram' : '') + '. The order is confirmed only after the seller replies to you.' }),
+      pre,
+      h('div', { class: 'row' },
+        tg && h('a', { class: 'btn', href: 'https://t.me/' + state.shop.telegram + '?text=' + encodeURIComponent(text), target: '_blank', rel: 'noopener', text: 'Send on Telegram' }),
+        h('button', { class: 'btn' + (tg ? ' ghost' : ''), type: 'button', onclick: () => copyText(text, pre), text: 'Copy order' })),
+      !tg && state.shop.phone && h('p', { class: 'note', text: 'Seller’s phone: ' + state.shop.phone }),
+      h('p', { class: 'note', text: 'If the Telegram button did not open the chat, copy the text and send it manually.' }),
+      h('button', { class: 'lnk', type: 'button', onclick: () => { cart = []; saveCart(); closeLayer(rec); toast('Thank you! Your cart is cleared.'); }, text: 'I have sent it, clear my cart' })));
+    rec.wrap.scrollTo({ top: 0 });
+  };
+
+  body.append(
+    h('section', { class: 'blk' }, blkHead('Contact'),
+      fld('Full name', h('input', { type: 'text', id: 'co-name', autocomplete: 'name', value: co.name, oninput: bind('name') })),
+      fld('Phone', h('input', { type: 'tel', id: 'co-phone', autocomplete: 'tel', inputmode: 'tel', value: co.phone, oninput: bind('phone') }))),
+    h('section', { class: 'blk' }, blkHead('Delivery'), dv),
+    h('section', { class: 'blk' }, blkHead('Payment by card transfer'), pay),
+    h('section', { class: 'blk' }, err,
+      h('button', { class: 'btn', type: 'button', style: 'width:100%', onclick: finish, text: 'Create order' })));
+  drawDelivery(); drawPay();
+}
+
+/* ---------- owner panel ---------- */
+let artifactNS = null, assetsNS = null;
+let draft = null, dirty = false, tab = 'goods', editing = null, adminRec = null, closeArmed = false, statusEl = null;
+
+function markDirty() { dirty = true; closeArmed = false; setStatus('Є неопубліковані зміни.'); }
+function setStatus(t, bad) { if (statusEl) { statusEl.textContent = t; statusEl.classList.toggle('bad', !!bad); } }
+
+function openAdmin() {
+  if (adminRec && stack.includes(adminRec)) return;
+  if (!draft) draft = clone(state);
+  adminRec = openLayer(h('div'), {
+    cls: 'side wide', label: 'Керування магазином',
+    onClose: () => {
+      if (!dirty || closeArmed) { return true; }
+      closeArmed = true;
+      setStatus('Зміни не опубліковано. Натисніть «Закрити» ще раз, щоб вийти без збереження, або опублікуйте.', true);
+      return false;
+    }
+  });
+  drawAdmin();
+}
+
+function readiness(s) {
+  return [
+    [s.products.some(p => !p.example), 'Додано власні товари'],
+    [String(s.pay.card).replace(/\D/g, '').length >= 13, 'Вказано картку для оплати'],
+    [Object.values(s.ship).some(x => x.enabled), 'Обрано служби доставки'],
+    [TG.test(s.shop.telegram), 'Вказано Telegram для отримання замовлень']
+  ];
+}
+
+function drawAdmin() {
+  const w = adminRec.wrap;
+  const tabs = [['goods', 'Товари'], ['pay', 'Оплата'], ['ship', 'Доставка'], ['shop', 'Магазин']];
+  statusEl = h('div', { class: 'st', role: 'status', text: dirty ? 'Є неопубліковані зміни.' : 'Змін немає.' });
+  const panel = h('div', { class: 'lb' });
+  const pubBtn = h('button', { class: 'btn', type: 'button', text: 'Опублікувати', onclick: () => publish(pubBtn) });
+  w.replaceChildren(
+    sheetHead('Керування магазином', () => closeLayer(adminRec)),
+    h('div', { class: 'tabs', role: 'tablist' }, tabs.map(t => h('button', { type: 'button', role: 'tab', 'aria-selected': tab === t[0] ? 'true' : 'false', onclick: () => { tab = t[0]; editing = null; drawAdmin(); }, text: t[1] }))),
+    panel,
+    h('div', { class: 'savebar' }, statusEl,
+      h('div', { class: 'row' },
+        dirty && h('button', { class: 'btn ghost', type: 'button', text: 'Скасувати зміни', onclick: () => { draft = clone(state); dirty = false; closeArmed = false; sess.del('lavka-draft'); editing = null; drawAdmin(); } }),
+        pubBtn)));
+  if (tab === 'goods') drawGoodsTab(panel);
+  else if (tab === 'pay') drawPayTab(panel);
+  else if (tab === 'ship') drawShipTab(panel);
+  else drawShopTab(panel);
+}
+
+function textInput(id, obj, key, opts) {
+  opts = opts || {};
+  return h('input', {
+    type: opts.type || 'text', id, value: obj[key] == null ? '' : obj[key], placeholder: opts.ph, inputmode: opts.mode, autocomplete: 'off',
+    oninput: e => { obj[key] = opts.num ? e.target.value.replace(',', '.') : e.target.value; if (opts.clean) obj[key] = opts.clean(e.target.value); markDirty(); }
+  });
+}
+
+function drawGoodsTab(panel) {
+  if (editing) return drawProductForm(panel);
+  const items = readiness(normalize(draft));
+  panel.append(h('ul', { class: 'checks' }, items.map(i => h('li', { class: i[0] ? 'ok' : '', text: i[1] }))));
+  panel.append(h('div', { class: 'row', style: 'margin-bottom:.6rem' },
+    h('button', { class: 'btn', type: 'button', text: 'Додати товар', onclick: () => { const p = { id: uid(), name: '', price: 0, desc: '', imgs: [], stock: 1, inStock: true, example: false }; draft.products.unshift(p); editing = p.id; markDirty(); drawAdmin(); } })));
+  if (!draft.products.length) panel.append(h('p', { class: 'note', text: 'Товарів поки немає. Додайте перший.' }));
+  draft.products.forEach(p => {
+    panel.append(h('div', { class: 'prow' },
+      h('div', { class: 'th' }, photo(Object.assign({}, p, { imgs: (p.imgs || []).filter(i => IMG_ID.test(i)) }), 0)),
+      h('div', { style: 'min-width:0' }, h('div', { class: 'nm', text: p.name || 'Без назви' }),
+        h('small', { text: money(p.price) + ' · на складі: ' + p.stock + (p.example ? ' · приклад' : '') })),
+      h('button', { class: 'btn sm ghost', type: 'button', text: 'Змінити', onclick: () => { editing = p.id; drawAdmin(); } })));
+  });
+}
+
+function drawProductForm(panel) {
+  const p = draft.products.find(x => x.id === editing);
+  if (!p) { editing = null; return drawGoodsTab(panel); }
+  let armDelete = false;
+  const delBtn = h('button', { class: 'lnk danger', type: 'button', text: 'Видалити товар', onclick: () => {
+    if (!armDelete) { armDelete = true; delBtn.textContent = 'Справді видалити? Натисніть ще раз'; return; }
+    draft.products = draft.products.filter(x => x.id !== p.id); editing = null; markDirty(); drawAdmin();
+  } });
+  const stockIn = h('input', { id: 'pf-stock', type: 'number', min: '0', step: '1', inputmode: 'numeric', value: String(p.stock), oninput: e => { const n = Math.max(0, Math.floor(Number(e.target.value)) || 0); p.stock = n; p.inStock = n > 0; markDirty(); } });
+  const nameIn = textInput('pf-name', p, 'name');
+  nameIn.setAttribute('data-autofocus', '');
+  panel.append(
+    h('div', { class: 'row', style: 'margin-bottom:1rem' }, h('button', { class: 'lnk', type: 'button', text: '← До списку товарів', onclick: () => { editing = null; drawAdmin(); } })),
+    fld('Назва', nameIn),
+    h('div', { class: 'grid2' },
+      fld('Ціна, ₴', textInput('pf-price', p, 'price', { type: 'number', mode: 'decimal' })),
+      fld('Кількість на складі (бачите тільки ви)', stockIn)),
+    fld('Опис', h('textarea', { id: 'pf-desc', value: p.desc, oninput: e => { p.desc = e.target.value; markDirty(); } })),
+    h('div', { class: 'lbl', style: 'margin-bottom:.5rem', text: 'Фото (перше показується в каталозі)' }),
+    photosEditor(p),
+    h('div', { style: 'margin-top:1.5rem' }, delBtn));
+  const price = q('#pf-price', panel);
+  if (price) price.addEventListener('input', e => { p.price = Number(String(e.target.value).replace(',', '.')) || 0; });
+  p.example = false;
+}
+
+async function shrink(file) {
+  const bmp = await createImageBitmap(file);
+  const sc = Math.min(1, 1400 / Math.max(bmp.width, bmp.height));
+  const c = document.createElement('canvas');
+  c.width = Math.max(1, Math.round(bmp.width * sc)); c.height = Math.max(1, Math.round(bmp.height * sc));
+  const g = c.getContext('2d');
+  g.fillStyle = '#fff'; g.fillRect(0, 0, c.width, c.height); g.drawImage(bmp, 0, 0, c.width, c.height);
+  return new Promise((res, rej) => c.toBlob(b => b ? res(b) : rej(new Error('blob')), 'image/jpeg', 0.86));
+}
+
+function photosEditor(p) {
+  const box = h('div');
+  const msg = h('p', { class: 'note', role: 'status' });
+  const list = h('div', { class: 'photos' });
+  const draw = () => {
+    list.replaceChildren(...p.imgs.map((id, i) => h('div', { class: 'ph-item' },
+      h('img', { src: imgUrl(id), alt: '' }),
+      h('div', { class: 'ph-act' },
+        i > 0 && h('button', { type: 'button', class: 'lnk', text: 'Зробити головним', onclick: () => { p.imgs.splice(i, 1); p.imgs.unshift(id); markDirty(); draw(); } }),
+        h('button', { type: 'button', class: 'lnk', text: 'Прибрати', onclick: () => { p.imgs.splice(i, 1); markDirty(); draw(); } })))));
+  };
+  draw();
+  box.append(list);
+  if (!assetsNS) {
+    box.append(h('p', { class: 'note', text: 'Завантаження фото недоступне в цьому вікні. Відкрийте сторінку у своєму акаунті Claude як власник.' }));
+    return box;
+  }
+  const input = h('input', { type: 'file', id: 'pf-files', accept: 'image/*', multiple: true, hidden: true, onchange: async e => {
+    const files = [...e.target.files].slice(0, 8);
+    e.target.value = '';
+    for (const f of files) {
+      if (p.imgs.length >= 8) { msg.textContent = 'Можна додати до 8 фото.'; break; }
+      msg.textContent = 'Завантажую «' + f.name + '»…';
+      try {
+        const blob = await shrink(f);
+        const r = await assetsNS.upload(blob, { type: 'image/jpeg' });
+        p.imgs.push(r.id); markDirty(); draw(); msg.textContent = '';
+      } catch (er) {
+        const c = er && er.code;
+        msg.textContent = c === 'quota_or_state' ? 'Місце для фото закінчилось. Приберіть зайві фото.'
+          : c === 'rate_limited' ? 'Забагато завантажень поспіль. Зачекайте хвилину.'
+          : c ? 'Не вдалося завантажити фото. Спробуйте ще раз.'
+          : 'Цей формат фото не підтримується. Використайте JPG або PNG.';
+        break;
+      }
+    }
+  } });
+  box.append(input, h('button', { class: 'btn sm ghost', type: 'button', text: 'Додати фото', onclick: () => input.click() }), msg);
+  return box;
+}
+
+function drawPayTab(panel) {
+  const p = draft.pay;
+  const cardIn = textInput('pay-card', p, 'card', { mode: 'numeric', ph: '0000 0000 0000 0000' });
+  panel.append(
+    blkHead('Куди покупці переводять гроші'),
+    fld('Номер картки', cardIn, 'Лише номер картки. Термін дії та CVV не вказуйте: номер побачать усі, хто відкриє сторінку.'),
+    fld('Імʼя власника картки', textInput('pay-holder', p, 'holder')),
+    fld('Банк (необовʼязково)', textInput('pay-bank', p, 'bank', { ph: 'monobank, ПриватБанк…' })),
+    fld('Посилання на банку (необовʼязково)', textInput('pay-jar', p, 'jar', { type: 'url', ph: 'https://send.monobank.ua/…' }), 'Має починатися з https://'),
+    fld('Підказка для покупця (необовʼязково)', h('textarea', { id: 'pay-note', value: p.note, oninput: e => { p.note = e.target.value; markDirty(); } }), 'Наприклад: «У коментарі до переказу напишіть номер замовлення».'));
+}
+
+function drawShipTab(panel) {
+  panel.append(blkHead('Якими службами можна відправити посилку'));
+  CARRIERS.forEach(c => {
+    const s = draft.ship[c.id];
+    const extra = h('div');
+    const drawExtra = () => {
+      const kids = [];
+      if (c.id !== 'pickup' || s.enabled) {
+        kids.push(fld('Вартість доставки для покупця', h('select', { id: 'sh-mode-' + c.id, onchange: e => { s.mode = e.target.value; markDirty(); drawExtra(); } },
+          h('option', { value: 'tariff', selected: s.mode === 'tariff', text: 'За тарифами перевізника, оплата при отриманні' }),
+          h('option', { value: 'fixed', selected: s.mode === 'fixed', text: 'Фіксована сума, додається до переказу' }),
+          h('option', { value: 'free', selected: s.mode === 'free', text: 'Безкоштовно' }))));
+        if (s.mode === 'fixed') kids.push(fld('Сума, ₴', textInput('sh-fee-' + c.id, s, 'fee', { type: 'number', mode: 'decimal' })));
+        kids.push(fld(c.id === 'pickup' ? 'Адреса самовивозу' : 'Примітка для покупця (необовʼязково)', h('textarea', { id: 'sh-note-' + c.id, value: s.note, oninput: e => { s.note = e.target.value; markDirty(); } })));
+      }
+      extra.replaceChildren(...kids);
+      kids.forEach(k => { const n = k.querySelector && k.querySelector('input[type=number]'); if (n) n.addEventListener('input', e => { s.fee = Number(String(e.target.value).replace(',', '.')) || 0; }); });
+    };
+    panel.append(h('div', { class: 'carrier' },
+      h('h4', { text: c.name }),
+      h('label', { class: 'check' }, h('input', { type: 'checkbox', checked: s.enabled, onchange: e => { s.enabled = e.target.checked; markDirty(); drawExtra(); } }), h('span', { text: 'Показувати покупцям' })),
+      extra));
+    drawExtra();
+  });
+}
+
+function drawShopTab(panel) {
+  const s = draft.shop;
+  panel.append(
+    blkHead('Про магазин'),
+    fld('Назва магазину', textInput('sp-name', s, 'name')),
+    fld('Короткий опис під назвою', h('textarea', { id: 'sp-tag', value: s.tagline, oninput: e => { s.tagline = e.target.value; markDirty(); } })),
+    fld('Текст у підвалі сторінки (необовʼязково)', h('textarea', { id: 'sp-about', value: s.about, oninput: e => { s.about = e.target.value; markDirty(); } })),
+    blkHead('Куди приходять замовлення'),
+    fld('Telegram (імʼя користувача)', textInput('sp-tg', s, 'telegram', { ph: 'username', clean: v => v.trim().replace(/^https?:\/\/t\.me\//i, '').replace(/^@/, '') }), 'Покупці надсилатимуть сформоване замовлення цьому акаунту. Без @.'),
+    fld('Другий Telegram (необовʼязково)', textInput('sp-tg2', s, 'telegram2', { ph: 'username', clean: v => v.trim().replace(/^https?:\/\/t\.me\//i, '').replace(/^@/, '') }), 'Показується у підвалі сайту. Замовлення йдуть на перший.'),
+    fld('Третій Telegram (необовʼязково)', textInput('sp-tg3', s, 'telegram3', { ph: 'username', clean: v => v.trim().replace(/^https?:\/\/t\.me\//i, '').replace(/^@/, '') })),
+    fld('Телефон (показується текстом)', textInput('sp-phone', s, 'phone', { type: 'tel' })),
+    fld('Instagram (необовʼязково)', textInput('sp-ig', s, 'instagram', { clean: v => v.trim().replace(/^https?:\/\/(www\.)?instagram\.com\//i, '').replace(/^@/, '').replace(/\/$/, '') })));
+}
+
+/* ---------- save: the page republishes itself ---------- */
+const SKEL_HEAD = '<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>';
+const META = '<meta name="claude:viewport-fit-sides" content="cover"><meta name="claude:search" content="Online store for AirPods and accessories: product catalog, cart, choice of delivery service (Nova Poshta, Ukrposhta, Meest, Justin), payment by card transfer. The owner adds products in a management panel. Liquid-glass interface over cherry blossoms and Mount Fuji, welcome animation, QR code and Telegram link.">';
+
+function buildDoc(s) {
+  const css = q('#src-css').textContent;
+  const app = q('#src-app').textContent;
+  const json = JSON.stringify(s).replace(/</g, '\\u003c').split(String.fromCharCode(8232)).join('\\u2028').split(String.fromCharCode(8233)).join('\\u2029');
+  const S = 'script';
+  return SKEL_HEAD
+    + '<title>' + esc(s.shop.name.trim() || 'AirPods_store') + '</title>' + META
+    + '<style id="css">' + css + '</style>'
+    + '<' + S + ' type="application/json" id="state">' + json + '</' + S + '>'
+    + '<' + S + ' type="text/plain" id="src-css">' + css + '</' + S + '>'
+    + '<' + S + ' type="text/plain" id="src-app">' + app + '</' + S + '>'
+    + '<div id="root"></div><div id="layer"></div><div class="toast" id="toast" role="status" aria-live="polite" hidden></div>'
+    + '<' + S + ' id="app">' + app + '</' + S + '></body></html>';
+}
+
+async function publish(btn) {
+  if (!artifactNS) { setStatus('Збереження недоступне в цьому вікні. Відкрийте сторінку у своєму акаунті Claude.', true); return; }
+  const s = normalize(draft);
+  if (!s.shop.name.trim()) { tab = 'shop'; drawAdmin(); setStatus('Вкажіть назву магазину.', true); return; }
+  const noName = s.products.find(p => !p.name.trim());
+  if (noName) { tab = 'goods'; editing = noName.id; drawAdmin(); setStatus('У товару немає назви.', true); return; }
+  const card = String(s.pay.card);
+  if (card && !/^[\d\s]+$/.test(card)) { tab = 'pay'; drawAdmin(); setStatus('У номері картки мають бути лише цифри.', true); return; }
+  if (s.pay.jar && !/^https:\/\//.test(s.pay.jar)) { tab = 'pay'; drawAdmin(); setStatus('Посилання на банку має починатися з https://', true); return; }
+  s.shop.telegram = TG.test(s.shop.telegram) ? s.shop.telegram : '';
+  s.shop.telegram2 = TG.test(s.shop.telegram2) ? s.shop.telegram2 : '';
+  s.shop.telegram3 = TG.test(s.shop.telegram3) ? s.shop.telegram3 : '';
+  s.shop.instagram = IG.test(s.shop.instagram) ? s.shop.instagram : '';
+  btn.disabled = true; setStatus('Публікую…');
+  sess.set('lavka-draft', JSON.stringify(draft));
+  sess.set('lavka-pub', '1');
+  try {
+    await artifactNS.publish(buildDoc(s));
+  } catch (e) {
+    sess.del('lavka-pub');
+    btn.disabled = false;
+    const c = e && e.code;
+    if (c === 'conflict') setStatus('Сторінку щойно змінили в іншому вікні, вона зараз оновиться. Ваші зміни збережено й повернуться після оновлення.', true);
+    else if (c === 'not_writer' || c === 'not_granted' || c === 'not_declared' || c === 'capability_disabled' || c === 'consent_required') setStatus('З цього вікна зберегти не можна. Відкрийте сторінку у своєму акаунті Claude як власник.', true);
+    else if (c === 'rate_limited') setStatus('Забагато збережень поспіль. Зачекайте хвилину.', true);
+    else if (c === 'too_large') setStatus('Сторінка стала завелика. Приберіть зайві товари або фото.', true);
+    else setStatus('Не вдалося опублікувати. Спробуйте ще раз.', true);
+  }
+}
+
+/* ---------- owner mount ---------- */
+function mountOwner() {
+  render();
+  q('#layer').after(h('button', { class: 'fab', type: 'button', onclick: () => openAdmin() }, h('span', { text: 'Керування' })));
+  const stash = sess.get('lavka-draft');
+  if (sess.get('lavka-pub')) {
+    sess.del('lavka-pub'); sess.del('lavka-draft');
+    toast('Зміни опубліковано. Їх бачать усі покупці.');
+  } else if (stash) {
+    try { draft = normalize(JSON.parse(stash)); dirty = true; toast('Відновлено неопубліковані зміни. Відкрийте «Керування».'); } catch (e) { sess.del('lavka-draft'); }
+  }
+}
+
+/* ---------- background, petals, welcome ---------- */
+function fx() {
+  const body = document.body;
+  body.append(h('div', { class: 'bgimg', 'aria-hidden': 'true' }), h('div', { id: 'welcome', 'aria-hidden': 'true' }, h('h1', { text: 'Welcome to AirPods Store' })));
+  setTimeout(() => body.classList.add('ready'), reduced() ? 1300 : 2150);
+  return;
+  const c = q('#petals'), x = c.getContext('2d'), P = [];
+  let W, H;
+  const size = () => { W = c.width = innerWidth; H = c.height = innerHeight; };
+  size(); addEventListener('resize', size);
+  for (let i = 0; i < 32; i++) P.push({ x: Math.random() * W, y: Math.random() * H, r: 4 + Math.random() * 6, s: .4 + Math.random() * .9, d: Math.random() * 6, a: Math.random() * 6 });
+  (function f() {
+    x.clearRect(0, 0, W, H);
+    for (const p of P) {
+      p.y += p.s; p.d += .015; p.x += Math.sin(p.d) * .7 + .25; p.a += .02;
+      if (p.y > H + 10) { p.y = -10; p.x = Math.random() * W; }
+      if (p.x > W + 10) p.x = -10;
+      x.save(); x.translate(p.x, p.y); x.rotate(p.a); x.scale(1, .6 + .4 * Math.sin(p.a * 1.3));
+      x.fillStyle = 'rgba(255,214,228,.85)'; x.beginPath(); x.ellipse(0, 0, p.r, p.r * .6, 0, 0, 6.3); x.fill(); x.restore();
+    }
+    requestAnimationFrame(f);
+  })();
+}
+
+/* ---------- boot ---------- */
+fx();
+render();
+(async () => {
+  const c = window.claude;
+  if (!c || !c.use) return;
+  try { const u = await c.use('user'); canEdit = u ? !!(await u.canEdit()) : false; } catch (e) { canEdit = false; }
+  if (!canEdit) return;
+  try { artifactNS = await c.use('artifact'); } catch (e) { artifactNS = null; }
+  try { assetsNS = await c.use('assets'); } catch (e) { assetsNS = null; }
+  mountOwner();
+})();
+})();
+</script>
+</body></html>
